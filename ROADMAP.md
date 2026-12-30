@@ -2,7 +2,7 @@
 
 **Goal:** someone with no background can open a story, understand why it matters, and remember it a week later.
 
-Status: proposed Dec 28, 2026. Phases 0 and 1 were built Dec 30, 2026.
+Status: proposed Dec 28, 2026. Phases 0 and 1 were built Dec 30, 2026. Phase 2's tools and site features were built the same day; its seven-day trial has not started.
 
 ## Rules that keep it useful
 1. **Teach first.** Every feature must help someone understand, connect or remember. If it does none of these, it is cut.
@@ -47,7 +47,7 @@ Visitors see no change. Later phases depend on this one.
 - **"No major change" is a valid result.** The run never pads a quiet day.
 - **Safety checks before anything goes live:** two independent sources per story, the validator passes, no more than four stories replaced and three leadership changes in one day, and neutral wording. If a check fails, yesterday's version stays up and the run reports why.
 - **Trial first:** for seven days each run proposes changes for approval. It publishes by itself only after a clean week.
-- *Side features:* **Since your last visit**, a visible **Last checked** time with a notice after 48 hours, and a **source guide** that marks state-run, public and independent outlets.
+- *Side features:* **Since your last visit**, a visible **Last checked** time with a notice after 48 hours, and a **source guide** that marks state-influenced, public, and private or nonprofit outlets.
 
 **Done when:** seven runs in a row are accurate, and a deliberately broken run does not reach the site.
 

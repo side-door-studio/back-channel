@@ -31,8 +31,9 @@ Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, 
 
 ## Data
 - **countries.json**: 197 records with identical fields. `tier` 1 has a full profile. `alignment` is relative to the US. `verified` is when a person or Claude last checked it. `small` marks states drawn as dots. Missing figures are `null` and show as "No data".
-- **weekly-events.json**: 8–12 events. See the schema. `countries` and `waves` use country ids, `terms` uses exact glossary terms.
+- **weekly-events.json**: 6–12 events. See the schema. `countries` and `waves` use country ids, `terms` uses exact glossary terms.
 - **primers.json**: eight evergreen explainers, four parts each, about 230 words. Stories link to them through `primers`. Avoid facts that change weekly.
+- **outlets.json**: who is behind each news outlet, shown beside sources. State-influenced and Public follow the State Media Monitor lists. Only a person changes it.
 - **threads.json**: names of long-running stories. Every event has a `thread` id from here.
 - **archive/**: one file per story plus `index.json`, written by `scripts/archive.py`. Never reuse an event id. Not included in the packaged site.
 - **arcs.json**: `kind` is `trade`, `disrupted` or `diplomatic`. **hotspots.json**: `kind` is `conflict` or `chokepoint`.
@@ -41,7 +42,9 @@ Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, 
 - **world-50m.json / world-110m.json / map2d.json**: country outlines for desktop, phones and the flat map.
 
 ## Where news comes from
-The live site reads the ten data files in `js/data.js` from `NEWS_URL` in `js/config.js` (the raw files on `main`), as one complete set. GitHub Pages was tried first, but its builds sat in a queue. If any file is missing, slow (over 7 seconds) or does not match this version, it uses the set that shipped with the site. Previews on localhost always use the local files. If the event format changes in a way old code cannot read, raise `schemaVersion` in the schema, the data and `SCHEMA` in `js/data.js`, and publish the site before the data.
+The live site reads the eleven data files in `js/data.js` from `NEWS_URL` in `js/config.js` (the raw files on `main`), as one complete set. GitHub Pages was tried first, but its builds sat in a queue. If any file is missing, slow (over 7 seconds) or does not match this version, it uses the set that shipped with the site. Previews on localhost always use the local files. If the event format changes in a way old code cannot read, raise `schemaVersion` in the schema, the data and `SCHEMA` in `js/data.js`, and publish the site before the data.
+
+`scripts/news.py` is the only way news goes live: `start`, `check`, `propose` (saves to a `claude/news-DATE` branch) and `publish`. It compares with `main` and blocks a run that touches anything but news data, replaces too many stories, uses weak sources or loaded words, or changes figures or `alignment`. `automation.json` holds `trial` or `auto`; only the user decides to switch it. Daily steps are in `.claude/skills/update-briefing/daily.md`.
 
 ## 3D tweaks
 - `LOOK` in `scene.js`: colors, rim glow, terrain relief, night brightness, and bloom as `[strength, radius, threshold]`.

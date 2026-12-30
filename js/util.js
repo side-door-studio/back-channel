@@ -23,6 +23,7 @@ export function fmtDate(s, year = true) {
   const [y, m, d] = s.split('-');
   return !m ? y : `${MON[m - 1]}${d ? ' ' + +d : ''}${year || !d ? (d ? ', ' : ' ') + y : ''}`;
 }
+export function ago(t) { const hrs = (Date.now() - (t.length > 10 ? Date.parse(t) : new Date(t + 'T12:00'))) / 36e5, d = Math.round(hrs / 24); return { stale: hrs > 48, text: hrs < 1 ? 'less than an hour ago' : hrs < 24 ? `${Math.floor(hrs)} ${hrs < 2 ? 'hour' : 'hours'} ago` : d < 2 ? 'yesterday' : `${d} days ago` }; }
 export const fmtUSD = b => b == null ? 'No data' : b >= 1000 ? `$${(b / 1000).toFixed(2)} trillion` : `$${b >= 10 ? Math.round(b) : b} billion`;
 export const fmtNum = n => n == null ? 'No data' : n >= 1e9 ? (n / 1e9).toFixed(2) + ' billion' : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + ' million' : n.toLocaleString('en-US');
 export const fmtPct = n => n == null ? 'No data' : n + '%';

@@ -1,0 +1,498 @@
+{
+ "kinds": {
+  "state": {
+   "label": "State-influenced",
+   "text": "A government runs it or has strong control over its coverage. Useful for learning what that government wants people to hear. Less reliable on its own government's failings."
+  },
+  "public": {
+   "label": "Public",
+   "text": "Set up or funded for the public, with rules meant to keep the government out of news decisions."
+  },
+  "private": {
+   "label": "Private or nonprofit",
+   "text": "Owned by a company, trust or nonprofit. Owners, advertisers and local laws can still shape what it covers."
+  },
+  "official": {
+   "label": "Official",
+   "text": "A statement from a government or international body. It is direct evidence of what they said, not proof that it is true."
+  },
+  "reference": {
+   "label": "Reference",
+   "text": "Collects work by others. Follow it back to the original."
+  }
+ },
+ "basis": "State-influenced and Public follow the 2026 lists of the State Media Monitor, a research project. We combine its three categories for outlets that are not editorially independent into one. Private or nonprofit means we did not find the outlet on those lists.",
+ "basisUrl": "https://statemediamonitor.com/global-list/",
+ "outlets": {
+  "aljazeera.com": {
+   "name": "Al Jazeera",
+   "kind": "state",
+   "note": "Based in Doha and backed by Qatar's government."
+  },
+  "english.alarabiya.net": {
+   "name": "Al Arabiya",
+   "kind": "state",
+   "note": "Part of the Saudi group MBC."
+  },
+  "arabnews.com": {
+   "name": "Arab News",
+   "kind": "state",
+   "note": "Part of Saudi Research and Media Group."
+  },
+  "thenationalnews.com": {
+   "name": "The National",
+   "kind": "state",
+   "note": "Owned by International Media Investments in Abu Dhabi."
+  },
+  "spa.gov.sa": {
+   "name": "Saudi Press Agency",
+   "kind": "state",
+   "note": ""
+  },
+  "wam.ae": {
+   "name": "Emirates News Agency",
+   "kind": "state",
+   "note": ""
+  },
+  "qna.org.qa": {
+   "name": "Qatar News Agency",
+   "kind": "state",
+   "note": ""
+  },
+  "irna.ir": {
+   "name": "IRNA",
+   "kind": "state",
+   "note": "Iran's official news agency."
+  },
+  "presstv.ir": {
+   "name": "Press TV",
+   "kind": "state",
+   "note": "Part of Iran's state broadcaster."
+  },
+  "tasnimnews.com": {
+   "name": "Tasnim",
+   "kind": "state",
+   "note": "Iranian agency close to the Revolutionary Guards."
+  },
+  "sana.sy": {
+   "name": "SANA",
+   "kind": "state",
+   "note": "Syria's official news agency."
+  },
+  "ahram.org.eg": {
+   "name": "Ahram Online",
+   "kind": "state",
+   "note": "Egyptian state publisher."
+  },
+  "aa.com.tr": {
+   "name": "Anadolu Agency",
+   "kind": "state",
+   "note": "Turkey's official news agency."
+  },
+  "trtworld.com": {
+   "name": "TRT World",
+   "kind": "state",
+   "note": "Turkey's state broadcaster."
+  },
+  "tass.com": {
+   "name": "TASS",
+   "kind": "state",
+   "note": "Russia's official news agency."
+  },
+  "rt.com": {
+   "name": "RT",
+   "kind": "state",
+   "note": "Funded by Russia's government."
+  },
+  "ukrinform.net": {
+   "name": "Ukrinform",
+   "kind": "state",
+   "note": "Ukraine's official news agency."
+  },
+  "news.cn": {
+   "name": "Xinhua",
+   "kind": "state",
+   "note": "China's official news agency."
+  },
+  "cgtn.com": {
+   "name": "CGTN",
+   "kind": "state",
+   "note": "China's international broadcaster."
+  },
+  "chinadaily.com.cn": {
+   "name": "China Daily",
+   "kind": "state",
+   "note": "Chinese government-run newspaper."
+  },
+  "globaltimes.cn": {
+   "name": "Global Times",
+   "kind": "state",
+   "note": "Published by the Communist Party's People's Daily."
+  },
+  "rthk.hk": {
+   "name": "RTHK",
+   "kind": "state",
+   "note": "Hong Kong's government broadcaster."
+  },
+  "straitstimes.com": {
+   "name": "The Straits Times",
+   "kind": "state",
+   "note": "Published by Singapore's SPH Media Trust."
+  },
+  "channelnewsasia.com": {
+   "name": "CNA",
+   "kind": "state",
+   "note": "Part of Singapore's Mediacorp."
+  },
+  "antaranews.com": {
+   "name": "Antara",
+   "kind": "state",
+   "note": "Indonesia's national news agency."
+  },
+  "app.com.pk": {
+   "name": "Associated Press of Pakistan",
+   "kind": "state",
+   "note": "Pakistan's official news agency."
+  },
+  "voanews.com": {
+   "name": "Voice of America",
+   "kind": "state",
+   "note": "Funded by the US government. Its journalists have gone to court over editorial independence."
+  },
+  "rferl.org": {
+   "name": "Radio Free Europe/Radio Liberty",
+   "kind": "state",
+   "note": "Funded by the US government."
+  },
+  "bbc.com": {
+   "name": "BBC",
+   "kind": "public",
+   "note": "UK broadcaster, funded mainly by a license fee."
+  },
+  "bbc.co.uk": {
+   "name": "BBC",
+   "kind": "public",
+   "note": "UK broadcaster, funded mainly by a license fee."
+  },
+  "dw.com": {
+   "name": "Deutsche Welle",
+   "kind": "public",
+   "note": "German international broadcaster."
+  },
+  "france24.com": {
+   "name": "France 24",
+   "kind": "public",
+   "note": "French international broadcaster."
+  },
+  "rfi.fr": {
+   "name": "RFI",
+   "kind": "public",
+   "note": "French international radio."
+  },
+  "nhk.or.jp": {
+   "name": "NHK",
+   "kind": "public",
+   "note": "Japan's public broadcaster."
+  },
+  "cbc.ca": {
+   "name": "CBC",
+   "kind": "public",
+   "note": "Canada's public broadcaster."
+  },
+  "abc.net.au": {
+   "name": "ABC Australia",
+   "kind": "public",
+   "note": "Australia's public broadcaster."
+  },
+  "npr.org": {
+   "name": "NPR",
+   "kind": "public",
+   "note": "US public radio network."
+  },
+  "hppr.org": {
+   "name": "High Plains Public Radio",
+   "kind": "public",
+   "note": "US public radio station that carries NPR stories."
+  },
+  "pbs.org": {
+   "name": "PBS",
+   "kind": "public",
+   "note": "US public television."
+  },
+  "rte.ie": {
+   "name": "RTÉ",
+   "kind": "public",
+   "note": "Ireland's public broadcaster."
+  },
+  "swissinfo.ch": {
+   "name": "Swissinfo",
+   "kind": "public",
+   "note": "Part of Switzerland's public broadcaster."
+  },
+  "yna.co.kr": {
+   "name": "Yonhap",
+   "kind": "public",
+   "note": "South Korea's national news agency."
+  },
+  "focustaiwan.tw": {
+   "name": "Focus Taiwan",
+   "kind": "public",
+   "note": "English service of Taiwan's Central News Agency."
+  },
+  "suspilne.media": {
+   "name": "Suspilne",
+   "kind": "public",
+   "note": "Ukraine's public broadcaster."
+  },
+  "reuters.com": {
+   "name": "Reuters",
+   "kind": "private",
+   "note": "International news agency."
+  },
+  "apnews.com": {
+   "name": "Associated Press",
+   "kind": "private",
+   "note": "Nonprofit news agency owned by its US member newsrooms."
+  },
+  "bloomberg.com": {
+   "name": "Bloomberg",
+   "kind": "private",
+   "note": ""
+  },
+  "nytimes.com": {
+   "name": "The New York Times",
+   "kind": "private",
+   "note": ""
+  },
+  "washingtonpost.com": {
+   "name": "The Washington Post",
+   "kind": "private",
+   "note": ""
+  },
+  "wsj.com": {
+   "name": "The Wall Street Journal",
+   "kind": "private",
+   "note": ""
+  },
+  "ft.com": {
+   "name": "Financial Times",
+   "kind": "private",
+   "note": "Owned by Japan's Nikkei."
+  },
+  "theguardian.com": {
+   "name": "The Guardian",
+   "kind": "private",
+   "note": "Owned by a trust."
+  },
+  "economist.com": {
+   "name": "The Economist",
+   "kind": "private",
+   "note": ""
+  },
+  "politico.com": {
+   "name": "Politico",
+   "kind": "private",
+   "note": ""
+  },
+  "politico.eu": {
+   "name": "Politico Europe",
+   "kind": "private",
+   "note": ""
+  },
+  "axios.com": {
+   "name": "Axios",
+   "kind": "private",
+   "note": ""
+  },
+  "cbsnews.com": {
+   "name": "CBS News",
+   "kind": "private",
+   "note": ""
+  },
+  "abcnews.com": {
+   "name": "ABC News (US)",
+   "kind": "private",
+   "note": ""
+  },
+  "abcnews.go.com": {
+   "name": "ABC News (US)",
+   "kind": "private",
+   "note": ""
+  },
+  "nbcnews.com": {
+   "name": "NBC News",
+   "kind": "private",
+   "note": ""
+  },
+  "cnn.com": {
+   "name": "CNN",
+   "kind": "private",
+   "note": ""
+  },
+  "thehill.com": {
+   "name": "The Hill",
+   "kind": "private",
+   "note": ""
+  },
+  "qz.com": {
+   "name": "Quartz",
+   "kind": "private",
+   "note": ""
+  },
+  "cnbc.com": {
+   "name": "CNBC",
+   "kind": "private",
+   "note": ""
+  },
+  "wcax.com": {
+   "name": "WCAX",
+   "kind": "private",
+   "note": "Local TV station in Vermont."
+  },
+  "japantimes.co.jp": {
+   "name": "The Japan Times",
+   "kind": "private",
+   "note": ""
+  },
+  "asia.nikkei.com": {
+   "name": "Nikkei Asia",
+   "kind": "private",
+   "note": ""
+  },
+  "scmp.com": {
+   "name": "South China Morning Post",
+   "kind": "private",
+   "note": "Hong Kong newspaper owned by the Chinese company Alibaba."
+  },
+  "taipeitimes.com": {
+   "name": "Taipei Times",
+   "kind": "private",
+   "note": ""
+  },
+  "asiatimes.com": {
+   "name": "Asia Times",
+   "kind": "private",
+   "note": ""
+  },
+  "dawn.com": {
+   "name": "Dawn",
+   "kind": "private",
+   "note": "Pakistani newspaper."
+  },
+  "thehindu.com": {
+   "name": "The Hindu",
+   "kind": "private",
+   "note": "Indian newspaper."
+  },
+  "gulfnews.com": {
+   "name": "Gulf News",
+   "kind": "private",
+   "note": "Privately owned in the UAE, where the law limits criticism of the government."
+  },
+  "al-monitor.com": {
+   "name": "Al-Monitor",
+   "kind": "private",
+   "note": "Specialist site on the Middle East."
+  },
+  "timesofisrael.com": {
+   "name": "The Times of Israel",
+   "kind": "private",
+   "note": ""
+  },
+  "haaretz.com": {
+   "name": "Haaretz",
+   "kind": "private",
+   "note": "Israeli newspaper."
+  },
+  "kyivindependent.com": {
+   "name": "The Kyiv Independent",
+   "kind": "private",
+   "note": ""
+  },
+  "meduza.io": {
+   "name": "Meduza",
+   "kind": "private",
+   "note": "Russian outlet working from exile."
+  },
+  "n1info.rs": {
+   "name": "N1",
+   "kind": "private",
+   "note": "Serbian news channel."
+  },
+  "sudantribune.com": {
+   "name": "Sudan Tribune",
+   "kind": "private",
+   "note": "Run from France."
+  },
+  "longwarjournal.org": {
+   "name": "Long War Journal",
+   "kind": "private",
+   "note": "A project of a Washington think tank, the Foundation for Defense of Democracies."
+  },
+  "globeandmail.com": {
+   "name": "The Globe and Mail",
+   "kind": "private",
+   "note": "Canadian newspaper."
+  },
+  "elpais.com": {
+   "name": "El País",
+   "kind": "private",
+   "note": "Spanish newspaper."
+  },
+  "lemonde.fr": {
+   "name": "Le Monde",
+   "kind": "private",
+   "note": "French newspaper."
+  },
+  "un.org": {
+   "name": "United Nations",
+   "kind": "official",
+   "note": ""
+  },
+  "news.un.org": {
+   "name": "UN News",
+   "kind": "official",
+   "note": ""
+  },
+  "state.gov": {
+   "name": "US State Department",
+   "kind": "official",
+   "note": ""
+  },
+  "whitehouse.gov": {
+   "name": "The White House",
+   "kind": "official",
+   "note": ""
+  },
+  "eia.gov": {
+   "name": "US Energy Information Administration",
+   "kind": "official",
+   "note": ""
+  },
+  "nato.int": {
+   "name": "NATO",
+   "kind": "official",
+   "note": ""
+  },
+  "consilium.europa.eu": {
+   "name": "Council of the EU",
+   "kind": "official",
+   "note": ""
+  },
+  "wto.org": {
+   "name": "World Trade Organization",
+   "kind": "official",
+   "note": ""
+  },
+  "en.wikipedia.org": {
+   "name": "Wikipedia",
+   "kind": "reference",
+   "note": "Good for background. Check its own sources."
+  },
+  "allafrica.com": {
+   "name": "allAfrica",
+   "kind": "reference",
+   "note": "Collects stories from many African outlets. Look for the original publisher."
+  }
+ }
+}

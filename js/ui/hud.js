@@ -5,7 +5,7 @@ import { xp, streak, level } from '../state/merge.js';
 import { openPanel, refreshPanel } from './panel.js';
 import { syncConfigured, getAdapter, syncNow } from '../sync/adapter.js';
 import { weekList } from './event.js';
-import { primersPanel } from './primers.js';
+import { primersPanel, sourceGuide } from './primers.js';
 import { startPanel } from './start.js';
 export function rankChip() { const s = progress(), x = xp(s), l = level(x), n = streak(s); $('#rank').replaceChildren(h('span', {}, l.name), h('span', { class: 'bar' }, h('i', { style: { width: l.part * 100 + '%' } })), h('span', { class: 'streak' }, n ? `${n}-day streak` : `${x} XP`)); $('#rank').setAttribute('aria-label', `${l.name}, ${x} experience points, ${n}-day streak. Open progress.`); }
 export function dock(app) {
@@ -52,7 +52,7 @@ function cloud() {
 }
 export function morePanel(app) {
   const go = (n, v) => h('button', { class: 'opt', type: 'button', onclick: () => openPanel(v) }, n, h('span', { class: 'soft' }, '›'));
-  return { key: 'more', title: 'More', render: () => [h('div', {}, go('Primers', primersPanel(app)), go('Coming up', calendarPanel(app)), go('Glossary', glossaryPanel(app)), go('Your progress', progressPanel(app)), go('New here?', startPanel(app)), go('About and sources', about(app))),
+  return { key: 'more', title: 'More', render: () => [h('div', {}, go('Primers', primersPanel(app)), go('Coming up', calendarPanel(app)), go('Glossary', glossaryPanel(app)), go('Source guide', sourceGuide(app)), go('Your progress', progressPanel(app)), go('New here?', startPanel(app)), go('About and sources', about(app))),
     h('section', { class: 'sec' }, h('label', { class: 'tog' }, 'Sound effects', h('input', { type: 'checkbox', checked: prefs.sound, onchange: e => { prefs.sound = e.target.checked; savePrefs(); } })), h('label', { class: 'tog' }, 'Graphics', h('select', { onchange: e => { prefs.quality = e.target.value; savePrefs(); app.rebuild(); } }, [['auto', 'Automatic'], ['high', 'High'], ['low', 'Light']].map(([v, n]) => h('option', { value: v, selected: prefs.quality === v }, n)))))] };
 }
 const about = app => ({ key: 'about', title: 'About', render: () => [h('p', {}, 'An independent learning tool. It is not affiliated with any government, news organization or research institute it cites.'), h('p', {}, 'Interpretation marks a judgment that experts could dispute. Contested marks facts that are themselves in dispute.'), h('p', {}, '“Alignment” is measured relative to the United States and is this atlas’s own reading of the reporting.'), h('p', {}, 'Your progress is stored only in this browser unless you turn on sync. There is no tracking.'), h('section', { class: 'sec' }, h('h3', {}, 'Sources'), h('ul', {}, app.data.meta.sources.map(s => h('li', {}, s))), h('p', { class: 'small', style: { 'margin-top': '8px' } }, `Weekly events link to their own reporting. Last briefing: ${fmtDate(app.data.meta.lastBriefing)}. Earth imagery: NASA, via three-globe.`))] });

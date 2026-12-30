@@ -1,7 +1,7 @@
 import { $, phone, toast, h } from './util.js';
 import { loadData, shapes, pastStory } from './data.js';
 import { lensColor, LENSES } from './lenses.js';
-import { prefs, savePrefs, mark, onProgress } from './state/store.js';
+import { prefs, savePrefs, mark, onProgress, startVisit } from './state/store.js';
 import { startSync } from './sync/adapter.js';
 import { webgl, pickQuality, watchFrames } from './globe/quality.js';
 import { createFlat } from './globe/fallback.js';
@@ -54,7 +54,7 @@ async function build3D(force) {
 }
 const follow = () => { const link = new URLSearchParams(location.hash.slice(1)), k = ['country', 'event', 'primer'].find(x => link.get(x)); if (k) app[k](link.get(k)); return !!k; };
 async function boot() {
-  app.data = await loadData(); glossaryInit(app.data); if (!LENSES[prefs.lens]) prefs.lens = 'week';
+  app.data = await loadData(); glossaryInit(app.data); startVisit(app.data.events); if (!LENSES[prefs.lens]) prefs.lens = 'week';
   panelInit({ onClose: () => { hash(''); hud.pressed(); if (!playing()) app.globe.home(); document.querySelectorAll('.evt[aria-current=true]').forEach(b => b.removeAttribute('aria-current')); }, onFrame: () => app.globe.frame() });
   const wk = weekList(app); $('#week').append(wk); onProgress(() => { hud.rankChip(); wk.redraw(); }); hud.rankChip(); hud.dock(app); hud.searchInit(app); hud.legend();
   $('#brand').onclick = () => { quit(app); closePanel(); app.globe.home(); }; $('#rank').onclick = app.progress; $('#skip').onclick = async e => { e.preventDefault(); await app.setView('list'); $('#list').focus(); };

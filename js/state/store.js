@@ -7,6 +7,11 @@ let state; try { state = clean(read(KEY, blank())); } catch { write(KEY + ':unre
 export const prefs = { sound: false, quality: 'auto', lens: 'week', layers: { events: true, trade: true, diplomatic: true, hotspots: true, disputes: true, daylight: true }, ...read(PREF, {}) };
 prefs.device ||= Array.from(crypto.getRandomValues(new Uint8Array(6)), b => b.toString(16).padStart(2, '0')).join(''); // random, not derived from the device
 export const savePrefs = () => write(PREF, prefs); savePrefs();
+// Which stories are new or changed since the last visit. Reloads within four hours count as the same visit.
+const version = e => e.update?.date || '';
+export function startVisit(events) { const v = prefs.visit, now = Date.now(); if (v && now - v.at > 144e5) prefs.since = v; prefs.visit = { at: now, ids: Object.fromEntries(events.map(e => [e.id, version(e)])) }; savePrefs(); }
+export const since = () => prefs.since?.at;
+export const freshness = e => { const s = prefs.since?.ids; return !s ? '' : !(e.id in s) ? 'New' : s[e.id] !== version(e) ? 'Updated' : ''; };
 const subs = new Set(); export const onProgress = f => subs.add(f);
 const commit = () => { write(KEY, state); subs.forEach(f => f(state)); };
 export const progress = () => state;

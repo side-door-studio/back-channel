@@ -72,6 +72,8 @@ for p in primers:
 for e in ev:
     abbreviations(e, f"event {e.get('id')}")
     for i in e.get("primers", []): check(i in primer_ids, f"event {e.get('id')}: unknown primer {i!r}")
+guide = load("outlets.json")
+for d, o in guide["outlets"].items(): check(o["kind"] in guide["kinds"] and o["name"], f"outlets.json {d}: unknown kind {o['kind']!r}")
 threads = {t["id"] for t in load("threads.json")}; index = load("archive/index.json"); archived = {x["id"]: x for x in index}
 check(len(archived) == len(index), "archive/index.json: duplicate story ids")
 for e in ev:

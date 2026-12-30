@@ -7,7 +7,7 @@
   "schemaVersion": {"const": 1},
   "weekOf": {"$ref": "#/$defs/day"}, "generated": {"$ref": "#/$defs/day"},
   "window": {"type": "object", "required": ["from", "to"], "properties": {"from": {"$ref": "#/$defs/day"}, "to": {"$ref": "#/$defs/day"}}},
-  "events": {"type": "array", "minItems": 8, "maxItems": 12, "items": {"$ref": "#/$defs/event"}}
+  "events": {"type": "array", "minItems": 6, "maxItems": 12, "items": {"$ref": "#/$defs/event"}}
  },
  "$defs": {
   "day": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
@@ -28,6 +28,7 @@
     "countries": {"$ref": "#/$defs/ids", "description": "Ids from countries.json. The first two are tinted on the globe."},
     "catchUp": {"type": "object", "additionalProperties": false, "required": ["what", "who", "why"], "description": "For a reader with no background: what this is, who wants what, why people care.", "properties": {"what": {"$ref": "#/$defs/short"}, "who": {"$ref": "#/$defs/short"}, "why": {"$ref": "#/$defs/short"}}},
     "primers": {"type": "array", "minItems": 1, "maxItems": 2, "items": {"type": "string"}, "description": "Ids from primers.json, most useful first."},
+    "update": {"type": "object", "additionalProperties": false, "required": ["date", "text"], "description": "Only on a story that changed after it was first published: what is new.", "properties": {"date": {"$ref": "#/$defs/day"}, "text": {"$ref": "#/$defs/short"}}},
     "summary": {"$ref": "#/$defs/text"}, "whyItMatters": {"$ref": "#/$defs/text"},
     "disputed": {"type": ["string", "null"], "description": "What is unverified, or how accounts differ."},
     "terms": {"type": "array", "items": {"type": "string"}, "description": "Exact terms from glossary.json."},
