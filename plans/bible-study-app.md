@@ -1,9 +1,9 @@
-# Footsteps: build plan
-*Working title. Easy to change until phase 0 ends.*
+# Unrolled: build plan
+*Proposed name. "Unrolling it, He found the place where it was written" (Luke 4:17): a scroll opened from end to end, and a map that finds the place. A first search found several Bible apps with "scroll" in the name, but none called Unrolled.*
 
 **Goal:** someone reading the Bible, even two hours of it a day, always knows where they are, when they are and why it matters, and remembers the shape of it a month later.
 
-Status: proposed Dec 30, 2026. Nothing is built. This file lives in the Back Channel project for now and becomes `ROADMAP.md` in the new app's own repository.
+Status: proposed Dec 30, 2026. Nothing is built. **Readers start January 1, 2027**, so day 30 is January 30. It is for the owner and friends, by shared link. This file lives in the Back Channel project for now and becomes `ROADMAP.md` in the new app's own repository.
 
 ## Rules that keep it useful
 1. **The reading comes first.** Context explains the text and never competes with it. In the first plan, everything outside the reading fits in **five minutes a day**.
@@ -79,7 +79,27 @@ Reading time is at 238 words a minute. Every visual is also available as a plain
 Kings ribbon and Prophet finder are used on many days, so they are built once and reused. Day 6 alone names 488 places, so the map shows at most **seven that matter today**. The rest stay faint until zoomed or searched.
 
 ### Using someone else's plan fairly
-Use the reading order, credit Finochio, and link to the plan and his cheat sheet. Do not copy his daily notes: all context here is original. Before sharing the app publicly under the Shred name, ask him. If the answer is no, it becomes "Whole Bible in 30 days".
+Use the reading order, credit Finochio, and link to the plan and his cheat sheet. Do not copy his daily notes: all context here is original. The owner is asking him about using the Shred name. Until he says yes, the app calls it "Whole Bible in 30 days" and credits him.
+
+## Then and now: the link to Back Channel
+**Goal:** connect what we are reading with what we are living through.
+
+An optional card after the recall questions, outside the five-minute limit. It has one line on the place then, one on the place now, one question to think about, and a link to the Back Channel story or country.
+
+**Example, day 17, using this week's news.** *Then:* Isaiah 18 addresses Cush, the kingdom on the Nile south of Egypt, mostly in today's Sudan. *Now:* Sudan accuses Ethiopia of cross-border attacks. *Think about:* Cush was a power that others sent messengers to. How does that change how you picture the region? (Cush also appears on day 1, in Genesis 2, but where it lies there is debated, so that day gets no card.)
+
+**Three kinds of link are allowed:**
+- **Same place:** the reading names somewhere that is in the news.
+- **Same human question:** exile and refugees, unjust rulers, debt, famine, making peace.
+- **Same pressure:** small kingdoms between empires, control of roads and water.
+
+**Limits that matter more here than anywhere else:**
+- Never say or hint that a news event fulfills a prophecy.
+- Never treat a modern nation as the same thing as an ancient people. Modern Israel, Iran and Egypt are not simply the Israel, Persia and Egypt of the text.
+- Never use a passage to take a side in a current conflict.
+- **"No link today" is a good answer.** The card is left out rather than forced.
+
+**How it works:** the news comes from Back Channel's public data on `main`, so there is no second news run. A test on this week's 11 stories found that matching by country alone "links" 26 of the 30 days, mostly through a passing mention of Egypt. So matches are only suggestions. Claude drafts the card, you approve it, and it stores the story's permanent id so the link still works after the story leaves the front page. News cards carry their date. If Back Channel cannot be reached, the card is hidden.
 
 ## What YouVersion allows
 Checked Dec 30, 2026 against their [developer docs](https://developers.youversion.com/overview) and [terms](https://platform.youversion.com/terms) (modified Aug 17, 2026).
@@ -163,17 +183,37 @@ Points are for finishing and recalling, never for beliefs or for reading fast. R
 | Choose | What next? | Plan builder, more plans | 4 |
 | Remember | How does it fit together? | Threads, quick review | 5 |
 
+## Launch: ready for January 1
+The smallest version worth reading with. It takes the parts of phases 0 and 1 that day 1 needs, and the rest follows while people read.
+
+| In | Waits |
+|---|---|
+| Today with Before and After | Full game, points and ranks |
+| Berean text to read here, and a link to the same day in the Bible App | Other versions |
+| Map from any screen, with searchable places and how sure we are | Route stories beyond Abraham |
+| Days 1–7 written, each with one main visual | Days 8–30, in batches at least three days ahead of readers |
+| Progress saved on the device, and a start date each friend can change | Sync |
+| Then and now, for days with an honest link | |
+
+- **It does not have to wait for GitHub.** The first publish carries days 1–7. Later batches need the new repository, or cost one Netlify publish each.
+- Search engines are asked not to list the site. Anyone with the link can still open it.
+- **If time runs short, cut in this order:** Then and now, reading inside the app, search. Never cut checking the content.
+
+**Done when:** a friend opens the link on their phone, finishes day 1 without help, and sees day 2 the next morning.
+
 ## Phase 0: Foundations
+*What the launch version left out.*
 - New repository, name and commit email. Copy Back Channel's base: `util.js`, panel, progress, game, sync, `validate.py`, `package.py`.
 - Use a neutral storage name from day one. Back Channel is stuck with an old name because renaming loses scores.
 - Import scripts for Bible text (66 files, about 1.3 MB compressed, largest 75 KB), places and coastlines.
 - The map on a real phone, with a light mode for slow ones.
 - Settle the day, route and visual formats, since every later phase writes to them.
-- Send the YouVersion and Finochio emails.
+- Email YouVersion the two questions above.
 
 **Done when:** the live Netlify site opens any chapter and any place on a phone, a content change on GitHub appears without a publish, and it works offline after one visit.
 
 ## Phase 1: The Shred, week one
+*Finishes what launch started.*
 - Today with the Focus view, both ways to read, the strip, and the quick reference drawer.
 - Days 1–7 written, with their visuals and maps, and recall questions.
 - The map from any screen, search, and Abraham's journey as the first route.
@@ -182,7 +222,7 @@ Points are for finishing and recalling, never for beliefs or for reading fast. R
 **Done when:** you read three real days with it, the extras took under five minutes a day, and you did not need to search the web for a name or place.
 
 ## Phase 2: The full Shred
-- Days 8–30, the Kings ribbon and Prophet finder.
+- Days 8–30 (day 8 falls on January 8), the Kings ribbon and Prophet finder.
 - Four routes, ready by the day that needs them: Exodus, Ark, Jesus' ministry, Paul.
 - Play, with Pin it, Put in order and Next stop.
 - *Side feature:* a finish page showing the whole Bible as one timeline and map.
@@ -225,6 +265,7 @@ data/plans/shred.json        30 days: readings, idea, watch-fors, visual, places
 data/routes/paul-1.json      stops, verses, label, alternatives
 data/visuals/kings.json      timelines, tables, trees, floor plans
 data/places.json             trimmed OpenBible data
+data/then-now.json            dated cards with a Back Channel story id
 data/people.json · glossary.json · sources.json
 ```
 
@@ -240,14 +281,14 @@ data/people.json · glossary.json · sources.json
 |---|---|
 | Context grows until it competes with the reading | Hard limits in the validator |
 | Invented or wrong history | Sources required, your review, disputed claims labeled |
-| 30 day packs is a lot of writing | Release by week, always ahead of the reader |
+| 30 day packs is a lot of writing | Release in batches, at least three days ahead of readers. If one is late, that day still works with its reading and map |
+| A news link reads as prophecy or politics | The limits above, your approval, and no card when in doubt |
 | Slow 3D on phones | Flat mode, tested in phase 0 |
 | Terrain service disappears | Flat map works alone, and the source is one line to change |
 
 ## Not planned
 Accounts, comments, leaderboards, verse-by-verse commentary, AI chat and sermon content. Each adds upkeep or pulls attention from the reading.
 
-## Decisions for you
-1. **Name.** "Footsteps" is a placeholder.
-2. **When do you start the Shred?** If it is this January, build a smaller phase 1 first: Focus view, map and *Read elsewhere*, adding day packs as you go.
-3. **Just you, or public?** Public means asking Finochio first.
+## Decisions
+- **Settled:** starts January 1, for friends by link, ties to Back Channel, hosted the same way.
+- **Open:** the name, and Finochio's answer.
