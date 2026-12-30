@@ -2,7 +2,7 @@
 
 **Goal:** someone with no background can open a story, understand why it matters, and remember it a week later.
 
-Status: proposed Dec 28, 2026. Phase 0 started Dec 30, 2026.
+Status: proposed Dec 28, 2026. Phase 0 was built Dec 30, 2026.
 
 ## Rules that keep it useful
 1. **Teach first.** Every feature must help someone understand, connect or remember. If it does none of these, it is cut.

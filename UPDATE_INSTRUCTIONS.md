@@ -7,11 +7,13 @@
 
 It runs only when you type it. Once a week is about right.
 
-## Send the update to your online copy
-The online copy does not change by itself.
-1. Run `python3 scripts/package.py`. It checks the files and makes a fresh copy, `dist/atlas-site.zip`.
+## Send the update to the live site
+**News and country updates:** tell Claude "publish the news". Claude saves the data files to GitHub, and the live site shows them within about five minutes. Netlify is not involved, so this costs nothing there.
+
+**Changes to the site itself** (new features, design): these still go through Netlify, and each one uses 15 of the 300 free monthly credits.
+1. Run `python3 scripts/package.py`. It checks the files and makes `dist/atlas-site.zip`.
 2. Sign in to Netlify, open the **back-channel** project and find **Activity**.
-3. Drag `dist/atlas-site.zip` onto that page, then choose **Publish new version**. The address stays https://back-channel.netlify.app.
+3. Drag `dist/atlas-site.zip` onto that page, then choose **Publish new version**.
 
 ## If something looks wrong
 - Ask Claude to fix it in plain words, such as "the Canada event has the wrong date".
