@@ -1,0 +1,376 @@
+{
+ "family": {
+  "type": "family",
+  "title": "The family of the promise",
+  "lines": [
+   [
+    "Adam",
+    "ten generations to Noah",
+    "GEN.5"
+   ],
+   [
+    "Noah",
+    "ten more, through Shem, to Abraham",
+    "GEN.11"
+   ],
+   [
+    "Abraham",
+    "with Hagar: Ishmael. With Sarah: Isaac",
+    "GEN.21"
+   ],
+   [
+    "Isaac",
+    "with Rebekah: Esau and Jacob",
+    "GEN.25"
+   ],
+   [
+    "Jacob, called Israel",
+    "twelve sons and a daughter, Dinah",
+    "GEN.35"
+   ]
+  ],
+  "groups": [
+   [
+    "Leah",
+    [
+     "Reuben",
+     "Simeon",
+     "Levi",
+     "Judah",
+     "Issachar",
+     "Zebulun"
+    ]
+   ],
+   [
+    "Rachel",
+    [
+     "Joseph",
+     "Benjamin"
+    ]
+   ],
+   [
+    "Bilhah",
+    [
+     "Dan",
+     "Naphtali"
+    ]
+   ],
+   [
+    "Zilpah",
+    [
+     "Gad",
+     "Asher"
+    ]
+   ]
+  ],
+  "mark": [
+   "Judah",
+   "Joseph"
+  ],
+  "note": "Watch Joseph today. Watch Judah for the rest of the Bible: David comes from his line."
+ },
+ "plagues": {
+  "type": "table",
+  "title": "Ten plagues, and who starts to notice",
+  "cols": [
+   "Plague",
+   "What changes",
+   "Where"
+  ],
+  "rows": [
+   [
+    "1. Blood",
+    "The magicians copy it",
+    "EXO.7.22"
+   ],
+   [
+    "2. Frogs",
+    "Pharaoh asks for prayer",
+    "EXO.8.8"
+   ],
+   [
+    "3. Gnats",
+    "The magicians give up: “the finger of God”",
+    "EXO.8.19"
+   ],
+   [
+    "4. Flies",
+    "Goshen, where Israel lives, is spared",
+    "EXO.8.22"
+   ],
+   [
+    "5. Livestock",
+    "Israel’s animals live",
+    "EXO.9.4"
+   ],
+   [
+    "6. Boils",
+    "The magicians cannot even stand",
+    "EXO.9.11"
+   ],
+   [
+    "7. Hail",
+    "Some officials listen. Pharaoh: “I have sinned”",
+    "EXO.9.27"
+   ],
+   [
+    "8. Locusts",
+    "His own officials beg him to give in",
+    "EXO.10.7"
+   ],
+   [
+    "9. Darkness",
+    "He offers to let the people go, but not their herds",
+    "EXO.10.24"
+   ],
+   [
+    "10. Firstborn",
+    "He sends them out in the night",
+    "EXO.12.31"
+   ]
+  ]
+ },
+ "tabernacle": {
+  "type": "plan",
+  "title": "God’s tent, seen from above",
+  "note": "The entrance faces east. The closer you go to the ark, the fewer people may enter. The courtyard is 100 by 50 cubits, roughly 45 by 23 meters.",
+  "items": [
+   [
+    "altar",
+    "Bronze altar",
+    "Everyone’s offerings are burned here, just inside the gate.",
+    "EXO.27.1"
+   ],
+   [
+    "basin",
+    "Basin",
+    "Priests wash before they serve.",
+    "EXO.30.18"
+   ],
+   [
+    "table",
+    "Table of bread",
+    "Twelve loaves, set out fresh each Sabbath.",
+    "LEV.24.5"
+   ],
+   [
+    "lamp",
+    "Lampstand",
+    "Pure gold, kept burning.",
+    "EXO.25.31"
+   ],
+   [
+    "incense",
+    "Incense altar",
+    "Just in front of the veil.",
+    "EXO.30.6"
+   ],
+   [
+    "ark",
+    "The ark",
+    "A gold-covered chest behind the veil. One man enters, once a year.",
+    "EXO.25.10"
+   ]
+  ]
+ },
+ "offerings": {
+  "type": "table",
+  "title": "Five offerings",
+  "cols": [
+   "Offering",
+   "What it is for",
+   "Where"
+  ],
+  "rows": [
+   [
+    "Burnt",
+    "Wholly given to God",
+    "LEV.1.3"
+   ],
+   [
+    "Grain",
+    "A gift from daily food",
+    "LEV.2.1"
+   ],
+   [
+    "Peace",
+    "A shared meal of thanks",
+    "LEV.3.1"
+   ],
+   [
+    "Sin",
+    "Cleansing after an unintended wrong",
+    "LEV.4.2"
+   ],
+   [
+    "Guilt",
+    "Repaying what was damaged, plus a fifth",
+    "LEV.5.16"
+   ]
+  ]
+ },
+ "forty": {
+  "type": "timeline",
+  "title": "Forty years, mostly silent",
+  "items": [
+   [
+    "Year 1, month 3",
+    "Israel reaches Sinai",
+    "EXO.19.1",
+    0
+   ],
+   [
+    "Year 2, month 1",
+    "The tabernacle is set up",
+    "EXO.40.17",
+    3
+   ],
+   [
+    "Year 2, month 2",
+    "They leave Sinai",
+    "NUM.10.11",
+    6
+   ],
+   [
+    "Year 2",
+    "The spies return and Israel refuses",
+    "NUM.14.34",
+    9
+   ],
+   [
+    "About 38 years",
+    "Very little is recorded",
+    "",
+    50
+   ],
+   [
+    "Year 40, month 5",
+    "Aaron dies on Mount Hor",
+    "NUM.33.38",
+    91
+   ],
+   [
+    "Year 40, month 11",
+    "Moses begins his last speeches",
+    "DEU.1.3",
+    97
+   ]
+  ],
+  "note": "Miriam dies in chapter 20. No year is given there, but it is usually read as year 40 too."
+ },
+ "deuteronomy": {
+  "type": "table",
+  "title": "Deuteronomy on one page",
+  "cols": [
+   "Part",
+   "In a line",
+   "Where"
+  ],
+  "rows": [
+   [
+    "Look back",
+    "What happened, and what went wrong",
+    "DEU.1"
+   ],
+   [
+    "The heart of it",
+    "Love God with everything you have",
+    "DEU.6.5"
+   ],
+   [
+    "The laws",
+    "Worship, leaders, justice, the poor",
+    "DEU.12"
+   ],
+   [
+    "The outcome",
+    "Blessing or curse",
+    "DEU.28"
+   ],
+   [
+    "The choice",
+    "“Choose life”",
+    "DEU.30.19"
+   ],
+   [
+    "The song",
+    "So they remember",
+    "DEU.32"
+   ],
+   [
+    "The end",
+    "Moses dies (tomorrow)",
+    "DEU.34"
+   ]
+  ]
+ },
+ "tribes": {
+  "type": "tribes",
+  "title": "Who settled where",
+  "west": [
+   "Asher",
+   "Naphtali",
+   "Zebulun",
+   "Issachar",
+   "Manasseh, west half",
+   "Ephraim",
+   "Dan, then moved north",
+   "Benjamin",
+   "Judah",
+   "Simeon, inside Judah"
+  ],
+  "east": [
+   "Manasseh, east half",
+   "Gad",
+   "Reuben"
+  ],
+  "note": "A rough sketch, north at the top. Levi has forty-eight cities spread among the others. Joseph’s share went to his two sons, Ephraim and Manasseh."
+ },
+ "judges": {
+  "type": "bars",
+  "title": "Years of trouble, years of rest",
+  "cols": [
+   "Trouble",
+   "Rest"
+  ],
+  "rows": [
+   [
+    "Othniel",
+    8,
+    40,
+    "JDG.3.8"
+   ],
+   [
+    "Ehud",
+    18,
+    80,
+    "JDG.3.14"
+   ],
+   [
+    "Deborah",
+    20,
+    40,
+    "JDG.4.3"
+   ],
+   [
+    "Gideon",
+    7,
+    40,
+    "JDG.6.1"
+   ],
+   [
+    "Jephthah",
+    18,
+    0,
+    "JDG.10.8"
+   ],
+   [
+    "Samson",
+    40,
+    0,
+    "JDG.13.1"
+   ]
+  ],
+  "note": "After Gideon, Judges never again says the land had rest. The six and twenty years Jephthah and Samson led are not called rest."
+ }
+}

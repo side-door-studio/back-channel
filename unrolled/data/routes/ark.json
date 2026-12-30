@@ -1,0 +1,50 @@
+{
+ "id": "ark",
+ "title": "The ark is captured",
+ "intro": "Part one of the ark tracker: seven months in enemy hands, from 1 Samuel 4–7.",
+ "stops": [
+  {
+   "place": "aa4680a",
+   "ref": "1SA.4.4",
+   "label": "named",
+   "text": "The ark is carried out of the tent to the battlefield."
+  },
+  {
+   "place": "abfdefc",
+   "ref": "1SA.4.1",
+   "label": "proposed",
+   "text": "Israel is defeated and the ark is taken.",
+   "alt": "This site is likely, but not certain."
+  },
+  {
+   "place": "a30c937",
+   "ref": "1SA.5.1",
+   "label": "named",
+   "text": "It is set beside the idol Dagon, which falls on its face."
+  },
+  {
+   "place": "a18873f",
+   "ref": "1SA.5.8",
+   "label": "named",
+   "text": "Moved here, and the people fall ill."
+  },
+  {
+   "place": "a3fc47a",
+   "ref": "1SA.5.10",
+   "label": "named",
+   "text": "Ekron does not want it either."
+  },
+  {
+   "place": "a3b5b53",
+   "ref": "1SA.6.12",
+   "label": "named",
+   "text": "Two cows pull it home on a new cart."
+  },
+  {
+   "place": "a9bba61",
+   "ref": "1SA.7.1",
+   "label": "named",
+   "text": "It stays in Abinadab’s house for twenty years."
+  }
+ ]
+}

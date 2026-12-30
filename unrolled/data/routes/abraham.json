@@ -1,0 +1,71 @@
+{
+ "id": "abraham",
+ "title": "Abraham’s journey",
+ "intro": "From a city in the east to a burial cave in Hebron. The stops are named in Genesis. The roads between them are our best guess.",
+ "stops": [
+  {
+   "place": "a6cf75c",
+   "ref": "GEN.11.31",
+   "label": "proposed",
+   "text": "His father Terah leaves Ur with the family.",
+   "alt": "Urfa, in Turkey, is the other main candidate."
+  },
+  {
+   "place": "a6d9af3",
+   "ref": "GEN.11.31",
+   "label": "named",
+   "text": "They stop here and settle. Later God tells Abram to go."
+  },
+  {
+   "place": "adf74d4",
+   "ref": "GEN.12.6",
+   "label": "named",
+   "text": "First stop in Canaan. God promises him this land."
+  },
+  {
+   "place": "a64f355",
+   "ref": "GEN.12.8",
+   "label": "named",
+   "text": "He camps between Bethel and Ai and builds an altar."
+  },
+  {
+   "place": "af301ca",
+   "ref": "GEN.12.10",
+   "label": "named",
+   "text": "A famine drives him south. The exact place is not given."
+  },
+  {
+   "place": "a85151a",
+   "ref": "GEN.13.18",
+   "label": "named",
+   "text": "Back in Canaan, he settles by the oaks of Mamre."
+  },
+  {
+   "place": "a3f5814",
+   "ref": "GEN.20.1",
+   "label": "proposed",
+   "text": "He stays among a foreign king’s people.",
+   "alt": "The site of Gerar is likely, not certain."
+  },
+  {
+   "place": "a075d61",
+   "ref": "GEN.21.33",
+   "label": "named",
+   "text": "He makes a treaty over a well and plants a tree.",
+   "alt": "The town is well known. Which nearby site held Abraham’s well is less clear."
+  },
+  {
+   "place": "adaf385",
+   "ref": "GEN.22.2",
+   "label": "tradition",
+   "text": "He is asked to offer Isaac, and is stopped.",
+   "alt": "2 Chronicles 3:1 puts Mount Moriah in Jerusalem. Samaritan tradition says Mount Gerizim."
+  },
+  {
+   "place": "a85151a",
+   "ref": "GEN.23.19",
+   "label": "named",
+   "text": "He buys a cave to bury Sarah. It is the first piece of the land he owns."
+  }
+ ]
+}

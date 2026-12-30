@@ -1,0 +1,20 @@
+// One function per kind of visual. Every visual is real text, so it also works with a screen reader.
+import { h, s } from './util.js'; import { D, label } from './data.js';
+export const refLink = (ref, app) => ref ? h('button', { class: 'ref', type: 'button', onclick: () => app.read(ref) }, label(ref)) : '';
+const KIND = {
+  table: (v, app) => h('table', {}, h('thead', {}, h('tr', {}, v.cols.map(c => h('th', { scope: 'col' }, c)))), h('tbody', {}, v.rows.map(r => h('tr', {}, r.map((c, i) => h('td', {}, i === r.length - 1 ? refLink(c, app) : c)))))),
+  family: (v, app) => h('ol', { class: 'fam' }, v.lines.map(([a, b, r]) => h('li', {}, h('b', {}, a), b, ' (', refLink(r, app), ')')), h('li', {}, h('div', { class: 'sons' }, v.groups.map(([m, kids]) => h('div', {}, h('b', {}, m + '’s sons'), kids.map((k, i) => [i ? ', ' : '', v.mark.includes(k) ? h('mark', {}, k) : k])))))),
+  timeline: (v, app) => h('ol', { class: 'time' }, v.items.map(([w, t, r]) => h('li', { class: r ? '' : 'gap' }, h('span', { class: 'w' }, w), h('span', {}, t, ' ', refLink(r, app))))),
+  bars: (v, app) => h('div', {}, h('ol', { class: 'bars' }, v.rows.map(([n, a, b, r]) => h('li', {}, h('b', {}, n, h('br'), refLink(r, app)), h('i', { style: { '--n': a, '--c': 'var(--red)' } }, `${a} years of trouble`), h('i', { style: { '--n': b, '--c': 'var(--link)' } }, b ? `${b} years of rest` : 'No rest recorded'))))),
+  tribes: v => h('div', { class: 'tribes' }, h('ol', { 'aria-label': 'West of the Jordan, north to south' }, v.west.map(x => h('li', {}, x))), h('div', { class: 'river' }, 'Jordan River'), h('ol', { 'aria-label': 'East of the Jordan, north to south' }, v.east.map(x => h('li', {}, x)))),
+  plan(v, app) {
+    const say = h('div', { class: 'say', 'aria-live': 'polite' }), P = { altar: [420, 74, 40, 40], basin: [350, 82, 24, 24], table: [246, 62, 26, 14], lamp: [246, 116, 26, 14], incense: [190, 88, 14, 16], ark: [128, 82, 26, 28] }, nodes = {};
+    const show = id => { const x = v.items.find(i => i[0] === id); for (const k in nodes) nodes[k].classList.toggle('sel', k === id); say.replaceChildren(h('b', {}, x[1]), h('p', {}, x[2], ' ', refLink(x[3], app))); };
+    const c = { stroke: 'currentColor', fill: 'none', 'stroke-width': 2 }, fills = { altar: '#a5682a', basin: '#a5682a', table: '#c79a2b', lamp: '#c79a2b', incense: '#c79a2b', ark: '#c79a2b' };
+    const svg = s('svg', { viewBox: '0 0 520 200', role: 'group', 'aria-label': v.title }, s('rect', { x: 10, y: 10, width: 490, height: 172, ...c, 'stroke-dasharray': '3 5' }), s('line', { x1: 500, y1: 68, x2: 500, y2: 124, stroke: 'var(--bg)', 'stroke-width': 6 }), s('rect', { x: 100, y: 52, width: 200, height: 88, stroke: 'currentColor', 'stroke-width': 2, fill: 'var(--tint)' }), s('rect', { x: 100, y: 52, width: 78, height: 88, fill: '#6b1f63' }), s('line', { x1: 178, y1: 52, x2: 178, y2: 140, stroke: 'var(--scarlet)', 'stroke-width': 4 }),
+      s('text', { x: 100, y: 44, fill: 'currentColor' }, 'Most Holy Place'), s('text', { x: 212, y: 156, fill: 'currentColor' }, 'Holy Place'), s('text', { x: 24, y: 172, fill: 'currentColor' }, 'Courtyard'), s('text', { x: 512, y: 122, fill: 'currentColor', transform: 'rotate(-90 512 122)' }, 'East gate'),
+      v.items.map(([id, name]) => { const [x, y, w, k] = P[id]; return nodes[id] = s('g', { role: 'button', tabindex: 0, 'aria-label': name, onclick: () => show(id), onkeydown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(id); } } }, s('rect', { x: x - 9, y: y - 9, width: w + 18, height: k + 18, fill: 'transparent' }), s('rect', { class: 'hit', x, y, width: w, height: k, rx: id === 'basin' ? 12 : 2, fill: fills[id], stroke: '#0008' })); }));
+    show('ark'); return h('div', { class: 'plan' }, svg, h('div', { class: 'chips' }, v.items.map(([id, name]) => h('button', { type: 'button', onclick: () => show(id) }, name))), say);
+  }
+};
+export const visual = (id, app) => { const v = D.visuals[id]; return h('section', { class: 'vis' }, h('h3', {}, v.title), KIND[v.type](v, app), v.note && h('p', { class: 'small' }, v.note)); };
