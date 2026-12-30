@@ -1,0 +1,132 @@
+{
+ "id": "riyadh-houthi",
+ "title": "Debris from a Houthi missile kills two in Riyadh",
+ "date": "2026-12-26",
+ "thread": "yemen-red-sea",
+ "category": "defense",
+ "region": "Middle East & South/Central Asia",
+ "lat": 24.71,
+ "lon": 46.67,
+ "lead": false,
+ "countries": [
+  "saudi-arabia",
+  "yemen",
+  "iran"
+ ],
+ "summary": "Saudi civil defense says debris from an intercepted missile killed two women and injured 24 people. The Houthis said they were retaliating for Saudi strikes on power plants in Yemen. Yemen's government separately accused the Houthis of a deadly drone strike on a school sheltering displaced people in Taiz.",
+ "whyItMatters": "The 2022 truce has collapsed, and attacks are reaching both capitals. The fighting also threatens Red Sea ports and shipping.",
+ "disputed": "Each side blames the other for civilian deaths in Yemen, and several of those claims have not been verified.",
+ "terms": [
+  "Proxy",
+  "Axis of Resistance",
+  "Chokepoint"
+ ],
+ "sources": [
+  {
+   "name": "AFP via France 24",
+   "url": "https://www.france24.com/en/live-news/20261226-houthi-missile-debris-kills-2-in-saudi-capital"
+  },
+  {
+   "name": "The National",
+   "url": "https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh"
+  },
+  {
+   "name": "Arab News",
+   "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856"
+  }
+ ],
+ "roots": [
+  {
+   "when": "2014–15",
+   "title": "The war begins",
+   "text": "The Houthis seized Yemen's capital, Sanaa. A Saudi-led coalition intervened for the government."
+  },
+  {
+   "when": "April 2022",
+   "title": "A truce",
+   "text": "The UN brokered a truce that greatly reduced fighting, even after its formal term ended."
+  },
+  {
+   "when": "July 2026",
+   "title": "The truce collapses",
+   "text": "Cross-border attacks resumed amid the wider war involving Iran."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "truce",
+   "label": "A new truce",
+   "assumption": "Oman or the UN brokers a pause in cross-border attacks.",
+   "domestic": {
+    "who": "Saudi Arabia",
+    "text": "Investment plans and air travel could steady."
+   },
+   "regional": {
+    "who": "Yemen",
+    "text": "Fuel and food imports through Hodeidah could rise, easing shortages."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Shipping lines could keep returning to the Red Sea and Suez route."
+   },
+   "waves": [
+    [
+     "saudi-arabia",
+     "yemen"
+    ],
+    [
+     "oman",
+     "united-arab-emirates"
+    ],
+    [
+     "egypt",
+     "iran"
+    ]
+   ]
+  },
+  {
+   "id": "ports",
+   "label": "Red Sea ports become targets",
+   "assumption": "The Houthis act on threats against Jeddah and other ports.",
+   "domestic": {
+    "who": "Saudi Arabia",
+    "text": "Exports that were moved west to avoid Hormuz could be exposed on this coast too."
+   },
+   "regional": {
+    "who": "Yemen and the Horn of Africa",
+    "text": "Aid deliveries could be cut, and Djibouti and Eritrea could see more naval traffic."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Ships could return to the longer route around Africa, adding days and cost to Asia–Europe trade."
+   },
+   "waves": [
+    [
+     "saudi-arabia",
+     "yemen"
+    ],
+    [
+     "djibouti",
+     "eritrea",
+     "egypt"
+    ],
+    [
+     "india",
+     "germany",
+     "china"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "What did the 2022 truce in Yemen largely stop until July 2026?",
+  "choices": [
+   "Cross-border strikes between the Houthis and Saudi Arabia",
+   "Oil exports from Saudi Arabia",
+   "Elections in Yemen",
+   "Trade through Suez"
+  ],
+  "answer": 0,
+  "explain": "Attacks on both sides of the border resumed after it collapsed."
+ }
+}

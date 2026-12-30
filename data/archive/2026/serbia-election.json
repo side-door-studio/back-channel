@@ -1,0 +1,131 @@
+{
+ "id": "serbia-election",
+ "title": "Student-backed Radomir Saičić wins Serbia's presidency",
+ "date": "2026-12-27",
+ "thread": "serbia-politics",
+ "category": "leadership",
+ "region": "Europe",
+ "lat": 44.8,
+ "lon": 20.46,
+ "lead": false,
+ "countries": [
+  "serbia",
+  "russia",
+  "hungary"
+ ],
+ "summary": "The Student List candidate won about 85% of the vote in a near-complete count. Former president Aleksandar Vučić's Progressive Party boycotted, and turnout was about 33%. The movement won parliament in October and has put forward former central bank chief Dejan Šoškić as prime minister.",
+ "whyItMatters": "A protest movement now holds both the presidency and a parliamentary majority in a country that balances EU membership talks with ties to Russia and China.",
+ "disputed": "Results are preliminary. Supporters see a clear mandate, while critics point to the boycott and low turnout.",
+ "terms": [
+  "Hedging",
+  "Rule of law (EU)",
+  "Coalition government"
+ ],
+ "sources": [
+  {
+   "name": "AP via ABC News",
+   "url": "https://abcnews.com/International/wireStory/early-official-tally-confirms-student-candidate-saicic-won-139205685"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+  },
+  {
+   "name": "N1",
+   "url": "https://n1info.rs/english/news/cupic-formally-proposes-dejan-soskic-for-pm-designate-new-government-expected-by-mid-january/"
+  }
+ ],
+ "roots": [
+  {
+   "when": "Nov 2024",
+   "title": "A station roof collapses",
+   "text": "The disaster in Novi Sad killed 16 people. Students blamed corruption and led months of protests."
+  },
+  {
+   "when": "Sept 2026",
+   "title": "Vučić steps down",
+   "text": "He resigned as president to run for prime minister, which triggered early elections."
+  },
+  {
+   "when": "Oct 2026",
+   "title": "Parliament changes hands",
+   "text": "The Student List won 140 of 250 seats on Oct 25."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "eu-track",
+   "label": "The new government turns to EU reforms",
+   "assumption": "Šoškić is confirmed and puts court and anti-corruption laws first.",
+   "domestic": {
+    "who": "Serbia",
+    "text": "EU funds and investment could rise, while reforms could unsettle firms and officials tied to the old system."
+   },
+   "regional": {
+    "who": "Western Balkans",
+    "text": "Kosovo talks could restart, and other candidates could face pressure to keep pace."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Brussels would gain a test of whether enlargement is still a working offer. Moscow could lose some influence."
+   },
+   "waves": [
+    [
+     "serbia"
+    ],
+    [
+     "montenegro",
+     "bosnia-and-herzegovina",
+     "north-macedonia",
+     "hungary"
+    ],
+    [
+     "russia",
+     "germany",
+     "china"
+    ]
+   ]
+  },
+  {
+   "id": "stall",
+   "label": "The movement splits in office",
+   "assumption": "Disagreements over Kosovo, Russia or the economy slow the government.",
+   "domestic": {
+    "who": "Serbia",
+    "text": "Budget and investment decisions could be delayed, and protests could return."
+   },
+   "regional": {
+    "who": "Western Balkans",
+    "text": "Regional talks could pause while neighbors wait for a clear partner in Belgrade."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Russia, China and the EU could each deepen ties with different factions."
+   },
+   "waves": [
+    [
+     "serbia"
+    ],
+    [
+     "montenegro",
+     "bosnia-and-herzegovina"
+    ],
+    [
+     "russia",
+     "china"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "What did the Student List already control before the presidential vote?",
+  "choices": [
+   "A majority in parliament",
+   "The central bank",
+   "The army",
+   "Kosovo's government"
+  ],
+  "answer": 0,
+  "explain": "It won 140 of 250 seats in the October 25 parliamentary election."
+ }
+}

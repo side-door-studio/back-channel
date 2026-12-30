@@ -1,0 +1,62 @@
+#stage,#globe,#map2d{position:fixed;inset:0}
+#globe canvas{display:block;outline:none}
+#globe .scene-tooltip{font:13px var(--body)!important}
+#list{position:absolute;inset:0;overflow:auto;padding:calc(84px + var(--st)) max(24px,var(--sr)) calc(110px + var(--sb)) max(24px,var(--sl));background:var(--space)}
+#map2d{display:grid;place-items:center;padding:80px 16px 96px;background:radial-gradient(ellipse at 50% 40%,#0b1a24,#05080d 75%)}
+#map2d svg{width:100%;height:100%;max-width:1500px;touch-action:none}
+#top{position:fixed;z-index:20;top:calc(var(--gap) + var(--st));left:calc(var(--gap) + var(--sl));right:calc(var(--gap) + var(--sr));display:grid;grid-template-columns:330px minmax(0,440px) 1fr;gap:var(--gap);align-items:center;pointer-events:none}
+#top>*{pointer-events:auto}
+#brand{font:600 22px/1.1 var(--display);letter-spacing:-.01em;justify-self:start;text-shadow:0 1px 14px #05080d}
+#rank{justify-self:end}
+#week{position:fixed;z-index:10;left:calc(var(--gap) + var(--sl));top:calc(66px + var(--st));bottom:calc(var(--gap) + var(--sb));width:330px;border-radius:var(--r);display:flex;flex-direction:column;overflow:hidden;transition:transform .45s var(--ease),opacity .3s}
+body.noweek #week{transform:translateX(-112%);opacity:0;visibility:hidden}
+#panel{position:fixed;z-index:30;right:calc(var(--gap) + var(--sr));top:calc(66px + var(--st));bottom:calc(var(--gap) + var(--sb));width:min(430px,calc(100vw - 28px));border-radius:var(--r);display:flex;flex-direction:column;overflow:hidden;animation:slide .45s var(--ease)}
+@keyframes slide{from{transform:translateX(40px);opacity:0}}
+#grip{display:none}
+#panel-head{display:flex;align-items:center;gap:8px;padding:12px 12px 10px 18px;border-bottom:1px solid var(--hair)}
+#panel-title{flex:1;min-width:0;font:600 21px/1.2 var(--display);outline:none;text-wrap:balance}
+#panel-body{overflow:auto;padding:16px 18px 24px;flex:1;overscroll-behavior:contain}
+.icon{width:36px;height:36px;flex:none;border-radius:9px;font-size:22px;line-height:1;display:grid;place-items:center;color:var(--soft)}
+.icon:hover{background:var(--raise);color:var(--ink)}
+#dock{position:fixed;z-index:20;bottom:calc(var(--gap) + var(--sb));left:50%;transform:translateX(-50%);display:flex;border-radius:14px;padding:5px;gap:2px}
+#legend{position:fixed;z-index:9;bottom:calc(78px + var(--sb));left:50%;transform:translateX(-50%);border-radius:10px;padding:8px 14px;max-width:min(620px,calc(100vw - 28px));font-size:12.5px}
+#mission{position:fixed;z-index:25;top:calc(74px + var(--st));left:50%;transform:translateX(-50%);border-radius:14px;padding:14px 20px;text-align:center;min-width:280px;max-width:calc(100vw - 28px)}
+#toast{position:fixed;z-index:60;left:50%;bottom:calc(92px + var(--sb));transform:translate(-50%,12px);background:var(--ink);color:var(--space);padding:9px 16px;border-radius:9px;font-weight:500;opacity:0;pointer-events:none;transition:.3s;max-width:calc(100vw - 32px)}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#pop{position:fixed;z-index:70;width:min(300px,calc(100vw - 24px));padding:12px 14px;border-radius:10px;font-size:14px;background:var(--solid);box-shadow:0 12px 40px rgba(0,0,0,.6)}
+#pop b{display:block;font:600 16px var(--display);margin-bottom:3px}
+#loader{position:fixed;inset:0;z-index:50;display:grid;place-content:center;gap:14px;background:var(--space);transition:opacity .9s;font:500 20px var(--display);text-align:center}
+#loader i{width:190px;height:2px;background:linear-gradient(90deg,transparent,var(--rim),transparent);background-size:50% 100%;background-repeat:no-repeat;animation:load 1.2s linear infinite}
+@keyframes load{from{background-position:-100% 0}to{background-position:200% 0}}
+#loader.done{opacity:0;pointer-events:none}
+#dock,#legend,#toast,#mission{transition:left .4s var(--ease),opacity .3s,transform .3s}
+@media (min-width:760px){body.open :is(#dock,#legend,#toast){left:calc((100vw - 444px)/2)} body:not(.noweek):not(.open) :is(#dock,#legend,#toast,#mission){left:calc((100vw + 344px)/2)}}
+@media (min-width:1121px){body.open:not(.noweek) :is(#dock,#legend,#toast){left:calc((100vw - 100px)/2)}}
+/* Medium screens: the week list yields to an open dossier */
+@media (min-width:760px) and (max-width:1120px){#top{grid-template-columns:auto 1fr auto} body.open #week{transform:translateX(-112%);opacity:0;visibility:hidden}}
+/* Phones: one bottom sheet at a time, dock becomes a tab bar */
+@media (max-width:759px){
+  #top{grid-template-columns:minmax(0,1fr) auto;gap:8px 10px}
+  #brand{font-size:18px} #search{grid-column:1/-1;grid-row:2}
+  #week{display:none}
+  #dock{left:0;right:0;bottom:0;transform:none;border-radius:0;border-width:1px 0 0;justify-content:space-around;padding:4px 6px calc(4px + var(--sb));z-index:40}
+  #panel{left:0;right:0;top:auto;bottom:calc(58px + var(--sb));width:auto;height:var(--sheet,52dvh);max-height:calc(100dvh - 70px - var(--st) - var(--sb));border-radius:18px 18px 0 0;border-width:1px 0 0;animation:rise .4s var(--ease);transition:height .35s var(--ease)}
+  #panel.drag{transition:none}
+  #grip{display:block;height:20px;flex:none;touch-action:none;cursor:grab}
+  #grip::before{content:"";display:block;width:42px;height:4px;border-radius:4px;background:var(--faint);margin:8px auto 0}
+  #panel-head{padding-top:2px;touch-action:none}
+  .icon{width:44px;height:44px}
+  #legend{bottom:calc(70px + var(--sb));left:12px;right:12px;transform:none} body.open #legend{display:none}
+  #mission{top:calc(108px + var(--st));padding:10px 16px}
+  #map2d{padding:120px 6px 80px}
+  #list{padding-top:calc(118px + var(--st));padding-inline:14px}
+}
+@keyframes rise{from{transform:translateY(60px);opacity:0}}
+/* The list and flat map make room for the side panels */
+@media (min-width:760px){
+  body[data-view=list] #week{display:none}
+  body[data-view=list]:not(.open) :is(#dock,#legend,#toast){left:50%!important}
+  body[data-view=list].open #list{padding-right:470px}
+  body[data-view=map]:not(.noweek) #map2d{padding-left:358px} body[data-view=map].open #map2d{padding-right:458px}
+}
+@media (min-width:760px) and (max-width:1120px){body[data-view=map].open #map2d{padding-left:16px}}

@@ -1,0 +1,127 @@
+{
+ "id": "canada-auto-tariff",
+ "title": "Canada nears a Jan 1 deadline for 50% US tariffs on cars",
+ "date": "2026-12-22",
+ "thread": "north-america-trade",
+ "category": "trade",
+ "region": "Americas",
+ "lat": 42.31,
+ "lon": -83.04,
+ "lead": false,
+ "countries": [
+  "canada",
+  "united-states",
+  "mexico"
+ ],
+ "summary": "US tariffs on Canadian cars, trucks and parts are set to double from 25% to 50% on Jan 1 unless there is a deal. The US ambassador said the date could slip if talks progress. Prime Minister Mark Carney said the sides were \"almost there\" but that Canada would not accept a bad deal.",
+ "whyItMatters": "Car parts cross the US–Canada border several times before a vehicle is finished, so a tariff at the border falls on factories in both countries.",
+ "disputed": "As of late last week, no order putting the higher tariff into effect had been reported.",
+ "terms": [
+  "USMCA"
+ ],
+ "sources": [
+  {
+   "name": "WCAX",
+   "url": "https://www.wcax.com/2026/12/18/trump-could-delay-50-tariffs-canadian-vehicles-us-ambassador-says/"
+  },
+  {
+   "name": "NetNewsLedger",
+   "url": "https://www.netnewsledger.com/2026/12/21/u-s-ambassador-holds-out-possibility-of-delay-to-threatened-canadian-auto-tariffs/"
+  },
+  {
+   "name": "Quartz",
+   "url": "https://qz.com/us-canada-auto-tariff-talks-stall-deadline-122126"
+  }
+ ],
+ "roots": [
+  {
+   "when": "1965",
+   "title": "The Auto Pact",
+   "text": "Canada and the US removed most tariffs on cars and parts, tying their factories together."
+  },
+  {
+   "when": "1994–2020",
+   "title": "NAFTA, then USMCA",
+   "text": "Mexico joined the integrated market, and USMCA later raised the share of a car that must be made in the region."
+  },
+  {
+   "when": "2025",
+   "title": "Tariffs return",
+   "text": "The US placed a 25% duty on imported vehicles. Talks to lift it have started and stalled since."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "takes-effect",
+   "label": "The 50% rate begins",
+   "assumption": "No deal or delay by Jan 1.",
+   "domestic": {
+    "who": "Canada",
+    "text": "Ontario plants could cut shifts, and Ottawa could offer support to workers or respond with its own duties."
+   },
+   "regional": {
+    "who": "United States and Mexico",
+    "text": "Michigan and Ohio suppliers could lose orders, while some production could move to Mexico or the US."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Other exporters could read it as a sign that existing trade agreements offer limited protection."
+   },
+   "waves": [
+    [
+     "canada",
+     "united-states"
+    ],
+    [
+     "mexico"
+    ],
+    [
+     "japan",
+     "south-korea",
+     "germany"
+    ]
+   ]
+  },
+  {
+   "id": "delay",
+   "label": "A delay or partial deal",
+   "assumption": "Washington postpones the increase or agrees quotas.",
+   "domestic": {
+    "who": "Canada",
+    "text": "Plants would keep running, but companies could keep holding back investment."
+   },
+   "regional": {
+    "who": "United States and Mexico",
+    "text": "Attention would shift to the wider USMCA review, where Mexico has its own disputes."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Partners could conclude that deadlines are a negotiating tool and wait them out."
+   },
+   "waves": [
+    [
+     "canada",
+     "united-states"
+    ],
+    [
+     "mexico"
+    ],
+    [
+     "brazil",
+     "japan"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "Why would a US tariff on Canadian cars also affect US factories?",
+  "choices": [
+   "Parts cross the border several times during assembly",
+   "Canada owns most US car plants",
+   "US plants use Canadian dollars",
+   "Tariffs apply to both sides automatically"
+  ],
+  "answer": 0,
+  "explain": "Supply chains have been integrated since the 1965 Auto Pact."
+ }
+}

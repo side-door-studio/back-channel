@@ -1,0 +1,28 @@
+:root{
+  color-scheme:dark;
+  --space:#05080D; --ocean:#0B1A24; --land:#1D2C35;
+  --ink:#E8EEF0; --soft:#A9B8BF; --faint:#81929B;
+  --glass:rgba(12,20,27,.72); --solid:#0E181F; --raise:rgba(255,255,255,.06); --hair:rgba(190,215,222,.16);
+  --rim:#6FB3BF; --trade:#5CC8D7; --diplo:#AE9BE0; --amber:#E0AE58; --conflict:#EE7F7F; --good:#6CC2AC;
+  --display:"IBM Plex Serif",Georgia,serif; --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --r:12px; --gap:14px; --ease:cubic-bezier(.2,.8,.2,1);
+  --st:env(safe-area-inset-top,0px); --sb:env(safe-area-inset-bottom,0px); --sl:env(safe-area-inset-left,0px); --sr:env(safe-area-inset-right,0px);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;background:var(--space);color:var(--ink);font:15px/1.5 var(--body);overflow:hidden;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:inherit}
+h2,h3,h4,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:var(--trade)}
+:focus-visible{outline:2px solid var(--trade);outline-offset:2px;border-radius:4px}
+.glass{background:var(--glass);border:1px solid var(--hair);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3)}
+body.low .glass{background:var(--solid);backdrop-filter:none;-webkit-backdrop-filter:none}
+@media (prefers-reduced-transparency:reduce){.glass{background:var(--solid);backdrop-filter:none;-webkit-backdrop-filter:none}}
+.skip{position:fixed;left:12px;top:-60px;z-index:99;background:var(--ink);color:var(--space);padding:10px 14px;border-radius:8px}
+.skip:focus{top:12px}
+.nojs{position:fixed;inset:40% 20px auto;text-align:center}
+::selection{background:var(--rim);color:var(--space)}
+*{scrollbar-width:thin;scrollbar-color:rgba(190,215,222,.25) transparent}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}

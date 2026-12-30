@@ -1,0 +1,129 @@
+{
+ "id": "fico-putin-gas",
+ "title": "Slovakia's Fico meets Putin days before an EU ban on Russian LNG",
+ "date": "2026-12-28",
+ "thread": "europe-russia-energy",
+ "category": "resource",
+ "region": "Europe",
+ "lat": 55.75,
+ "lon": 37.62,
+ "lead": false,
+ "countries": [
+  "slovakia",
+  "russia",
+  "hungary",
+  "ukraine"
+ ],
+ "summary": "Prime Minister Robert Fico met Vladimir Putin in Moscow and restated his opposition to the EU's phase-out of Russian gas. A ban on Russian liquefied gas starts on Jan 1, with pipeline gas to follow later in 2027. Slovakia and Hungary are challenging the ban at the EU's top court.",
+ "whyItMatters": "Slovakia and Hungary are described as Russia's last two pipeline gas customers in the EU, so their position tests how united the bloc is on energy and Ukraine.",
+ "disputed": "Fico's claim that the EU and Russia need each other was rejected by Poland's Donald Tusk. No agreement was announced.",
+ "terms": [
+  "EU",
+  "Sanctions",
+  "Strategic autonomy"
+ ],
+ "sources": [
+  {
+   "name": "Kyiv Independent",
+   "url": "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/"
+  },
+  {
+   "name": "IEU Monitoring",
+   "url": "https://ieu-monitoring.com/editorial/fico-meets-putin-in-moscow-challenges-eu-phase-out-of-russian-energy-imports/1257186"
+  }
+ ],
+ "roots": [
+  {
+   "when": "2022",
+   "title": "Europe cuts back",
+   "text": "After Russia's full-scale invasion of Ukraine, most EU countries sharply reduced Russian gas."
+  },
+  {
+   "when": "Jan 2025",
+   "title": "The Ukraine route closes",
+   "text": "A transit deal expired and Russian gas stopped flowing through Ukraine, which angered Slovakia."
+  },
+  {
+   "when": "2027",
+   "title": "A legal deadline",
+   "text": "EU rules end Russian liquefied gas imports first and pipeline gas later in the year."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "ban-stands",
+   "label": "The court lets the ban stand",
+   "assumption": "Slovakia and Hungary have to switch suppliers during 2027.",
+   "domestic": {
+    "who": "Slovakia",
+    "text": "Energy costs could rise during the switch, a sensitive issue before the September election."
+   },
+   "regional": {
+    "who": "Central Europe",
+    "text": "Austria, Czechia and Poland could earn more from moving gas from other sources."
+   },
+   "global": {
+    "who": "Global",
+    "text": "US, Qatari and Norwegian gas would fill more of Europe's demand, tying prices closer to world markets."
+   },
+   "waves": [
+    [
+     "slovakia",
+     "hungary"
+    ],
+    [
+     "austria",
+     "czechia",
+     "poland"
+    ],
+    [
+     "norway",
+     "qatar",
+     "united-states"
+    ]
+   ]
+  },
+  {
+   "id": "exemption",
+   "label": "The two countries win an exemption",
+   "assumption": "A ruling or political deal lets pipeline gas continue.",
+   "domestic": {
+    "who": "Slovakia",
+    "text": "Prices could stay lower in the short term, with continued reliance on one route."
+   },
+   "regional": {
+    "who": "Central Europe",
+    "text": "Neighbors could object that the costs of the policy are being shared unevenly."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Russia would keep some revenue and influence, and other EU sanctions could face similar challenges."
+   },
+   "waves": [
+    [
+     "slovakia",
+     "hungary"
+    ],
+    [
+     "czechia",
+     "poland",
+     "ukraine"
+    ],
+    [
+     "russia"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "Which Russian fuel does the EU ban first, from January 1, 2027?",
+  "choices": [
+   "Liquefied natural gas",
+   "Pipeline gas",
+   "Uranium",
+   "Coal"
+  ],
+  "answer": 0,
+  "explain": "Pipeline gas follows later in 2027."
+ }
+}

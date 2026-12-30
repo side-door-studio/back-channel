@@ -1,0 +1,194 @@
+{
+ "schemaVersion": 1,
+ "daily": [
+  "locate",
+  "compare",
+  "match",
+  "locate",
+  "news"
+ ],
+ "xp": {
+  "locate": 30,
+  "compare": 20,
+  "match": 30,
+  "news": 25,
+  "decision": 25
+ },
+ "metrics": [
+  {
+   "key": "gdp",
+   "question": "Which economy is larger?",
+   "unit": "GDP"
+  },
+  {
+   "key": "population",
+   "question": "Which country has more people?",
+   "unit": "population"
+  },
+  {
+   "key": "defense",
+   "question": "Which spends a larger share of its economy on defense?",
+   "unit": "defense share of GDP"
+  },
+  {
+   "key": "trade",
+   "question": "Which economy depends more on trade?",
+   "unit": "trade share of GDP"
+  }
+ ],
+ "matchPool": [
+  "NATO",
+  "Article 5",
+  "BRICS",
+  "SCO",
+  "CSTO",
+  "ASEAN",
+  "GCC",
+  "OPEC+",
+  "ECOWAS",
+  "Quad",
+  "AUKUS",
+  "Five Eyes",
+  "USMCA",
+  "Abraham Accords",
+  "Compact of Free Association",
+  "Budapest Memorandum",
+  "Taiwan Relations Act",
+  "Oslo Accords",
+  "Camp David Accords",
+  "Monroe Doctrine",
+  "Korean Armistice",
+  "One China policy",
+  "Two-state solution",
+  "Extended deterrence",
+  "Article 9",
+  "2016 FARC peace deal"
+ ],
+ "decisions": [
+  {
+   "id": "strait-closure",
+   "title": "The narrow strait",
+   "setup": "You advise the government of a fictional island nation that imports 80% of its fuel. A nearby strait has just closed.",
+   "options": [
+    {
+     "label": "Release emergency fuel stocks",
+     "domestic": "Prices steady for some weeks, but reserves shrink.",
+     "regional": "Neighbors without reserves may ask you to share.",
+     "global": "A small signal of calm to the market."
+    },
+    {
+     "label": "Join a naval escort mission",
+     "domestic": "Ships may move sooner, at a military and budget cost.",
+     "regional": "Some neighbors welcome it. Others see you taking sides.",
+     "global": "Adds weight to free navigation, and to the risk of a clash."
+    },
+    {
+     "label": "Offer to mediate",
+     "domestic": "Shortages continue while talks run.",
+     "regional": "You may gain standing as an honest broker.",
+     "global": "Could open a channel larger powers cannot."
+    }
+   ]
+  },
+  {
+   "id": "rare-metal",
+   "title": "The rare metal",
+   "setup": "Your fictional country finds a large deposit of a metal used in batteries. Two rival powers want exclusive access.",
+   "options": [
+    {
+     "label": "Auction it to the highest bidder",
+     "domestic": "Fast income, with less control later.",
+     "regional": "Neighbors may compete to undercut you.",
+     "global": "One rival gains supply, and the other looks elsewhere."
+    },
+    {
+     "label": "Sell to both, exclusively to neither",
+     "domestic": "Slower deals, but more bargaining power.",
+     "regional": "Others may copy the model.",
+     "global": "Supply spreads out, though both powers may push harder."
+    },
+    {
+     "label": "Require processing at home",
+     "domestic": "More jobs, but years of building first.",
+     "regional": "Could anchor a regional industry.",
+     "global": "Adds a new processing center to the supply chain."
+    }
+   ]
+  },
+  {
+   "id": "neighbor-election",
+   "title": "The disputed election",
+   "setup": "A neighboring country has held an election that both candidates say they won.",
+   "options": [
+    {
+     "label": "Recognize the declared winner",
+     "domestic": "Trade continues with little disruption.",
+     "regional": "The other camp may treat you as hostile.",
+     "global": "Other governments may follow, or criticize the speed."
+    },
+    {
+     "label": "Wait for observers",
+     "domestic": "Businesses face some weeks of doubt.",
+     "regional": "You keep contact with both sides.",
+     "global": "Supports shared standards for judging elections."
+    },
+    {
+     "label": "Call a regional summit",
+     "domestic": "Little immediate cost.",
+     "regional": "Shares the decision, but may expose divisions.",
+     "global": "Shows the region handling its own crisis."
+    }
+   ]
+  },
+  {
+   "id": "treaty-exit",
+   "title": "The aging treaty",
+   "setup": "A 40-year-old arms treaty limits your forces. A rival, who also signed it, appears to be cheating.",
+   "options": [
+    {
+     "label": "Leave the treaty",
+     "domestic": "Frees the military to build, at higher cost.",
+     "regional": "Neighbors may start arming as well.",
+     "global": "Weakens the limits for everyone."
+    },
+    {
+     "label": "Demand inspections",
+     "domestic": "Critics may call it slow.",
+     "regional": "Neighbors gain better information.",
+     "global": "Tests whether the treaty can still enforce itself."
+    },
+    {
+     "label": "Match the rival quietly",
+     "domestic": "Avoids a public fight, but risks a scandal.",
+     "regional": "Mistrust grows without a clear cause.",
+     "global": "The treaty survives on paper only."
+    }
+   ]
+  },
+  {
+   "id": "tariff-letter",
+   "title": "The tariff letter",
+   "setup": "Your largest customer threatens a 30% tariff in ten days unless you open your farm market.",
+   "options": [
+    {
+     "label": "Open the farm market",
+     "domestic": "Exporters are relieved, while farmers face new competition.",
+     "regional": "Neighbors may be asked for the same.",
+     "global": "Suggests that deadlines work."
+    },
+    {
+     "label": "Prepare matching tariffs",
+     "domestic": "Prices may rise on both sides.",
+     "regional": "Neighbors could gain diverted trade.",
+     "global": "Adds to a wider pattern of trade conflict."
+    },
+    {
+     "label": "Seek new customers",
+     "domestic": "Short-term losses, with less dependence later.",
+     "regional": "May speed up regional trade deals.",
+     "global": "Trade flows shift toward new partners."
+    }
+   ]
+  }
+ ]
+}

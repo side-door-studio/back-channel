@@ -1,0 +1,329 @@
+[
+ {
+  "id": "eu-summit-nov-2026",
+  "date": "2026-11-26",
+  "end": "2026-11-27",
+  "precision": "day",
+  "title": "EU leaders' summit, Brussels: ended without agreement on the 2028–34 budget or the proposed €45 billion Ukraine loan for 2027 (Hungary, Slovakia and Czechia held out); leaders return to it in December",
+  "countries": [
+   "ukraine",
+   "germany",
+   "france",
+   "hungary",
+   "poland"
+  ]
+ },
+ {
+  "id": "taiwan-local-2026",
+  "date": "2026-11-28",
+  "end": null,
+  "precision": "day",
+  "title": "Taiwan local (\"nine-in-one\") elections: KMT 11 of 22 top local posts, DPP 10 (up from 5); KMT kept Taipei",
+  "countries": [
+   "taiwan",
+   "china"
+  ]
+ },
+ {
+  "id": "israel-mandate",
+  "date": "2026-12-10",
+  "end": null,
+  "precision": "day",
+  "title": "Israel: Knesset approved Gadi Eisenkot's minority government 58–50, ending Netanyahu's term",
+  "countries": [
+   "israel"
+  ]
+ },
+ {
+  "id": "indonesia-vp",
+  "date": "2026-12-11",
+  "end": null,
+  "precision": "day",
+  "title": "Indonesia: MPR chose Agriculture Minister Andi Amran Sulaiman as vice president by consensus",
+  "countries": [
+   "indonesia"
+  ]
+ },
+ {
+  "id": "g20-2026",
+  "date": "2026-12-14",
+  "end": "2026-12-15",
+  "precision": "day",
+  "title": "G20 summit at Trump National Doral, Miami: Putin spoke by video; the US signed trade deals with India and Vietnam; Brazil, Canada and Mexico launched a trilateral partnership; the leaders' declaration omitted climate change",
+  "countries": [
+   "united-states"
+  ]
+ },
+ {
+  "id": "european-council-dec-2026",
+  "date": "2026-12-16",
+  "end": null,
+  "precision": "day",
+  "title": "European Council, Brussels: cut to a one-day meeting (under an hour of talks) plus a dinner with Modi; the 2028–34 budget and the proposed €45 billion Ukraine loan for 2027 were pushed to Jan 21",
+  "countries": [
+   "germany",
+   "france",
+   "hungary",
+   "ukraine",
+   "india"
+  ]
+ },
+ {
+  "id": "monusco-renewal",
+  "date": "2026-12-18",
+  "end": null,
+  "precision": "day",
+  "title": "UN Security Council unanimously renewed the Congo mission (MONUSCO) until Dec 20, 2027, adding ceasefire support in South Kivu",
+  "countries": [
+   "congo-democratic-republic",
+   "rwanda"
+  ]
+ },
+ {
+  "id": "spain-cortes",
+  "date": "2026-12-23",
+  "end": null,
+  "precision": "day",
+  "title": "Spain: new Cortes due to be constituted under a PP–Vox deal on the speakerships; Vox says it will back Feijóo's investiture, date not set",
+  "countries": [
+   "spain"
+  ]
+ },
+ {
+  "id": "ukraine-holiday-truces",
+  "date": "2026-12-24",
+  "end": "2027-01-08",
+  "precision": "day",
+  "title": "Russia–Ukraine 48-hour holiday truces brokered by the US: Dec 24–26 (began 23:01 Kyiv time Dec 23; Russia alleges 346 Ukrainian violations), Dec 31–Jan 2 and Jan 6–8",
+  "countries": [
+   "russia",
+   "ukraine",
+   "united-states"
+  ]
+ },
+ {
+  "id": "unsc-cuba",
+  "date": "2026-12-29",
+  "end": null,
+  "precision": "day",
+  "title": "UN Security Council emergency meeting on US strikes in Cuba",
+  "countries": [
+   "cuba",
+   "united-states"
+  ]
+ },
+ {
+  "id": "unifil-end",
+  "date": "2026-12-31",
+  "end": null,
+  "precision": "day",
+  "title": "UNIFIL mandate in Lebanon ends; under a Dec 18 Security Council resolution it keeps limited tasks during a year-long withdrawal",
+  "countries": [
+   "lebanon",
+   "israel"
+  ]
+ },
+ {
+  "id": "brics-2027",
+  "date": "2027",
+  "end": null,
+  "precision": "year",
+  "title": "BRICS summit hosted by China (dates not announced)",
+  "countries": [
+   "china",
+   "india",
+   "brazil",
+   "russia",
+   "south-africa"
+  ]
+ },
+ {
+  "id": "agoa-south-africa",
+  "date": "2027-01-01",
+  "end": null,
+  "precision": "day",
+  "title": "South Africa and Rwanda lose US AGOA duty-free access",
+  "countries": [
+   "south-africa",
+   "united-states",
+   "rwanda"
+  ]
+ },
+ {
+  "id": "canada-auto-tariff",
+  "date": "2027-01-01",
+  "end": null,
+  "precision": "day",
+  "title": "Threatened US 50% tariff on Canadian cars, trucks and parts due to take effect unless a deal is reached",
+  "countries": [
+   "canada",
+   "united-states"
+  ]
+ },
+ {
+  "id": "unsg",
+  "date": "2027-01-01",
+  "end": "2027-02-28",
+  "precision": "day",
+  "title": "Catherine Pollard (Guyana) to serve as caretaker UN Secretary-General Jan 1–Feb 28, recommended by the Security Council Dec 21 pending General Assembly approval; straw polls for a permanent chief continue",
+  "countries": []
+ },
+ {
+  "id": "us-g7-presidency",
+  "date": "2027-01-01",
+  "end": null,
+  "precision": "day",
+  "title": "United States takes over the G7 presidency; 2027 summit venue and dates not yet announced",
+  "countries": [
+   "united-states"
+  ]
+ },
+ {
+  "id": "eu-lng-ban",
+  "date": "2027-01-01",
+  "end": null,
+  "precision": "day",
+  "title": "EU ban on Russian liquefied natural gas imports begins",
+  "countries": [
+   "russia",
+   "slovakia",
+   "hungary"
+  ]
+ },
+ {
+  "id": "us-congress-2027",
+  "date": "2027-01-03",
+  "end": null,
+  "precision": "day",
+  "title": "New US Congress sworn in, with Democrats controlling both chambers",
+  "countries": [
+   "united-states"
+  ]
+ },
+ {
+  "id": "brazil-inauguration",
+  "date": "2027-01-05",
+  "end": null,
+  "precision": "day",
+  "title": "Lula sworn in for a fourth term",
+  "countries": [
+   "brazil"
+  ]
+ },
+ {
+  "id": "eu-summit-jan-2027",
+  "date": "2027-01-21",
+  "end": null,
+  "precision": "day",
+  "title": "EU leaders' summit, Brussels: 2028–34 budget and the proposed €45 billion Ukraine loan for 2027",
+  "countries": [
+   "ukraine",
+   "germany",
+   "france",
+   "hungary",
+   "poland"
+  ]
+ },
+ {
+  "id": "bulgaria-inauguration",
+  "date": "2027-01-22",
+  "end": null,
+  "precision": "day",
+  "title": "Iliana Iotova takes office as Bulgaria's president",
+  "countries": [
+   "bulgaria"
+  ]
+ },
+ {
+  "id": "msc-2027",
+  "date": "2027-02",
+  "end": null,
+  "precision": "month",
+  "title": "Munich Security Conference (exact dates not yet confirmed)",
+  "countries": [
+   "germany"
+  ]
+ },
+ {
+  "id": "serbia-gov",
+  "date": "2027-02-15",
+  "end": null,
+  "precision": "day",
+  "title": "Deadline for Serbia's parliament to form a government",
+  "countries": [
+   "serbia"
+  ]
+ },
+ {
+  "id": "lebanon-support-decision",
+  "date": "2027-03-31",
+  "end": null,
+  "precision": "day",
+  "title": "UN Security Council deadline to decide on future international support for Lebanon after UNIFIL",
+  "countries": [
+   "lebanon",
+   "israel"
+  ]
+ },
+ {
+  "id": "ethiopia-presidency",
+  "date": "2027-04",
+  "end": null,
+  "precision": "month",
+  "title": "Ethiopia: Abiy Ahmed due to become executive president under the Dec 3 constitutional amendments",
+  "countries": [
+   "ethiopia"
+  ]
+ },
+ {
+  "id": "us-china-truce",
+  "date": "2027-07-10",
+  "end": null,
+  "precision": "day",
+  "title": "US–China trade truce expires after its six-month extension",
+  "countries": [
+   "china",
+   "united-states"
+  ]
+ },
+ {
+  "id": "unga-82",
+  "date": "2027-09-21",
+  "end": null,
+  "precision": "day",
+  "title": "UN General Assembly general debate opens (82nd session begins Sep 7)",
+  "countries": []
+ },
+ {
+  "id": "apec-2027",
+  "date": "2027-11",
+  "end": null,
+  "precision": "month",
+  "title": "APEC leaders' meeting, Phu Quoc, Vietnam (dates not yet announced)",
+  "countries": [
+   "vietnam"
+  ]
+ },
+ {
+  "id": "cop32",
+  "date": "2027-11",
+  "end": null,
+  "precision": "month",
+  "title": "COP32 climate summit, Addis Ababa, Ethiopia",
+  "countries": [
+   "ethiopia"
+  ]
+ },
+ {
+  "id": "g20-2027",
+  "date": "2027-11-27",
+  "end": "2027-11-28",
+  "precision": "day",
+  "title": "G20 summit, Manchester, UK; PM Burnham says Putin will not be invited",
+  "countries": [
+   "united-kingdom",
+   "russia",
+   "united-states"
+  ]
+ }
+]

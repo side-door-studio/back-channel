@@ -1,0 +1,422 @@
+[
+ {
+  "group": "Government types",
+  "items": [
+   {
+    "term": "Presidential republic",
+    "text": "An elected president is both head of state and head of government (US, Mexico, Brazil). Watch for the legislature as the check."
+   },
+   {
+    "term": "Parliamentary republic",
+    "text": "A prime minister leads the government and needs a majority in parliament; a separate president is mostly ceremonial (Germany, India, Israel)."
+   },
+   {
+    "term": "Semi-presidential republic",
+    "text": "Power split between an elected president and a PM answerable to parliament (France, Ukraine, Russia on paper). Can produce \"cohabitation\" between rivals."
+   },
+   {
+    "term": "Constitutional monarchy",
+    "text": "A monarch is head of state but elected politicians govern (UK, Japan, Spain). Some, like Morocco and Bahrain, give the king real power."
+   },
+   {
+    "term": "Absolute monarchy",
+    "text": "The ruler holds real power without meaningful elections (Saudi Arabia, Qatar, Oman, Eswatini)."
+   },
+   {
+    "term": "Theocratic republic",
+    "text": "Religious authority sits above elected offices. In Iran the Supreme Leader outranks the president."
+   },
+   {
+    "term": "One-party state",
+    "text": "Only the ruling party may govern; the party post matters more than the state title (China, Vietnam, Cuba, North Korea)."
+   },
+   {
+    "term": "Military junta",
+    "text": "Officers rule after a coup, often promising elections later (Mali, Burkina Faso, Niger)."
+   },
+   {
+    "term": "Personalist authoritarian",
+    "text": "Elections exist but power runs through one person and their circle (Russia, Belarus, Nicaragua)."
+   },
+   {
+    "term": "Hybrid / competitive authoritarian",
+    "text": "Real elections happen, but the playing field is tilted: jailed opponents, captured media (Turkey, Pakistan's army-led system)."
+   },
+   {
+    "term": "Transitional government",
+    "text": "A temporary arrangement after a collapse or ouster (Syria, Venezuela, Haiti)."
+   },
+   {
+    "term": "Confessionalism",
+    "text": "Top posts divided among religious groups by rule (Lebanon) or convention (Iraq's quota system)."
+   }
+  ]
+ },
+ {
+  "group": "Alignment labels in this atlas",
+  "items": [
+   {
+    "term": "US ally",
+    "text": "Covered by a defense treaty with the US (NATO, Japan, South Korea, Philippines, Australia, Thailand) or an equivalent commitment."
+   },
+   {
+    "term": "Partner",
+    "text": "Cooperates closely with the US without a treaty, or a treaty ally whose ties are mainly economic."
+   },
+   {
+    "term": "Hedger",
+    "text": "Deliberately keeps options open between the US and its rivals (India, Turkey, Brazil, Gulf and Central Asian states)."
+   },
+   {
+    "term": "Adversary",
+    "text": "Opposes US policy as a matter of course; under sanctions or no relations."
+   },
+   {
+    "term": "At war w/ US",
+    "text": "Active hostilities with the United States (Iran since Feb 28, 2026)."
+   },
+   {
+    "term": "Contested",
+    "text": "No single government controls the country, or its status is disputed (Sudan, Yemen, Libya, Palestinian territories)."
+   }
+  ]
+ },
+ {
+  "group": "Blocs and alliances",
+  "items": [
+   {
+    "term": "NATO",
+    "text": "North Atlantic Treaty Organization, 32 members. Article 5: an attack on one is an attack on all."
+   },
+   {
+    "term": "Article 5",
+    "text": "NATO's mutual-defense clause, invoked once (after 9/11). Central to the Greenland dispute and the eastern flank."
+   },
+   {
+    "term": "EU",
+    "text": "European Union, 27 states. A single market with common trade policy; foreign policy needs unanimity, which gave Orbán's Hungary veto power."
+   },
+   {
+    "term": "G7",
+    "text": "US, UK, France, Germany, Italy, Japan, Canada (plus the EU). The rich democracies' coordination club."
+   },
+   {
+    "term": "G20",
+    "text": "The G7 plus major emerging economies. The 2026 summit is in Florida, Dec 14–15."
+   },
+   {
+    "term": "BRICS",
+    "text": "Brazil, Russia, India, China, South Africa plus newer members (Iran, Egypt, Ethiopia, UAE, Indonesia and others). A Global South counterweight to the G7. India chairs in 2026."
+   },
+   {
+    "term": "SCO",
+    "text": "Shanghai Cooperation Organisation: China, Russia, India, Pakistan, Iran and Central Asian states. Security-focused; Pakistan chairs 2026–27."
+   },
+   {
+    "term": "CSTO",
+    "text": "Russia-led military alliance with former Soviet states. Armenia has frozen its participation."
+   },
+   {
+    "term": "ASEAN",
+    "text": "Association of Southeast Asian Nations, 11 members. Consensus-based; the Philippines chairs in 2026."
+   },
+   {
+    "term": "GCC",
+    "text": "Gulf Cooperation Council: Saudi Arabia, UAE, Qatar, Kuwait, Bahrain, Oman."
+   },
+   {
+    "term": "OPEC+",
+    "text": "Oil producers led by Saudi Arabia and Russia that coordinate output."
+   },
+   {
+    "term": "African Union",
+    "text": "All 55 African states; suspends members after coups."
+   },
+   {
+    "term": "ECOWAS",
+    "text": "West African bloc. Mali, Burkina Faso and Niger left to form the Alliance of Sahel States (AES)."
+   },
+   {
+    "term": "Quad",
+    "text": "US, Japan, India, Australia. Informal Indo-Pacific grouping aimed at China."
+   },
+   {
+    "term": "AUKUS",
+    "text": "US–UK–Australia pact to give Australia nuclear-powered submarines."
+   },
+   {
+    "term": "Five Eyes",
+    "text": "Intelligence-sharing among the US, UK, Canada, Australia, New Zealand."
+   },
+   {
+    "term": "NORAD",
+    "text": "North American Aerospace Defense Command: the joint US–Canada command that watches and defends North American airspace."
+   },
+   {
+    "term": "USMCA",
+    "text": "US–Mexico–Canada trade agreement, now under its six-year review."
+   },
+   {
+    "term": "Abraham Accords",
+    "text": "2020 normalization deals between Israel and the UAE, Bahrain, Morocco and Sudan."
+   },
+   {
+    "term": "Board of Peace",
+    "text": "Trump-chaired body created under the Gaza peace plan, UN-authorized to oversee Gaza through 2027."
+   },
+   {
+    "term": "UNSC P5",
+    "text": "The UN Security Council's five permanent members with veto power: US, UK, France, Russia, China."
+   },
+   {
+    "term": "Compact of Free Association",
+    "text": "US agreements with Micronesia, the Marshall Islands and Palau: aid in exchange for US defense rights."
+   }
+  ]
+ },
+ {
+  "group": "Terms you'll see in the brief",
+  "items": [
+   {
+    "term": "Chokepoint",
+    "text": "A narrow sea passage most trade must cross. Two are blocked in 2026: Hormuz (about one-fifth of oil and gas) and the Bab al-Mandab (Red Sea to Indian Ocean)."
+   },
+   {
+    "term": "Axis of Resistance",
+    "text": "Iran's network of allied armed groups: Hezbollah, the Houthis, Iraqi militias, Hamas."
+   },
+   {
+    "term": "Proxy",
+    "text": "A local force fighting with a foreign power's backing, letting the patron avoid direct war."
+   },
+   {
+    "term": "Supreme Leader",
+    "text": "Iran's top office, chosen by clerics for life. Commands the military and sets foreign policy."
+   },
+   {
+    "term": "Nuclear threshold",
+    "text": "Having the materials and know-how to build a bomb quickly without having one yet."
+   },
+   {
+    "term": "Sphere of influence",
+    "text": "A region a great power claims the right to dominate. Central to Russia's view of Ukraine."
+   },
+   {
+    "term": "Frozen conflict",
+    "text": "Fighting stops without a settlement, leaving territory disputed (Korea since 1953, Moldova's Transnistria)."
+   },
+   {
+    "term": "Korean Armistice",
+    "text": "The 1953 ceasefire that ended Korean War fighting. There is still no peace treaty."
+   },
+   {
+    "term": "Security guarantees",
+    "text": "Promises by outside powers to defend a country. Ukraine's key demand in any deal."
+   },
+   {
+    "term": "Budapest Memorandum",
+    "text": "1994 deal in which Ukraine gave up Soviet nuclear weapons for security assurances that Russia later violated."
+   },
+   {
+    "term": "Sanctions",
+    "text": "Economic penalties to change behavior: asset freezes, trade bans, cutting banks off from the dollar system."
+   },
+   {
+    "term": "One China policy",
+    "text": "The US acknowledges Beijing's position that Taiwan is part of China without endorsing it, and keeps unofficial ties with Taiwan."
+   },
+   {
+    "term": "Strategic ambiguity",
+    "text": "The US deliberately leaves unclear whether it would defend Taiwan, to deter both an attack and a declaration of independence."
+   },
+   {
+    "term": "Taiwan Relations Act",
+    "text": "1979 US law requiring Washington to provide Taiwan with defensive arms."
+   },
+   {
+    "term": "Strategic competition",
+    "text": "Official US framing of rivalry with China: compete hard while avoiding war."
+   },
+   {
+    "term": "Rare earths leverage",
+    "text": "China controls most rare-earth processing and has restricted exports to pressure the US and Japan."
+   },
+   {
+    "term": "Hedging",
+    "text": "Keeping ties with competing powers so as not to depend on one."
+   },
+   {
+    "term": "Non-alignment",
+    "text": "Cold War movement of states refusing to join either bloc. India, Indonesia and South Africa still invoke it."
+   },
+   {
+    "term": "Strategic autonomy",
+    "text": "Europe's or India's goal of acting without depending on Washington."
+   },
+   {
+    "term": "Two-state solution",
+    "text": "An independent Palestine alongside Israel. Official US and UN goal for decades."
+   },
+   {
+    "term": "Oslo Accords",
+    "text": "1990s Israel–PLO agreements that created the Palestinian Authority."
+   },
+   {
+    "term": "Occupation",
+    "text": "Military control over territory beyond recognized borders (West Bank, parts of southern Lebanon and Syria)."
+   },
+   {
+    "term": "Buffer zone",
+    "text": "Territory held to keep an enemy away from a border. Israel's justification in Lebanon and Syria."
+   },
+   {
+    "term": "Golan Heights",
+    "text": "Plateau Israel captured from Syria in 1967 and later annexed. The US recognized Israeli sovereignty in 2019; most of the world does not."
+   },
+   {
+    "term": "Coalition government",
+    "text": "Several parties share power because none won a majority. Common in Israel, Germany, Denmark."
+   },
+   {
+    "term": "Monroe Doctrine",
+    "text": "1823 US claim that the Western Hemisphere is off-limits to outside powers. Revived to justify actions in Venezuela and pressure on Cuba."
+   },
+   {
+    "term": "Regime change",
+    "text": "Deliberately replacing another country's government, by force or pressure."
+   },
+   {
+    "term": "Recognition",
+    "text": "A formal decision to treat a government as legitimate. Separate from whether it actually controls the country."
+   },
+   {
+    "term": "Embargo",
+    "text": "A ban on trade with a country. The US embargo on Cuba dates to 1962."
+   },
+   {
+    "term": "Special Period",
+    "text": "Cuba's economic collapse in the 1990s after Soviet aid ended. Today's crisis is compared to it."
+   },
+   {
+    "term": "Separation of powers",
+    "text": "Splitting authority among branches so none dominates. Watch the War Powers debate over Iran."
+   },
+   {
+    "term": "Special relationship",
+    "text": "The close US–UK partnership in defense, intelligence and diplomacy."
+   },
+   {
+    "term": "E3",
+    "text": "The UK, France and Germany acting together, currently in US-led Ukraine talks."
+   },
+   {
+    "term": "Zeitenwende",
+    "text": "\"Turning point\": Germany's shift to rearmament after Russia's 2022 invasion."
+   },
+   {
+    "term": "Cohabitation",
+    "text": "In France, when the president and PM come from opposing camps."
+   },
+   {
+    "term": "Article 9",
+    "text": "Japan's pacifist constitutional clause renouncing war. Reinterpreted to allow collective self-defense."
+   },
+   {
+    "term": "Collective self-defense",
+    "text": "Using force to defend an ally that is attacked. Japan's legal hook in a Taiwan crisis."
+   },
+   {
+    "term": "Extended deterrence",
+    "text": "The US promise to defend allies, including with nuclear weapons (the \"nuclear umbrella\")."
+   },
+   {
+    "term": "Denuclearization",
+    "text": "The goal of removing North Korea's nuclear weapons. North Korea rejects it."
+   },
+   {
+    "term": "Gray-zone tactics",
+    "text": "Coercion short of war, such as coast-guard ramming or militia boats in the South China Sea."
+   },
+   {
+    "term": "South China Sea",
+    "text": "Waters China claims almost entirely, against the Philippines, Vietnam, Malaysia and others."
+   },
+   {
+    "term": "Eastern flank",
+    "text": "NATO's members bordering Russia and Belarus, from the Baltics to Romania."
+   },
+   {
+    "term": "Illiberal democracy",
+    "text": "Orbán's term for a system that holds elections while weakening courts, media and civil society."
+   },
+   {
+    "term": "Rule of law (EU)",
+    "text": "EU standard for independent courts and anti-corruption; breaches can freeze EU funds."
+   },
+   {
+    "term": "Self-determination",
+    "text": "A people's right to choose their own political status. Greenland's government invokes it."
+   },
+   {
+    "term": "Arctic",
+    "text": "Melting ice is opening sea routes and resources; the US, Russia and China all want a foothold."
+   },
+   {
+    "term": "Quota system",
+    "text": "Iraq's informal rule dividing top posts by ethnicity and sect (muhasasa)."
+   },
+   {
+    "term": "Civil-military relations",
+    "text": "Who really controls the army. In Pakistan the army controls the politicians."
+   },
+   {
+    "term": "Nuclear deterrence",
+    "text": "Preventing attack by threatening nuclear retaliation, as between India and Pakistan."
+   },
+   {
+    "term": "Kashmir",
+    "text": "Region divided between India and Pakistan and claimed by both; trigger for the May 2025 clash."
+   },
+   {
+    "term": "Camp David Accords",
+    "text": "1978 Egypt–Israel peace, the basis of large US aid to Egypt."
+   },
+   {
+    "term": "Petrodollar",
+    "text": "Oil traded in dollars, tying Gulf producers to the US financial system."
+   },
+   {
+    "term": "Mediation",
+    "text": "A third party helping enemies negotiate. Qatar, Oman, Pakistan and Turkey compete for the role."
+   },
+   {
+    "term": "Transitional justice",
+    "text": "How a country deals with past abuses after a regime falls: trials, truth commissions, amnesty."
+   },
+   {
+    "term": "Sovereignty",
+    "text": "A state's control over its own territory. Mexico invokes it against US strikes on cartels."
+   },
+   {
+    "term": "FTO designation",
+    "text": "US \"Foreign Terrorist Organization\" label. Applied to Mexican cartels, it opens legal paths to military action."
+   },
+   {
+    "term": "Humanitarian access",
+    "text": "Whether aid agencies can reach civilians. Blocked by both sides in Sudan."
+   },
+   {
+    "term": "Genocide determination",
+    "text": "A formal finding that genocide occurred; the US made one against the RSF in Sudan."
+   },
+   {
+    "term": "Landlocked state",
+    "text": "A country without a coastline. Ethiopia's push for Red Sea access stems from this."
+   },
+   {
+    "term": "2016 FARC peace deal",
+    "text": "Colombia's agreement ending a 50-year guerrilla war, still only partly implemented."
+   }
+  ]
+ }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "id": "drc",
+  "kind": "conflict",
+  "name": "Eastern Congo",
+  "lat": -1.7,
+  "lon": 29.2,
+  "note": "The Rwanda-backed FRN (formerly M23) is again trying to take Uvira, the last large South Kivu city under government control; local sources told AFP it took Sange on the RN5, about 40 km away, on Dec 20, and the Congolese army reports intense fighting. Kinshasa accuses the group of using mercenaries. The Security Council unanimously renewed MONUSCO Dec 18 until Dec 20, 2027. Congo, the US and UN experts accuse Rwanda of backing the group; Rwanda denies it.",
+  "asOf": "2026-12-24",
+  "countries": [
+   "congo-democratic-republic",
+   "rwanda"
+  ]
+ },
+ {
+  "id": "gaza",
+  "kind": "conflict",
+  "name": "Gaza",
+  "lat": 31.4,
+  "lon": 34.35,
+  "note": "Ceasefire since Oct 10, 2025, with continuing Israeli strikes that Gaza health officials say have killed dozens this month; the IDF says it targets militants. Up to 500 troops of the US-led stabilization force are due in Rafah within 60 days of Dec 3. PM Eisenkot says troops will stay for the \"foreseeable future,\" and his defence minister gave Hamas 90 days to disarm. Hamas calls for a \"genuine ceasefire.\"",
+  "asOf": "2026-12-24",
+  "countries": [
+   "palestinian-territories",
+   "israel",
+   "egypt"
+  ]
+ },
+ {
+  "id": "hormuz",
+  "kind": "chokepoint",
+  "name": "Strait of Hormuz",
+  "lat": 26.57,
+  "lon": 56.25,
+  "note": "About 35 ships a day passed with US assistance on Dec 24–26, compared with roughly 138 a day in 2025, and about 310 were waiting nearby on Dec 27. Iran says the strait stays shut while the US blockade continues. About one-fifth of the world's oil and gas normally passes through it.",
+  "asOf": "2026-12-28",
+  "countries": [
+   "iran",
+   "oman",
+   "united-arab-emirates",
+   "qatar",
+   "united-states"
+  ]
+ },
+ {
+  "id": "iran",
+  "kind": "conflict",
+  "name": "US–Iran war",
+  "lat": 32,
+  "lon": 53.5,
+  "note": "At war since Feb 28, 2026; the US naval blockade continues. Trump calls Iran a \"failed nation\" and wants Congress to fund the military to \"finish the job\"; Democrats blocked the defence bill over limits on Iran operations. Iran says it will break the blockade \"soon\" and blames the US for a Dec 21 drone strike in Iraq that killed three Iranians. Qatar and Pakistan keep mediating; no talks are under way.",
+  "asOf": "2026-12-24",
+  "countries": [
+   "iran",
+   "united-states",
+   "israel",
+   "pakistan",
+   "qatar"
+  ]
+ },
+ {
+  "id": "lebanon",
+  "kind": "conflict",
+  "name": "Southern Lebanon",
+  "lat": 33.2,
+  "lon": 35.4,
+  "note": "An Israeli strike near Beirut on Dec 26 killed Hezbollah's military chief of staff, and strikes followed in the Bekaa Valley. Israel occupies parts of the south and says it will stay until Hezbollah is disarmed. UNIFIL's mandate ends Dec 31; a Security Council resolution adopted Dec 18 (13–0, Russia and China abstaining) lets it keep demining, naval support and liaison tasks during a year-long withdrawal, with a decision on future support due by Mar 31. Lebanon's leaders welcomed it; Hezbollah called it \"dangerous.\"",
+  "asOf": "2026-12-28",
+  "countries": [
+   "lebanon",
+   "israel"
+  ]
+ },
+ {
+  "id": "mandab",
+  "kind": "chokepoint",
+  "name": "Bab al-Mandab",
+  "lat": 12.6,
+  "lon": 43.3,
+  "note": "The Houthis control the coast around the strait. Lloyd's List counted 1,380 transits in November, the most since December 2023. The Houthis threaten Jeddah and other Saudi Red Sea ports after coalition strikes on Hodeidah's Ras Isa port Dec 19; no new attack on commercial shipping found this week. Links the Red Sea to the Indian Ocean.",
+  "asOf": "2026-12-24",
+  "countries": [
+   "yemen",
+   "saudi-arabia",
+   "djibouti",
+   "eritrea"
+  ]
+ },
+ {
+  "id": "scs",
+  "kind": "chokepoint",
+  "name": "South China Sea",
+  "lat": 12.5,
+  "lon": 114.5,
+  "note": "China claims almost all of it, against the Philippines, Vietnam, Malaysia and others. The Philippine military says it monitored 26 Chinese navy and coast guard ships at four features Dec 8–14 and that Chinese forces now also operate off its Pacific coast. Manila, Washington and the EU condemned a Dec 5 water-cannon attack on the Philippine coast guard flagship; Beijing says it acted lawfully. Singapore takes over code-of-conduct talks in 2027.",
+  "asOf": "2026-12-24",
+  "countries": [
+   "china",
+   "philippines",
+   "vietnam",
+   "malaysia",
+   "brunei"
+  ]
+ },
+ {
+  "id": "sudan",
+  "kind": "conflict",
+  "name": "Sudan civil war",
+  "lat": 13.6,
+  "lon": 25.35,
+  "note": "Army vs. the Rapid Support Forces since April 2023; the RSF took El Fasher in October 2025. The army says it is advancing in Kordofan and Blue Nile and that a force will \"move soon\" toward North Darfur; an army source says a strike on an RSF camp in Nyala killed at least 150 fighters. A rights group says a drone attack killed 13 civilians Dec 20. Al-Burhan rejects a ceasefire unless the RSF disarms. The world's largest humanitarian crisis.",
+  "asOf": "2026-12-24",
+  "countries": [
+   "sudan",
+   "united-arab-emirates",
+   "egypt"
+  ]
+ },
+ {
+  "id": "suez",
+  "kind": "chokepoint",
+  "name": "Suez Canal",
+  "lat": 30.6,
+  "lon": 32.3,
+  "note": "Lloyd's List data show 1,388 transits in November, the most since the Houthi campaign began in late 2023, as some shipping lines return; traffic remains exposed to Red Sea and Hormuz disruption. No major change found this week.",
+  "asOf": "2026-12-24",
+  "countries": [
+   "egypt"
+  ]
+ },
+ {
+  "id": "taiwan",
+  "kind": "chokepoint",
+  "name": "Taiwan Strait",
+  "lat": 24.4,
+  "lon": 119.6,
+  "note": "The waters between China and Taiwan. No large Chinese drills reported this month; Taiwan's defence ministry reported light activity in mid-December. China's Taiwan Affairs Office repeats that reunification is inevitable; Taiwan's legislature is reviewing the 2027 defence budget.",
+  "asOf": "2026-12-24",
+  "countries": [
+   "taiwan",
+   "china",
+   "japan"
+  ]
+ },
+ {
+  "id": "ukraine",
+  "kind": "conflict",
+  "name": "Ukraine front line",
+  "lat": 48.3,
+  "lon": 37.8,
+  "note": "Russia–Ukraine war. The first of three US-brokered 48-hour truces began at 23:01 Kyiv time Dec 23 (the others: Dec 31–Jan 2 and Jan 6–8), after a Russian barrage killed at least 17. Russia claims 346 Ukrainian violations; Kyiv says it will answer any breach. Putin names spring as a target for full control of Donetsk; Kyiv refuses to withdraw.",
+  "asOf": "2026-12-24",
+  "countries": [
+   "ukraine",
+   "russia"
+  ]
+ },
+ {
+  "id": "yemen",
+  "kind": "conflict",
+  "name": "Yemen",
+  "lat": 15.4,
+  "lon": 45.5,
+  "note": "Saudi-backed government vs. Iran-backed Houthis; the 2022 truce collapsed in July 2026. The coalition struck Hodeidah's Ras Isa port Dec 19 and Houthi supply sites around besieged Taiz; Houthi media report dozens killed in Saudi strikes. The Houthis fire missiles and drones at Saudi cities and ports and threaten Jeddah.",
+  "asOf": "2026-12-24",
+  "countries": [
+   "yemen",
+   "saudi-arabia"
+  ]
+ },
+ {
+  "id": "cuba",
+  "kind": "conflict",
+  "name": "Havana strikes",
+  "lat": 23.14,
+  "lon": -82.36,
+  "note": "President Trump said US jets hit a military facility and naval shipyard in Havana that he says was building and testing attack drones. Cuba reported one person injured, called the attack \"completely unjustified,\" and cut its remaining diplomatic ties with Washington. The UN Security Council is due to meet on Tuesday, Dec 29.",
+  "asOf": "2026-12-28",
+  "countries": [
+   "cuba",
+   "united-states"
+  ]
+ }
+]

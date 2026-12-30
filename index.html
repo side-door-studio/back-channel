@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05080D">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="An interactive 3D atlas of power, trade and what moves beneath the headlines.">
+<title>Back Channel</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/hud.css">
+<link rel="stylesheet" href="css/panel.css">
+<!-- Pinned CDN versions. Change them here only; every module imports by these names. -->
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js",
+  "three/webgpu":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.webgpu.js",
+  "three/tsl":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.tsl.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/",
+  "three/examples/jsm/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/",
+  "globe.gl":"https://esm.sh/globe.gl@2.46.2?external=three",
+  "@supabase/supabase-js":"https://esm.sh/@supabase/supabase-js@2.121.0"
+}}
+</script>
+</head>
+<body>
+<a class="skip" href="#list" id="skip">Skip the globe and browse countries as a list</a>
+<main id="stage">
+  <div id="globe" aria-label="Interactive 3D globe. Every country is also available in search and in the list view." role="application"></div>
+  <div id="map2d" hidden></div>
+  <div id="list" tabindex="-1" hidden></div>
+</main>
+
+<header id="top">
+  <button id="brand" type="button" title="Back to the whole world">Back Channel</button>
+  <div id="search" role="search">
+    <input id="q" type="search" placeholder="Search countries, leaders, blocs, terms" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="results" aria-label="Search">
+    <ul id="results" role="listbox" hidden></ul>
+  </div>
+  <button id="rank" type="button" class="glass"></button>
+</header>
+
+<aside id="week" class="glass" aria-label="This week"></aside>
+<aside id="panel" class="glass" role="dialog" aria-labelledby="panel-title" hidden>
+  <div id="grip" aria-hidden="true"></div>
+  <div id="panel-head">
+    <button id="panel-back" type="button" class="icon" aria-label="Back" hidden>‹</button>
+    <h2 id="panel-title" tabindex="-1"></h2>
+    <button id="panel-close" type="button" class="icon" aria-label="Close">×</button>
+  </div>
+  <div id="panel-body"></div>
+</aside>
+
+<div id="mission" class="glass" role="status" aria-live="polite" hidden></div>
+<div id="legend" class="glass" hidden></div>
+<nav id="dock" class="glass" aria-label="Main"></nav>
+<div id="pop" class="glass" role="tooltip" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="loader"><p>Loading the world</p><i></i></div>
+<noscript><p class="nojs">This atlas needs JavaScript to draw the globe and load its data.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

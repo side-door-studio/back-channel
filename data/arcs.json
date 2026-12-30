@@ -1,0 +1,418 @@
+[
+ {
+  "id": "hormuz-asia",
+  "kind": "disrupted",
+  "from": {
+   "lat": 26.57,
+   "lon": 56.25
+  },
+  "to": {
+   "lat": 19,
+   "lon": 72.8
+  },
+  "label": "Gulf energy to South Asia",
+  "note": "Traffic through Hormuz is far below normal.",
+  "countries": [
+   "iran",
+   "india"
+  ]
+ },
+ {
+  "id": "hormuz-malacca",
+  "kind": "disrupted",
+  "from": {
+   "lat": 26.57,
+   "lon": 56.25
+  },
+  "to": {
+   "lat": 2.5,
+   "lon": 101.3
+  },
+  "label": "Gulf energy to East Asia",
+  "note": "Most Gulf oil and gas normally heads to Asia.",
+  "countries": [
+   "iran",
+   "japan",
+   "china",
+   "south-korea"
+  ]
+ },
+ {
+  "id": "malacca-shanghai",
+  "kind": "trade",
+  "from": {
+   "lat": 2.5,
+   "lon": 101.3
+  },
+  "to": {
+   "lat": 31.2,
+   "lon": 121.5
+  },
+  "label": "Malacca to China",
+  "note": "The shortest sea route between the Indian Ocean and East Asia.",
+  "countries": [
+   "china",
+   "malaysia",
+   "singapore"
+  ]
+ },
+ {
+  "id": "mandab-suez",
+  "kind": "disrupted",
+  "from": {
+   "lat": 12.6,
+   "lon": 43.3
+  },
+  "to": {
+   "lat": 30.6,
+   "lon": 32.3
+  },
+  "label": "Red Sea route",
+  "note": "Ships have been returning, but Houthi threats continue.",
+  "countries": [
+   "yemen",
+   "egypt"
+  ]
+ },
+ {
+  "id": "malacca-mandab",
+  "kind": "trade",
+  "from": {
+   "lat": 2.5,
+   "lon": 101.3
+  },
+  "to": {
+   "lat": 12.6,
+   "lon": 43.3
+  },
+  "label": "Asia to the Red Sea",
+  "note": "The main container route from Asia toward Europe.",
+  "countries": [
+   "singapore",
+   "yemen"
+  ]
+ },
+ {
+  "id": "suez-rotterdam",
+  "kind": "trade",
+  "from": {
+   "lat": 30.6,
+   "lon": 32.3
+  },
+  "to": {
+   "lat": 51.9,
+   "lon": 4.5
+  },
+  "label": "Suez to Northern Europe",
+  "note": "The final leg of the Asia–Europe route.",
+  "countries": [
+   "egypt",
+   "netherlands"
+  ]
+ },
+ {
+  "id": "cape",
+  "kind": "trade",
+  "from": {
+   "lat": 2.5,
+   "lon": 101.3
+  },
+  "to": {
+   "lat": -34.4,
+   "lon": 18.5
+  },
+  "label": "Cape route, eastern leg",
+  "note": "The longer alternative when the Red Sea is unsafe.",
+  "countries": [
+   "south-africa"
+  ]
+ },
+ {
+  "id": "cape-eu",
+  "kind": "trade",
+  "from": {
+   "lat": -34.4,
+   "lon": 18.5
+  },
+  "to": {
+   "lat": 51.9,
+   "lon": 4.5
+  },
+  "label": "Cape route, Atlantic leg",
+  "note": "Adds roughly 10 days or more between Asia and Europe.",
+  "countries": [
+   "south-africa",
+   "netherlands"
+  ]
+ },
+ {
+  "id": "pacific",
+  "kind": "trade",
+  "from": {
+   "lat": 31.2,
+   "lon": 121.5
+  },
+  "to": {
+   "lat": 33.7,
+   "lon": -118.3
+  },
+  "label": "Trans-Pacific",
+  "note": "The busiest route between China and the US.",
+  "countries": [
+   "china",
+   "united-states"
+  ]
+ },
+ {
+  "id": "taiwan-la",
+  "kind": "trade",
+  "from": {
+   "lat": 24.4,
+   "lon": 119.6
+  },
+  "to": {
+   "lat": 33.7,
+   "lon": -118.3
+  },
+  "label": "Chips and electronics",
+  "note": "Advanced chips for US data centers and devices.",
+  "countries": [
+   "taiwan",
+   "united-states"
+  ]
+ },
+ {
+  "id": "panama-ny",
+  "kind": "trade",
+  "from": {
+   "lat": 9.1,
+   "lon": -79.7
+  },
+  "to": {
+   "lat": 40.7,
+   "lon": -74
+  },
+  "label": "Panama to the US East Coast",
+  "note": "Links Pacific trade to Atlantic ports.",
+  "countries": [
+   "panama",
+   "united-states"
+  ]
+ },
+ {
+  "id": "santos-shanghai",
+  "kind": "trade",
+  "from": {
+   "lat": -24,
+   "lon": -46.3
+  },
+  "to": {
+   "lat": 31.2,
+   "lon": 121.5
+  },
+  "label": "Soy and iron ore to China",
+  "note": "China is Brazil's largest customer.",
+  "countries": [
+   "brazil",
+   "china"
+  ]
+ },
+ {
+  "id": "houston-rotterdam",
+  "kind": "trade",
+  "from": {
+   "lat": 29.7,
+   "lon": -95
+  },
+  "to": {
+   "lat": 51.9,
+   "lon": 4.5
+  },
+  "label": "US gas to Europe",
+  "note": "Liquefied gas that replaced much of Russia's supply.",
+  "countries": [
+   "united-states",
+   "netherlands"
+  ]
+ },
+ {
+  "id": "perth-shanghai",
+  "kind": "trade",
+  "from": {
+   "lat": -32,
+   "lon": 115.8
+  },
+  "to": {
+   "lat": 31.2,
+   "lon": 121.5
+  },
+  "label": "Australian iron ore",
+  "note": "China buys most of Australia's iron ore.",
+  "countries": [
+   "australia",
+   "china"
+  ]
+ },
+ {
+  "id": "odesa-suez",
+  "kind": "disrupted",
+  "from": {
+   "lat": 46.5,
+   "lon": 30.7
+  },
+  "to": {
+   "lat": 30.6,
+   "lon": 32.3
+  },
+  "label": "Black Sea grain",
+  "note": "Exports continue under the risk of attack.",
+  "countries": [
+   "ukraine",
+   "egypt"
+  ]
+ },
+ {
+  "id": "us-china",
+  "kind": "diplomatic",
+  "from": {
+   "lat": 38.9,
+   "lon": -77
+  },
+  "to": {
+   "lat": 39.9,
+   "lon": 116.4
+  },
+  "label": "US–China truce",
+  "note": "Extended to July 10, 2027.",
+  "countries": [
+   "united-states",
+   "china"
+  ]
+ },
+ {
+  "id": "us-kyiv",
+  "kind": "diplomatic",
+  "from": {
+   "lat": 38.9,
+   "lon": -77
+  },
+  "to": {
+   "lat": 50.45,
+   "lon": 30.5
+  },
+  "label": "Ukraine truce talks",
+  "note": "The US brokered three short holiday truces.",
+  "countries": [
+   "united-states",
+   "ukraine"
+  ]
+ },
+ {
+  "id": "doha-tehran",
+  "kind": "diplomatic",
+  "from": {
+   "lat": 25.3,
+   "lon": 51.5
+  },
+  "to": {
+   "lat": 35.7,
+   "lon": 51.4
+  },
+  "label": "Qatar mediation",
+  "note": "Qatar is a main channel between the US and Iran.",
+  "countries": [
+   "qatar",
+   "iran"
+  ]
+ },
+ {
+  "id": "islamabad-dc",
+  "kind": "diplomatic",
+  "from": {
+   "lat": 33.7,
+   "lon": 73
+  },
+  "to": {
+   "lat": 38.9,
+   "lon": -77
+  },
+  "label": "Pakistan mediation",
+  "note": "Pakistan also carries messages between Tehran and Washington.",
+  "countries": [
+   "pakistan",
+   "united-states"
+  ]
+ },
+ {
+  "id": "tokyo-dc",
+  "kind": "diplomatic",
+  "from": {
+   "lat": 35.6,
+   "lon": 139.8
+  },
+  "to": {
+   "lat": 38.9,
+   "lon": -77
+  },
+  "label": "US–Japan alliance",
+  "note": "Includes joint work on critical minerals.",
+  "countries": [
+   "japan",
+   "united-states"
+  ]
+ },
+ {
+  "id": "delhi-brussels",
+  "kind": "diplomatic",
+  "from": {
+   "lat": 28.6,
+   "lon": 77.2
+  },
+  "to": {
+   "lat": 50.85,
+   "lon": 4.35
+  },
+  "label": "India–EU",
+  "note": "Leaders met over dinner in Brussels in December.",
+  "countries": [
+   "india"
+  ]
+ },
+ {
+  "id": "aukus",
+  "kind": "diplomatic",
+  "from": {
+   "lat": -35.3,
+   "lon": 149.1
+  },
+  "to": {
+   "lat": 38.9,
+   "lon": -77
+  },
+  "label": "AUKUS",
+  "note": "A submarine and technology pact with the US and UK.",
+  "countries": [
+   "australia",
+   "united-states"
+  ]
+ },
+ {
+  "id": "trilateral",
+  "kind": "diplomatic",
+  "from": {
+   "lat": 45.4,
+   "lon": -75.7
+  },
+  "to": {
+   "lat": -15.8,
+   "lon": -47.9
+  },
+  "label": "Brazil–Canada–Mexico partnership",
+  "note": "Launched at the December G20 summit.",
+  "countries": [
+   "brazil",
+   "canada",
+   "mexico"
+  ]
+ }
+]

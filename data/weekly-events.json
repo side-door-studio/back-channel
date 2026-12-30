@@ -1,0 +1,1475 @@
+{
+ "schemaVersion": 1,
+ "weekOf": "2026-12-22",
+ "generated": "2026-12-28",
+ "window": {
+  "from": "2026-12-21",
+  "to": "2026-12-28"
+ },
+ "events": [
+  {
+   "id": "us-strikes-cuba",
+   "title": "US strikes military sites at the Port of Havana",
+   "date": "2026-12-28",
+   "thread": "us-cuba",
+   "category": "defense",
+   "region": "Americas",
+   "lat": 23.14,
+   "lon": -82.34,
+   "lead": true,
+   "countries": [
+    "cuba",
+    "united-states",
+    "mexico",
+    "brazil",
+    "canada"
+   ],
+   "summary": "President Trump said US jets hit a military facility and naval shipyard in Havana that he says was building and testing attack drones. Cuba reported one person injured, called the attack \"completely unjustified,\" and cut its remaining diplomatic ties with Washington. The UN Security Council is due to meet on Tuesday, Dec 29.",
+   "whyItMatters": "It is an open US attack on a neighbor 90 miles from Florida, launched while Congress was debating whether the president could act without its approval.",
+   "disputed": "The drone-program claims come from US officials. Cuba denies posing a threat, and outside experts have questioned the evidence. Bomb counts are US figures.",
+   "terms": [
+    "Sovereignty",
+    "Separation of powers",
+    "Monroe Doctrine",
+    "Embargo"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    }
+   ],
+   "roots": [
+    {
+     "when": "1959–62",
+     "title": "Revolution, embargo and missile crisis",
+     "text": "Castro's revolution led to seized US property, a US trade embargo, the failed Bay of Pigs invasion and the 1962 Cuban Missile Crisis."
+    },
+    {
+     "when": "2015–21",
+     "title": "A thaw, then a reversal",
+     "text": "Washington and Havana restored diplomatic ties in 2015. Later administrations tightened sanctions again and returned Cuba to the US terrorism list."
+    },
+    {
+     "when": "2026",
+     "title": "Pressure builds",
+     "text": "After US forces captured Venezuela's Nicolás Maduro, attention turned to Cuba. In December lawmakers from both parties warned against striking without a vote of Congress."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "contained",
+     "label": "It stays a single strike",
+     "assumption": "No further US strikes, and Cuba responds only with diplomacy.",
+     "domestic": {
+      "who": "Cuba",
+      "text": "Tourism and remittances could fall as travelers and banks grow cautious, adding to existing shortages."
+     },
+     "regional": {
+      "who": "Caribbean and Mexico",
+      "text": "Neighbors could focus on migration planning and on mediation through CARICOM or Mexico."
+     },
+     "global": {
+      "who": "Global",
+      "text": "The Security Council could debate the legality of the strike without agreeing on action, since the US holds a veto."
+     },
+     "waves": [
+      [
+       "cuba",
+       "united-states"
+      ],
+      [
+       "mexico",
+       "bahamas",
+       "jamaica",
+       "haiti"
+      ],
+      [
+       "russia",
+       "china",
+       "brazil"
+      ]
+     ]
+    },
+    {
+     "id": "escalates",
+     "label": "The exchange widens",
+     "assumption": "Cuba retaliates in some form and the US strikes again.",
+     "domestic": {
+      "who": "United States",
+      "text": "Congress could move faster on limits to funding or force. Airlines and cruise lines could reroute around Florida and Cuba."
+     },
+     "regional": {
+      "who": "Caribbean and Mexico",
+      "text": "Sea migration could rise quickly, straining the Bahamas, Haiti, Jamaica and Mexico."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Russia and China could increase political or material support for Havana, tying Cuba to other disputes with Washington."
+     },
+     "waves": [
+      [
+       "cuba",
+       "united-states"
+      ],
+      [
+       "bahamas",
+       "mexico",
+       "haiti",
+       "jamaica",
+       "dominican-republic"
+      ],
+      [
+       "russia",
+       "china",
+       "venezuela"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "Why did some US lawmakers say a strike on Cuba could be unconstitutional?",
+    "choices": [
+     "The Constitution gives Congress the power to declare war",
+     "The UN must approve all US military action",
+     "Cuba is a NATO member",
+     "The embargo forbids it"
+    ],
+    "answer": 0,
+    "explain": "The Constitution splits war powers: Congress declares war, and the president commands the military. Where the line falls is a long-running dispute."
+   }
+  },
+  {
+   "id": "chip-law-taiwan",
+   "title": "Trump's \"China (Taiwan!)\" post draws a rebuke from Taipei as chip law advances",
+   "date": "2026-12-27",
+   "thread": "chips-taiwan",
+   "category": "resource",
+   "region": "East Asia & Pacific",
+   "lat": 25.03,
+   "lon": 121.56,
+   "lead": false,
+   "countries": [
+    "taiwan",
+    "china",
+    "united-states",
+    "netherlands",
+    "japan"
+   ],
+   "summary": "Trump said he would not sign the Export Controls Modernization Act, which tightens curbs on advanced chip exports, but did not veto it, so it becomes law without him. In the same post he described Taiwan as part of China. Taipei replied that \"Taiwan is Taiwan.\" Beijing promised to retaliate against the law.",
+   "whyItMatters": "Taiwan makes most of the world's most advanced chips. The law presses allies to match US limits, and the wording Washington uses about Taiwan is watched closely on both sides of the strait.",
+   "disputed": "Reports differ on the date the law takes effect (Jan 1 or 2). Whether the post signals a change in US policy is a matter of interpretation.",
+   "terms": [
+    "One China policy",
+    "Strategic ambiguity",
+    "Taiwan Relations Act"
+   ],
+   "sources": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/"
+    },
+    {
+     "name": "Chip Dispatch",
+     "url": "https://chipdispatch.com/articles/trump-lets-ai-chip-export-bill-become-law-calls-taiwan-part-of-china"
+    },
+    {
+     "name": "Reuters via Taipei Times",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
+    }
+   ],
+   "roots": [
+    {
+     "when": "1979",
+     "title": "A deliberate ambiguity",
+     "text": "The US recognized Beijing and passed the Taiwan Relations Act, which commits it to help Taiwan defend itself without promising to fight."
+    },
+    {
+     "when": "2022",
+     "title": "Chips become a security issue",
+     "text": "Washington introduced sweeping limits on selling advanced chips and chipmaking tools to China."
+    },
+    {
+     "when": "2025–26",
+     "title": "Chips traded against minerals",
+     "text": "China used rare-earth export rules as leverage. A trade truce paused the toughest rules, but the chip law reopened the argument."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "align",
+     "label": "Allies match the US rules",
+     "assumption": "The Netherlands and Japan tighten chip-equipment exports within the law's 150-day window.",
+     "domestic": {
+      "who": "United States",
+      "text": "US toolmakers would face more equal competition abroad, while chip firms could lose more sales in China."
+     },
+     "regional": {
+      "who": "East Asia",
+      "text": "Japan and Taiwan would gain clearer shared rules but more exposure to Chinese countermeasures."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Two separate chip supply chains could form faster, raising costs for buyers in both."
+     },
+     "waves": [
+      [
+       "united-states",
+       "china"
+      ],
+      [
+       "taiwan",
+       "japan",
+       "netherlands"
+      ],
+      [
+       "south-korea",
+       "germany",
+       "malaysia"
+      ]
+     ]
+    },
+    {
+     "id": "retaliate",
+     "label": "Beijing answers with minerals",
+     "assumption": "China restricts rare earths or related equipment despite the truce.",
+     "domestic": {
+      "who": "China",
+      "text": "Mineral exporters would lose sales in the short run, while domestic chipmakers could receive more state support."
+     },
+     "regional": {
+      "who": "East Asia",
+      "text": "Japanese and Korean manufacturers rely on Chinese inputs and could face licensing delays."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Car, defense and electronics makers could draw down stockpiles and fund mines elsewhere, which take years to open."
+     },
+     "waves": [
+      [
+       "china",
+       "united-states"
+      ],
+      [
+       "japan",
+       "south-korea",
+       "taiwan"
+      ],
+      [
+       "germany",
+       "australia",
+       "india"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "What does \"strategic ambiguity\" mean for Taiwan?",
+    "choices": [
+     "The US does not say whether it would fight to defend Taiwan",
+     "Taiwan hides its election results",
+     "China does not state its claim",
+     "Chips are sold without labels"
+    ],
+    "answer": 0,
+    "explain": "The aim is to discourage both a Chinese attack and a formal declaration of independence."
+   }
+  },
+  {
+   "id": "us-china-truce",
+   "title": "US and China extend their trade truce to July 10, 2027",
+   "date": "2026-12-24",
+   "thread": "us-china-trade",
+   "category": "trade",
+   "region": "East Asia & Pacific",
+   "lat": 39.9,
+   "lon": 116.4,
+   "lead": false,
+   "countries": [
+    "china",
+    "united-states",
+    "japan"
+   ],
+   "summary": "US officials announced a six-month extension on Dec 23 and China's Commerce Ministry confirmed it the next day, saying details would follow. It keeps Beijing's toughest rare-earth rules on hold. The same week, China penalized two Japanese firms over exports of gallium, a metal used in chips.",
+   "whyItMatters": "China processes most of the world's rare earths, which go into motors, missiles and phones. The truce lowers the immediate risk of a cutoff but does not remove licensing.",
+   "disputed": "China has not published the implementation terms. Analysts disagree on how much the extension eases supply.",
+   "terms": [
+    "Rare earths leverage",
+    "Strategic competition"
+   ],
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.hppr.org/npr-news/2026-12-24/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months"
+    },
+    {
+     "name": "Asia Times",
+     "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/"
+    }
+   ],
+   "roots": [
+    {
+     "when": "2010",
+     "title": "An early warning",
+     "text": "Rare-earth shipments from China to Japan were disrupted during a dispute over islands in the East China Sea."
+    },
+    {
+     "when": "Oct 2025",
+     "title": "New rules, then a pause",
+     "text": "China announced wide export controls on rare earths. The US and China then agreed a truce that suspended them."
+    },
+    {
+     "when": "2026",
+     "title": "Extensions",
+     "text": "The truce was extended in stages: first to Jan 10, 2027, and now to July 10."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "holds",
+     "label": "The truce holds to July",
+     "assumption": "Both sides keep the current pauses in place.",
+     "domestic": {
+      "who": "China",
+      "text": "Exporters would get steadier orders, though licensing would still slow some shipments."
+     },
+     "regional": {
+      "who": "Japan and South Korea",
+      "text": "Manufacturers could rebuild stocks but would still face China's separate dispute with Tokyo."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Prices could settle, which may weaken the business case for new mines outside China."
+     },
+     "waves": [
+      [
+       "china",
+       "united-states"
+      ],
+      [
+       "japan",
+       "south-korea"
+      ],
+      [
+       "australia",
+       "india"
+      ]
+     ]
+    },
+    {
+     "id": "breaks",
+     "label": "The truce breaks early",
+     "assumption": "The chip law or another dispute leads one side to withdraw.",
+     "domestic": {
+      "who": "United States",
+      "text": "Tariffs could rise again, lifting prices for importers and shoppers."
+     },
+     "regional": {
+      "who": "Japan and South Korea",
+      "text": "Factories that depend on both markets could be pressed to pick suppliers."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Shipping and component costs could rise worldwide, with poorer importers least able to adjust."
+     },
+     "waves": [
+      [
+       "china",
+       "united-states"
+      ],
+      [
+       "japan",
+       "south-korea",
+       "vietnam"
+      ],
+      [
+       "germany",
+       "mexico",
+       "india"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "Until when was the US–China trade truce extended?",
+    "choices": [
+     "July 10, 2027",
+     "January 10, 2027",
+     "December 31, 2027",
+     "It has no end date"
+    ],
+    "answer": 0,
+    "explain": "It had been due to expire on January 10, 2027."
+   }
+  },
+  {
+   "id": "canada-auto-tariff",
+   "title": "Canada nears a Jan 1 deadline for 50% US tariffs on cars",
+   "date": "2026-12-22",
+   "thread": "north-america-trade",
+   "category": "trade",
+   "region": "Americas",
+   "lat": 42.31,
+   "lon": -83.04,
+   "lead": false,
+   "countries": [
+    "canada",
+    "united-states",
+    "mexico"
+   ],
+   "summary": "US tariffs on Canadian cars, trucks and parts are set to double from 25% to 50% on Jan 1 unless there is a deal. The US ambassador said the date could slip if talks progress. Prime Minister Mark Carney said the sides were \"almost there\" but that Canada would not accept a bad deal.",
+   "whyItMatters": "Car parts cross the US–Canada border several times before a vehicle is finished, so a tariff at the border falls on factories in both countries.",
+   "disputed": "As of late last week, no order putting the higher tariff into effect had been reported.",
+   "terms": [
+    "USMCA"
+   ],
+   "sources": [
+    {
+     "name": "WCAX",
+     "url": "https://www.wcax.com/2026/12/18/trump-could-delay-50-tariffs-canadian-vehicles-us-ambassador-says/"
+    },
+    {
+     "name": "NetNewsLedger",
+     "url": "https://www.netnewsledger.com/2026/12/21/u-s-ambassador-holds-out-possibility-of-delay-to-threatened-canadian-auto-tariffs/"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/us-canada-auto-tariff-talks-stall-deadline-122126"
+    }
+   ],
+   "roots": [
+    {
+     "when": "1965",
+     "title": "The Auto Pact",
+     "text": "Canada and the US removed most tariffs on cars and parts, tying their factories together."
+    },
+    {
+     "when": "1994–2020",
+     "title": "NAFTA, then USMCA",
+     "text": "Mexico joined the integrated market, and USMCA later raised the share of a car that must be made in the region."
+    },
+    {
+     "when": "2025",
+     "title": "Tariffs return",
+     "text": "The US placed a 25% duty on imported vehicles. Talks to lift it have started and stalled since."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "takes-effect",
+     "label": "The 50% rate begins",
+     "assumption": "No deal or delay by Jan 1.",
+     "domestic": {
+      "who": "Canada",
+      "text": "Ontario plants could cut shifts, and Ottawa could offer support to workers or respond with its own duties."
+     },
+     "regional": {
+      "who": "United States and Mexico",
+      "text": "Michigan and Ohio suppliers could lose orders, while some production could move to Mexico or the US."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Other exporters could read it as a sign that existing trade agreements offer limited protection."
+     },
+     "waves": [
+      [
+       "canada",
+       "united-states"
+      ],
+      [
+       "mexico"
+      ],
+      [
+       "japan",
+       "south-korea",
+       "germany"
+      ]
+     ]
+    },
+    {
+     "id": "delay",
+     "label": "A delay or partial deal",
+     "assumption": "Washington postpones the increase or agrees quotas.",
+     "domestic": {
+      "who": "Canada",
+      "text": "Plants would keep running, but companies could keep holding back investment."
+     },
+     "regional": {
+      "who": "United States and Mexico",
+      "text": "Attention would shift to the wider USMCA review, where Mexico has its own disputes."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Partners could conclude that deadlines are a negotiating tool and wait them out."
+     },
+     "waves": [
+      [
+       "canada",
+       "united-states"
+      ],
+      [
+       "mexico"
+      ],
+      [
+       "brazil",
+       "japan"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "Why would a US tariff on Canadian cars also affect US factories?",
+    "choices": [
+     "Parts cross the border several times during assembly",
+     "Canada owns most US car plants",
+     "US plants use Canadian dollars",
+     "Tariffs apply to both sides automatically"
+    ],
+    "answer": 0,
+    "explain": "Supply chains have been integrated since the 1965 Auto Pact."
+   }
+  },
+  {
+   "id": "serbia-election",
+   "title": "Student-backed Radomir Saičić wins Serbia's presidency",
+   "date": "2026-12-27",
+   "thread": "serbia-politics",
+   "category": "leadership",
+   "region": "Europe",
+   "lat": 44.8,
+   "lon": 20.46,
+   "lead": false,
+   "countries": [
+    "serbia",
+    "russia",
+    "hungary"
+   ],
+   "summary": "The Student List candidate won about 85% of the vote in a near-complete count. Former president Aleksandar Vučić's Progressive Party boycotted, and turnout was about 33%. The movement won parliament in October and has put forward former central bank chief Dejan Šoškić as prime minister.",
+   "whyItMatters": "A protest movement now holds both the presidency and a parliamentary majority in a country that balances EU membership talks with ties to Russia and China.",
+   "disputed": "Results are preliminary. Supporters see a clear mandate, while critics point to the boycott and low turnout.",
+   "terms": [
+    "Hedging",
+    "Rule of law (EU)",
+    "Coalition government"
+   ],
+   "sources": [
+    {
+     "name": "AP via ABC News",
+     "url": "https://abcnews.com/International/wireStory/early-official-tally-confirms-student-candidate-saicic-won-139205685"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+    },
+    {
+     "name": "N1",
+     "url": "https://n1info.rs/english/news/cupic-formally-proposes-dejan-soskic-for-pm-designate-new-government-expected-by-mid-january/"
+    }
+   ],
+   "roots": [
+    {
+     "when": "Nov 2024",
+     "title": "A station roof collapses",
+     "text": "The disaster in Novi Sad killed 16 people. Students blamed corruption and led months of protests."
+    },
+    {
+     "when": "Sept 2026",
+     "title": "Vučić steps down",
+     "text": "He resigned as president to run for prime minister, which triggered early elections."
+    },
+    {
+     "when": "Oct 2026",
+     "title": "Parliament changes hands",
+     "text": "The Student List won 140 of 250 seats on Oct 25."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "eu-track",
+     "label": "The new government turns to EU reforms",
+     "assumption": "Šoškić is confirmed and puts court and anti-corruption laws first.",
+     "domestic": {
+      "who": "Serbia",
+      "text": "EU funds and investment could rise, while reforms could unsettle firms and officials tied to the old system."
+     },
+     "regional": {
+      "who": "Western Balkans",
+      "text": "Kosovo talks could restart, and other candidates could face pressure to keep pace."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Brussels would gain a test of whether enlargement is still a working offer. Moscow could lose some influence."
+     },
+     "waves": [
+      [
+       "serbia"
+      ],
+      [
+       "montenegro",
+       "bosnia-and-herzegovina",
+       "north-macedonia",
+       "hungary"
+      ],
+      [
+       "russia",
+       "germany",
+       "china"
+      ]
+     ]
+    },
+    {
+     "id": "stall",
+     "label": "The movement splits in office",
+     "assumption": "Disagreements over Kosovo, Russia or the economy slow the government.",
+     "domestic": {
+      "who": "Serbia",
+      "text": "Budget and investment decisions could be delayed, and protests could return."
+     },
+     "regional": {
+      "who": "Western Balkans",
+      "text": "Regional talks could pause while neighbors wait for a clear partner in Belgrade."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Russia, China and the EU could each deepen ties with different factions."
+     },
+     "waves": [
+      [
+       "serbia"
+      ],
+      [
+       "montenegro",
+       "bosnia-and-herzegovina"
+      ],
+      [
+       "russia",
+       "china"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "What did the Student List already control before the presidential vote?",
+    "choices": [
+     "A majority in parliament",
+     "The central bank",
+     "The army",
+     "Kosovo's government"
+    ],
+    "answer": 0,
+    "explain": "It won 140 of 250 seats in the October 25 parliamentary election."
+   }
+  },
+  {
+   "id": "fico-putin-gas",
+   "title": "Slovakia's Fico meets Putin days before an EU ban on Russian LNG",
+   "date": "2026-12-28",
+   "thread": "europe-russia-energy",
+   "category": "resource",
+   "region": "Europe",
+   "lat": 55.75,
+   "lon": 37.62,
+   "lead": false,
+   "countries": [
+    "slovakia",
+    "russia",
+    "hungary",
+    "ukraine"
+   ],
+   "summary": "Prime Minister Robert Fico met Vladimir Putin in Moscow and restated his opposition to the EU's phase-out of Russian gas. A ban on Russian liquefied gas starts on Jan 1, with pipeline gas to follow later in 2027. Slovakia and Hungary are challenging the ban at the EU's top court.",
+   "whyItMatters": "Slovakia and Hungary are described as Russia's last two pipeline gas customers in the EU, so their position tests how united the bloc is on energy and Ukraine.",
+   "disputed": "Fico's claim that the EU and Russia need each other was rejected by Poland's Donald Tusk. No agreement was announced.",
+   "terms": [
+    "EU",
+    "Sanctions",
+    "Strategic autonomy"
+   ],
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/"
+    },
+    {
+     "name": "IEU Monitoring",
+     "url": "https://ieu-monitoring.com/editorial/fico-meets-putin-in-moscow-challenges-eu-phase-out-of-russian-energy-imports/1257186"
+    }
+   ],
+   "roots": [
+    {
+     "when": "2022",
+     "title": "Europe cuts back",
+     "text": "After Russia's full-scale invasion of Ukraine, most EU countries sharply reduced Russian gas."
+    },
+    {
+     "when": "Jan 2025",
+     "title": "The Ukraine route closes",
+     "text": "A transit deal expired and Russian gas stopped flowing through Ukraine, which angered Slovakia."
+    },
+    {
+     "when": "2027",
+     "title": "A legal deadline",
+     "text": "EU rules end Russian liquefied gas imports first and pipeline gas later in the year."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "ban-stands",
+     "label": "The court lets the ban stand",
+     "assumption": "Slovakia and Hungary have to switch suppliers during 2027.",
+     "domestic": {
+      "who": "Slovakia",
+      "text": "Energy costs could rise during the switch, a sensitive issue before the September election."
+     },
+     "regional": {
+      "who": "Central Europe",
+      "text": "Austria, Czechia and Poland could earn more from moving gas from other sources."
+     },
+     "global": {
+      "who": "Global",
+      "text": "US, Qatari and Norwegian gas would fill more of Europe's demand, tying prices closer to world markets."
+     },
+     "waves": [
+      [
+       "slovakia",
+       "hungary"
+      ],
+      [
+       "austria",
+       "czechia",
+       "poland"
+      ],
+      [
+       "norway",
+       "qatar",
+       "united-states"
+      ]
+     ]
+    },
+    {
+     "id": "exemption",
+     "label": "The two countries win an exemption",
+     "assumption": "A ruling or political deal lets pipeline gas continue.",
+     "domestic": {
+      "who": "Slovakia",
+      "text": "Prices could stay lower in the short term, with continued reliance on one route."
+     },
+     "regional": {
+      "who": "Central Europe",
+      "text": "Neighbors could object that the costs of the policy are being shared unevenly."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Russia would keep some revenue and influence, and other EU sanctions could face similar challenges."
+     },
+     "waves": [
+      [
+       "slovakia",
+       "hungary"
+      ],
+      [
+       "czechia",
+       "poland",
+       "ukraine"
+      ],
+      [
+       "russia"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "Which Russian fuel does the EU ban first, from January 1, 2027?",
+    "choices": [
+     "Liquefied natural gas",
+     "Pipeline gas",
+     "Uranium",
+     "Coal"
+    ],
+    "answer": 0,
+    "explain": "Pipeline gas follows later in 2027."
+   }
+  },
+  {
+   "id": "sudan-ethiopia",
+   "title": "Sudan calls cross-border attacks a \"declaration of war\" by Ethiopia",
+   "date": "2026-12-26",
+   "thread": "sudan-war",
+   "category": "defense",
+   "region": "Africa",
+   "lat": 12.96,
+   "lon": 36.15,
+   "lead": false,
+   "countries": [
+    "sudan",
+    "ethiopia",
+    "egypt",
+    "eritrea"
+   ],
+   "summary": "Sudan says RSF fighters and drones attacked the border area near Gedaref from Ethiopian territory. Ethiopia \"categorically rejects\" responsibility and called for a ceasefire. Control of the Gallabat crossing was reported to have changed hands and then returned to the army.",
+   "whyItMatters": "Sudan's civil war is already one of the world's worst humanitarian crises. A clash between two of Africa's largest countries could draw in Eritrea and Egypt.",
+   "disputed": "The number and origin of the drones have not been independently confirmed. The army and the RSF give conflicting accounts of who holds the crossing.",
+   "terms": [
+    "Proxy",
+    "Humanitarian access",
+    "Landlocked state"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera explainer",
+     "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+    },
+    {
+     "name": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322751"
+    },
+    {
+     "name": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/world/2026/12/26/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia"
+    }
+   ],
+   "roots": [
+    {
+     "when": "1902",
+     "title": "A disputed border",
+     "text": "A colonial-era treaty set the line, but the fertile al-Fashaga farmland stayed contested."
+    },
+    {
+     "when": "2020–23",
+     "title": "Two wars side by side",
+     "text": "War in Ethiopia's Tigray region sent refugees into Sudan. In April 2023 Sudan's own army and RSF went to war."
+    },
+    {
+     "when": "2026",
+     "title": "Mutual accusations",
+     "text": "Each government accuses the other of helping its armed opponents."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "talks",
+     "label": "Outside mediators calm the border",
+     "assumption": "The African Union or Gulf states broker a border arrangement.",
+     "domestic": {
+      "who": "Sudan",
+      "text": "Farming and trade around Gedaref, a major grain area, could resume."
+     },
+     "regional": {
+      "who": "Horn of Africa",
+      "text": "Refugee routes could reopen, easing pressure on Chad, Egypt and South Sudan."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Aid agencies could gain a safer route, though the wider civil war would continue."
+     },
+     "waves": [
+      [
+       "sudan",
+       "ethiopia"
+      ],
+      [
+       "eritrea",
+       "south-sudan",
+       "egypt"
+      ],
+      [
+       "saudi-arabia",
+       "united-arab-emirates"
+      ]
+     ]
+    },
+    {
+     "id": "spreads",
+     "label": "Direct fighting between the two armies",
+     "assumption": "Sudan acts on its \"declaration of war\" language.",
+     "domestic": {
+      "who": "Ethiopia",
+      "text": "Military spending could rise while the government is already fighting in Tigray."
+     },
+     "regional": {
+      "who": "Horn of Africa",
+      "text": "Eritrea and Egypt could be drawn in through existing disputes over borders and Nile water."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Red Sea security and grain and aid shipments could be disrupted further."
+     },
+     "waves": [
+      [
+       "sudan",
+       "ethiopia"
+      ],
+      [
+       "eritrea",
+       "egypt",
+       "south-sudan",
+       "chad"
+      ],
+      [
+       "saudi-arabia",
+       "united-arab-emirates",
+       "turkey"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "What does Ethiopia say about the attacks in Gedaref?",
+    "choices": [
+     "It rejects responsibility and calls for a ceasefire",
+     "It says it acted in self-defense",
+     "It blames Egypt",
+     "It has not responded"
+    ],
+    "answer": 0,
+    "explain": "Sudan says the attackers came from Ethiopian territory. Neither account has been fully verified."
+   }
+  },
+  {
+   "id": "chad-boko-haram",
+   "title": "Boko Haram attack kills 56 soldiers in Chad",
+   "date": "2026-12-24",
+   "thread": "lake-chad-security",
+   "category": "defense",
+   "region": "Africa",
+   "lat": 13.4,
+   "lon": 14.2,
+   "lead": false,
+   "countries": [
+    "chad",
+    "niger",
+    "nigeria",
+    "cameroon"
+   ],
+   "summary": "Chad's army says a patrol was ambushed in the Lake Chad region, leaving 56 soldiers dead and 145 wounded. It says more than 200 attackers were killed. France and the African Union condemned the attack.",
+   "whyItMatters": "Lake Chad is shared by four countries. The joint force built to police it has weakened since Niger left, and fighters move easily between borders.",
+   "disputed": "The figure for attackers killed comes only from the army and has not been verified.",
+   "terms": [
+    "African Union"
+   ],
+   "sources": [
+    {
+     "name": "AP via CBS News",
+     "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+    },
+    {
+     "name": "allAfrica",
+     "url": "https://allafrica.com/stories/202612280072.html"
+    }
+   ],
+   "roots": [
+    {
+     "when": "2009",
+     "title": "An insurgency begins",
+     "text": "Boko Haram launched an uprising in northeast Nigeria that spread around Lake Chad."
+    },
+    {
+     "when": "2015",
+     "title": "Neighbors form a joint force",
+     "text": "Nigeria, Niger, Chad, Cameroon and Benin expanded a multinational force to fight it."
+    },
+    {
+     "when": "2024–25",
+     "title": "Cooperation frays",
+     "text": "An October 2024 attack killed at least 40 Chadian soldiers. Niger left the joint force in 2025, and Chad ended its defense pact with France."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "cooperate",
+     "label": "The joint force is rebuilt",
+     "assumption": "The four lake countries agree to share intelligence and patrols again.",
+     "domestic": {
+      "who": "Chad",
+      "text": "Fishing and farming around the lake could recover slowly, easing food prices."
+     },
+     "regional": {
+      "who": "Lake Chad basin",
+      "text": "Displaced families in Nigeria, Niger and Cameroon could begin returning."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Donors could shift some money from emergency aid to rebuilding."
+     },
+     "waves": [
+      [
+       "chad"
+      ],
+      [
+       "niger",
+       "nigeria",
+       "cameroon"
+      ],
+      [
+       "france"
+      ]
+     ]
+    },
+    {
+     "id": "alone",
+     "label": "Chad acts alone",
+     "assumption": "N'Djamena launches its own offensive or withdraws troops from joint duties.",
+     "domestic": {
+      "who": "Chad",
+      "text": "Security costs could crowd out spending on schools and on refugees from Sudan."
+     },
+     "regional": {
+      "who": "Lake Chad basin",
+      "text": "Fighters could move into neighbors with thinner patrols."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Outside powers, including Russia, Turkey and the Gulf states, could compete to supply training and arms."
+     },
+     "waves": [
+      [
+       "chad"
+      ],
+      [
+       "niger",
+       "nigeria",
+       "cameroon"
+      ],
+      [
+       "russia",
+       "turkey",
+       "united-arab-emirates"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "Which country left the Lake Chad joint military force in 2025?",
+    "choices": [
+     "Niger",
+     "Nigeria",
+     "Cameroon",
+     "Benin"
+    ],
+    "answer": 0,
+    "explain": "Its exit left a gap along the northern shore of the lake."
+   }
+  },
+  {
+   "id": "hormuz-traffic",
+   "title": "Hormuz traffic runs at about a quarter of normal",
+   "date": "2026-12-27",
+   "thread": "iran-hormuz",
+   "category": "trade",
+   "region": "Middle East & South/Central Asia",
+   "lat": 26.57,
+   "lon": 56.25,
+   "lead": false,
+   "countries": [
+    "iran",
+    "united-states",
+    "oman",
+    "united-arab-emirates",
+    "qatar"
+   ],
+   "summary": "The Joint Maritime Information Centre says US forces helped 105 ships through the strait on Dec 24–26, or about 35 a day, compared with roughly 138 a day in 2025. About 310 ships were waiting nearby on Dec 27. Iran says the strait stays shut while the US blockade of its ports continues.",
+   "whyItMatters": "About a fifth of the world's oil and gas normally passes through the strait. Delays there affect fuel, fertilizer and shipping costs worldwide.",
+   "disputed": "The count covers US-assisted transits, so total traffic may be higher. An Iranian claim that a tanker hit a mine is unverified.",
+   "terms": [
+    "Chokepoint",
+    "Petrodollar",
+    "OPEC+"
+   ],
+   "sources": [
+    {
+     "name": "Gulf News, citing JMIC",
+     "url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725"
+    },
+    {
+     "name": "Gulf News daily summary",
+     "url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058"
+    },
+    {
+     "name": "Wikipedia background: 2026 Strait of Hormuz crisis",
+     "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+    }
+   ],
+   "roots": [
+    {
+     "when": "1984–88",
+     "title": "The Tanker War",
+     "text": "Iran and Iraq attacked shipping during their war, and the US Navy began escorting tankers."
+    },
+    {
+     "when": "Feb 2026",
+     "title": "War with Iran",
+     "text": "The US and Israel went to war with Iran on Feb 28. Iran restricted the strait and Washington blockaded Iranian ports."
+    },
+    {
+     "when": "Dec 2026",
+     "title": "A stalemate at sea",
+     "text": "Qatar and Pakistan are mediating, but no direct talks are under way."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "reopens",
+     "label": "A deal reopens the strait",
+     "assumption": "Mediators trade an easing of the blockade for free passage.",
+     "domestic": {
+      "who": "Iran",
+      "text": "Oil income and imports could recover, though sanctions would still limit trade."
+     },
+     "regional": {
+      "who": "Gulf states",
+      "text": "Qatar, Kuwait and the UAE could clear their export backlogs within weeks or months."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Fuel and insurance costs could fall, with the largest relief in Asia's importing countries."
+     },
+     "waves": [
+      [
+       "iran",
+       "united-states"
+      ],
+      [
+       "qatar",
+       "united-arab-emirates",
+       "kuwait",
+       "oman",
+       "saudi-arabia"
+      ],
+      [
+       "india",
+       "china",
+       "japan",
+       "south-korea"
+      ]
+     ]
+    },
+    {
+     "id": "confrontation",
+     "label": "Iran tries to break the blockade",
+     "assumption": "Iranian forces challenge US ships directly.",
+     "domestic": {
+      "who": "Iran",
+      "text": "Remaining trade could shrink further and shortages could deepen."
+     },
+     "regional": {
+      "who": "Gulf states",
+      "text": "Ports and desalination plants could be at risk. Exporters would lean on pipelines that bypass the strait."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Oil and gas prices could jump, and importers could release emergency stocks."
+     },
+     "waves": [
+      [
+       "iran",
+       "united-states"
+      ],
+      [
+       "united-arab-emirates",
+       "qatar",
+       "kuwait",
+       "saudi-arabia",
+       "oman"
+      ],
+      [
+       "india",
+       "japan",
+       "south-korea",
+       "china",
+       "pakistan"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "Roughly how much of the world's oil and gas normally passes through Hormuz?",
+    "choices": [
+     "About one-fifth",
+     "About one-half",
+     "About 2%",
+     "Nearly all of it"
+    ],
+    "answer": 0,
+    "explain": "That share is why a narrow strait can move prices everywhere."
+   }
+  },
+  {
+   "id": "riyadh-houthi",
+   "title": "Debris from a Houthi missile kills two in Riyadh",
+   "date": "2026-12-26",
+   "thread": "yemen-red-sea",
+   "category": "defense",
+   "region": "Middle East & South/Central Asia",
+   "lat": 24.71,
+   "lon": 46.67,
+   "lead": false,
+   "countries": [
+    "saudi-arabia",
+    "yemen",
+    "iran"
+   ],
+   "summary": "Saudi civil defense says debris from an intercepted missile killed two women and injured 24 people. The Houthis said they were retaliating for Saudi strikes on power plants in Yemen. Yemen's government separately accused the Houthis of a deadly drone strike on a school sheltering displaced people in Taiz.",
+   "whyItMatters": "The 2022 truce has collapsed, and attacks are reaching both capitals. The fighting also threatens Red Sea ports and shipping.",
+   "disputed": "Each side blames the other for civilian deaths in Yemen, and several of those claims have not been verified.",
+   "terms": [
+    "Proxy",
+    "Axis of Resistance",
+    "Chokepoint"
+   ],
+   "sources": [
+    {
+     "name": "AFP via France 24",
+     "url": "https://www.france24.com/en/live-news/20261226-houthi-missile-debris-kills-2-in-saudi-capital"
+    },
+    {
+     "name": "The National",
+     "url": "https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh"
+    },
+    {
+     "name": "Arab News",
+     "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856"
+    }
+   ],
+   "roots": [
+    {
+     "when": "2014–15",
+     "title": "The war begins",
+     "text": "The Houthis seized Yemen's capital, Sanaa. A Saudi-led coalition intervened for the government."
+    },
+    {
+     "when": "April 2022",
+     "title": "A truce",
+     "text": "The UN brokered a truce that greatly reduced fighting, even after its formal term ended."
+    },
+    {
+     "when": "July 2026",
+     "title": "The truce collapses",
+     "text": "Cross-border attacks resumed amid the wider war involving Iran."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "truce",
+     "label": "A new truce",
+     "assumption": "Oman or the UN brokers a pause in cross-border attacks.",
+     "domestic": {
+      "who": "Saudi Arabia",
+      "text": "Investment plans and air travel could steady."
+     },
+     "regional": {
+      "who": "Yemen",
+      "text": "Fuel and food imports through Hodeidah could rise, easing shortages."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Shipping lines could keep returning to the Red Sea and Suez route."
+     },
+     "waves": [
+      [
+       "saudi-arabia",
+       "yemen"
+      ],
+      [
+       "oman",
+       "united-arab-emirates"
+      ],
+      [
+       "egypt",
+       "iran"
+      ]
+     ]
+    },
+    {
+     "id": "ports",
+     "label": "Red Sea ports become targets",
+     "assumption": "The Houthis act on threats against Jeddah and other ports.",
+     "domestic": {
+      "who": "Saudi Arabia",
+      "text": "Exports that were moved west to avoid Hormuz could be exposed on this coast too."
+     },
+     "regional": {
+      "who": "Yemen and the Horn of Africa",
+      "text": "Aid deliveries could be cut, and Djibouti and Eritrea could see more naval traffic."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Ships could return to the longer route around Africa, adding days and cost to Asia–Europe trade."
+     },
+     "waves": [
+      [
+       "saudi-arabia",
+       "yemen"
+      ],
+      [
+       "djibouti",
+       "eritrea",
+       "egypt"
+      ],
+      [
+       "india",
+       "germany",
+       "china"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "What did the 2022 truce in Yemen largely stop until July 2026?",
+    "choices": [
+     "Cross-border strikes between the Houthis and Saudi Arabia",
+     "Oil exports from Saudi Arabia",
+     "Elections in Yemen",
+     "Trade through Suez"
+    ],
+    "answer": 0,
+    "explain": "Attacks on both sides of the border resumed after it collapsed."
+   }
+  },
+  {
+   "id": "pakistan-afghanistan",
+   "title": "Pakistani strike in Afghanistan follows a deadly mine attack",
+   "date": "2026-12-23",
+   "thread": "pakistan-afghanistan",
+   "category": "defense",
+   "region": "Middle East & South/Central Asia",
+   "lat": 32.6,
+   "lon": 69.2,
+   "lead": false,
+   "countries": [
+    "pakistan",
+    "afghanistan",
+    "india"
+   ],
+   "summary": "Pakistan said it killed 19 militants in Paktika province. The Taliban government said 12 people died, most of them women and children, and the UN mission counted at least eight civilians killed. Pakistan links the target to an attack earlier in December on the Reko Diq mine.",
+   "whyItMatters": "Reko Diq is one of the world's largest undeveloped copper and gold deposits. The dispute mixes border security with a project that foreign investors are watching.",
+   "disputed": "Casualty figures conflict and could not be independently confirmed. Kabul and New Delhi deny any part in the mine attack.",
+   "terms": [
+    "Civil-military relations",
+    "Recognition",
+    "Sovereignty"
+   ],
+   "sources": [
+    {
+     "name": "Reuters via Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/pakistani-airstrike-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions"
+    },
+    {
+     "name": "Long War Journal",
+     "url": "https://www.longwarjournal.org/archives/2026/12/pakistan-and-the-taliban-exchange-airstrikes-for-second-time-this-month.php"
+    }
+   ],
+   "roots": [
+    {
+     "when": "1893",
+     "title": "The Durand Line",
+     "text": "A colonial border split Pashtun communities. No Afghan government has formally accepted it."
+    },
+    {
+     "when": "2021",
+     "title": "The Taliban return",
+     "text": "Pakistan expected a friendly neighbor, but attacks by the Pakistani Taliban (TTP) increased."
+    },
+    {
+     "when": "Dec 2026",
+     "title": "The mine attack",
+     "text": "Gunmen killed eight people at Reko Diq. A Baloch separatist group claimed it, while Islamabad blamed networks in Afghanistan and India."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "deescalate",
+     "label": "Mediators restart border talks",
+     "assumption": "Qatar or Turkey brings the two sides back to the table.",
+     "domestic": {
+      "who": "Pakistan",
+      "text": "Reopened crossings could revive trade and make mine investors less wary."
+     },
+     "regional": {
+      "who": "Afghanistan",
+      "text": "Food and fuel prices could ease as border closures end."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Copper supply plans would stay on track, a concern for makers of power grids and electric cars."
+     },
+     "waves": [
+      [
+       "pakistan",
+       "afghanistan"
+      ],
+      [
+       "qatar",
+       "turkey",
+       "iran"
+      ],
+      [
+       "canada",
+       "china"
+      ]
+     ]
+    },
+    {
+     "id": "cycle",
+     "label": "Tit-for-tat strikes continue",
+     "assumption": "Each new attack brings another cross-border response.",
+     "domestic": {
+      "who": "Pakistan",
+      "text": "Security spending could rise, and work at Reko Diq could stay suspended."
+     },
+     "regional": {
+      "who": "Afghanistan",
+      "text": "More families near the border could be displaced during winter."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Tension with India could rise again, and China could press for protection of its projects."
+     },
+     "waves": [
+      [
+       "pakistan",
+       "afghanistan"
+      ],
+      [
+       "india",
+       "iran"
+      ],
+      [
+       "china",
+       "canada"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "What does Reko Diq hold that makes it strategically important?",
+    "choices": [
+     "Copper and gold",
+     "Oil",
+     "Uranium",
+     "Lithium"
+    ],
+    "answer": 0,
+    "explain": "It is one of the largest undeveloped copper-gold deposits in the world."
+   }
+  }
+ ]
+}

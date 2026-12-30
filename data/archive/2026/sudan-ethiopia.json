@@ -1,0 +1,135 @@
+{
+ "id": "sudan-ethiopia",
+ "title": "Sudan calls cross-border attacks a \"declaration of war\" by Ethiopia",
+ "date": "2026-12-26",
+ "thread": "sudan-war",
+ "category": "defense",
+ "region": "Africa",
+ "lat": 12.96,
+ "lon": 36.15,
+ "lead": false,
+ "countries": [
+  "sudan",
+  "ethiopia",
+  "egypt",
+  "eritrea"
+ ],
+ "summary": "Sudan says RSF fighters and drones attacked the border area near Gedaref from Ethiopian territory. Ethiopia \"categorically rejects\" responsibility and called for a ceasefire. Control of the Gallabat crossing was reported to have changed hands and then returned to the army.",
+ "whyItMatters": "Sudan's civil war is already one of the world's worst humanitarian crises. A clash between two of Africa's largest countries could draw in Eritrea and Egypt.",
+ "disputed": "The number and origin of the drones have not been independently confirmed. The army and the RSF give conflicting accounts of who holds the crossing.",
+ "terms": [
+  "Proxy",
+  "Humanitarian access",
+  "Landlocked state"
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera explainer",
+   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+  },
+  {
+   "name": "Sudan Tribune",
+   "url": "https://sudantribune.com/article/322751"
+  },
+  {
+   "name": "Al Arabiya",
+   "url": "https://english.alarabiya.net/News/world/2026/12/26/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia"
+  }
+ ],
+ "roots": [
+  {
+   "when": "1902",
+   "title": "A disputed border",
+   "text": "A colonial-era treaty set the line, but the fertile al-Fashaga farmland stayed contested."
+  },
+  {
+   "when": "2020–23",
+   "title": "Two wars side by side",
+   "text": "War in Ethiopia's Tigray region sent refugees into Sudan. In April 2023 Sudan's own army and RSF went to war."
+  },
+  {
+   "when": "2026",
+   "title": "Mutual accusations",
+   "text": "Each government accuses the other of helping its armed opponents."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "talks",
+   "label": "Outside mediators calm the border",
+   "assumption": "The African Union or Gulf states broker a border arrangement.",
+   "domestic": {
+    "who": "Sudan",
+    "text": "Farming and trade around Gedaref, a major grain area, could resume."
+   },
+   "regional": {
+    "who": "Horn of Africa",
+    "text": "Refugee routes could reopen, easing pressure on Chad, Egypt and South Sudan."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Aid agencies could gain a safer route, though the wider civil war would continue."
+   },
+   "waves": [
+    [
+     "sudan",
+     "ethiopia"
+    ],
+    [
+     "eritrea",
+     "south-sudan",
+     "egypt"
+    ],
+    [
+     "saudi-arabia",
+     "united-arab-emirates"
+    ]
+   ]
+  },
+  {
+   "id": "spreads",
+   "label": "Direct fighting between the two armies",
+   "assumption": "Sudan acts on its \"declaration of war\" language.",
+   "domestic": {
+    "who": "Ethiopia",
+    "text": "Military spending could rise while the government is already fighting in Tigray."
+   },
+   "regional": {
+    "who": "Horn of Africa",
+    "text": "Eritrea and Egypt could be drawn in through existing disputes over borders and Nile water."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Red Sea security and grain and aid shipments could be disrupted further."
+   },
+   "waves": [
+    [
+     "sudan",
+     "ethiopia"
+    ],
+    [
+     "eritrea",
+     "egypt",
+     "south-sudan",
+     "chad"
+    ],
+    [
+     "saudi-arabia",
+     "united-arab-emirates",
+     "turkey"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "What does Ethiopia say about the attacks in Gedaref?",
+  "choices": [
+   "It rejects responsibility and calls for a ceasefire",
+   "It says it acted in self-defense",
+   "It blames Egypt",
+   "It has not responded"
+  ],
+  "answer": 0,
+  "explain": "Sudan says the attackers came from Ethiopian territory. Neither account has been fully verified."
+ }
+}

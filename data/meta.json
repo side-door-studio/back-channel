@@ -1,0 +1,14 @@
+{
+ "schemaVersion": 1,
+ "dataAsOf": "2026-12-28",
+ "lastBriefing": "2026-12-28",
+ "sources": [
+  "CIA World Factbook, final edition (Feb 2026)",
+  "SIPRI (Apr 2026)",
+  "V-Dem v16 (Mar 2026)",
+  "US Treasury OFAC",
+  "Arms Control Association",
+  "Taiwan Ministry of Foreign Affairs",
+  "Natural Earth"
+ ]
+}

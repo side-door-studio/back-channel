@@ -1,0 +1,144 @@
+{
+ "id": "us-strikes-cuba",
+ "title": "US strikes military sites at the Port of Havana",
+ "date": "2026-12-28",
+ "thread": "us-cuba",
+ "category": "defense",
+ "region": "Americas",
+ "lat": 23.14,
+ "lon": -82.34,
+ "lead": true,
+ "countries": [
+  "cuba",
+  "united-states",
+  "mexico",
+  "brazil",
+  "canada"
+ ],
+ "summary": "President Trump said US jets hit a military facility and naval shipyard in Havana that he says was building and testing attack drones. Cuba reported one person injured, called the attack \"completely unjustified,\" and cut its remaining diplomatic ties with Washington. The UN Security Council is due to meet on Tuesday, Dec 29.",
+ "whyItMatters": "It is an open US attack on a neighbor 90 miles from Florida, launched while Congress was debating whether the president could act without its approval.",
+ "disputed": "The drone-program claims come from US officials. Cuba denies posing a threat, and outside experts have questioned the evidence. Bomb counts are US figures.",
+ "terms": [
+  "Sovereignty",
+  "Separation of powers",
+  "Monroe Doctrine",
+  "Embargo"
+ ],
+ "sources": [
+  {
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+  },
+  {
+   "name": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+  },
+  {
+   "name": "Axios",
+   "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+  }
+ ],
+ "roots": [
+  {
+   "when": "1959–62",
+   "title": "Revolution, embargo and missile crisis",
+   "text": "Castro's revolution led to seized US property, a US trade embargo, the failed Bay of Pigs invasion and the 1962 Cuban Missile Crisis."
+  },
+  {
+   "when": "2015–21",
+   "title": "A thaw, then a reversal",
+   "text": "Washington and Havana restored diplomatic ties in 2015. Later administrations tightened sanctions again and returned Cuba to the US terrorism list."
+  },
+  {
+   "when": "2026",
+   "title": "Pressure builds",
+   "text": "After US forces captured Venezuela's Nicolás Maduro, attention turned to Cuba. In December lawmakers from both parties warned against striking without a vote of Congress."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "contained",
+   "label": "It stays a single strike",
+   "assumption": "No further US strikes, and Cuba responds only with diplomacy.",
+   "domestic": {
+    "who": "Cuba",
+    "text": "Tourism and remittances could fall as travelers and banks grow cautious, adding to existing shortages."
+   },
+   "regional": {
+    "who": "Caribbean and Mexico",
+    "text": "Neighbors could focus on migration planning and on mediation through CARICOM or Mexico."
+   },
+   "global": {
+    "who": "Global",
+    "text": "The Security Council could debate the legality of the strike without agreeing on action, since the US holds a veto."
+   },
+   "waves": [
+    [
+     "cuba",
+     "united-states"
+    ],
+    [
+     "mexico",
+     "bahamas",
+     "jamaica",
+     "haiti"
+    ],
+    [
+     "russia",
+     "china",
+     "brazil"
+    ]
+   ]
+  },
+  {
+   "id": "escalates",
+   "label": "The exchange widens",
+   "assumption": "Cuba retaliates in some form and the US strikes again.",
+   "domestic": {
+    "who": "United States",
+    "text": "Congress could move faster on limits to funding or force. Airlines and cruise lines could reroute around Florida and Cuba."
+   },
+   "regional": {
+    "who": "Caribbean and Mexico",
+    "text": "Sea migration could rise quickly, straining the Bahamas, Haiti, Jamaica and Mexico."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Russia and China could increase political or material support for Havana, tying Cuba to other disputes with Washington."
+   },
+   "waves": [
+    [
+     "cuba",
+     "united-states"
+    ],
+    [
+     "bahamas",
+     "mexico",
+     "haiti",
+     "jamaica",
+     "dominican-republic"
+    ],
+    [
+     "russia",
+     "china",
+     "venezuela"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "Why did some US lawmakers say a strike on Cuba could be unconstitutional?",
+  "choices": [
+   "The Constitution gives Congress the power to declare war",
+   "The UN must approve all US military action",
+   "Cuba is a NATO member",
+   "The embargo forbids it"
+  ],
+  "answer": 0,
+  "explain": "The Constitution splits war powers: Congress declares war, and the president commands the military. Where the line falls is a long-running dispute."
+ }
+}

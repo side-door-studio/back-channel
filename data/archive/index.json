@@ -1,0 +1,187 @@
+[
+ {
+  "id": "us-strikes-cuba",
+  "title": "US strikes military sites at the Port of Havana",
+  "date": "2026-12-28",
+  "thread": "us-cuba",
+  "category": "defense",
+  "region": "Americas",
+  "countries": [
+   "cuba",
+   "united-states",
+   "mexico",
+   "brazil",
+   "canada"
+  ],
+  "file": "2026/us-strikes-cuba.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28"
+ },
+ {
+  "id": "fico-putin-gas",
+  "title": "Slovakia's Fico meets Putin days before an EU ban on Russian LNG",
+  "date": "2026-12-28",
+  "thread": "europe-russia-energy",
+  "category": "resource",
+  "region": "Europe",
+  "countries": [
+   "slovakia",
+   "russia",
+   "hungary",
+   "ukraine"
+  ],
+  "file": "2026/fico-putin-gas.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28"
+ },
+ {
+  "id": "serbia-election",
+  "title": "Student-backed Radomir Saičić wins Serbia's presidency",
+  "date": "2026-12-27",
+  "thread": "serbia-politics",
+  "category": "leadership",
+  "region": "Europe",
+  "countries": [
+   "serbia",
+   "russia",
+   "hungary"
+  ],
+  "file": "2026/serbia-election.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28"
+ },
+ {
+  "id": "hormuz-traffic",
+  "title": "Hormuz traffic runs at about a quarter of normal",
+  "date": "2026-12-27",
+  "thread": "iran-hormuz",
+  "category": "trade",
+  "region": "Middle East & South/Central Asia",
+  "countries": [
+   "iran",
+   "united-states",
+   "oman",
+   "united-arab-emirates",
+   "qatar"
+  ],
+  "file": "2026/hormuz-traffic.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28"
+ },
+ {
+  "id": "chip-law-taiwan",
+  "title": "Trump's \"China (Taiwan!)\" post draws a rebuke from Taipei as chip law advances",
+  "date": "2026-12-27",
+  "thread": "chips-taiwan",
+  "category": "resource",
+  "region": "East Asia & Pacific",
+  "countries": [
+   "taiwan",
+   "china",
+   "united-states",
+   "netherlands",
+   "japan"
+  ],
+  "file": "2026/chip-law-taiwan.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28"
+ },
+ {
+  "id": "sudan-ethiopia",
+  "title": "Sudan calls cross-border attacks a \"declaration of war\" by Ethiopia",
+  "date": "2026-12-26",
+  "thread": "sudan-war",
+  "category": "defense",
+  "region": "Africa",
+  "countries": [
+   "sudan",
+   "ethiopia",
+   "egypt",
+   "eritrea"
+  ],
+  "file": "2026/sudan-ethiopia.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28"
+ },
+ {
+  "id": "riyadh-houthi",
+  "title": "Debris from a Houthi missile kills two in Riyadh",
+  "date": "2026-12-26",
+  "thread": "yemen-red-sea",
+  "category": "defense",
+  "region": "Middle East & South/Central Asia",
+  "countries": [
+   "saudi-arabia",
+   "yemen",
+   "iran"
+  ],
+  "file": "2026/riyadh-houthi.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28"
+ },
+ {
+  "id": "us-china-truce",
+  "title": "US and China extend their trade truce to July 10, 2027",
+  "date": "2026-12-24",
+  "thread": "us-china-trade",
+  "category": "trade",
+  "region": "East Asia & Pacific",
+  "countries": [
+   "china",
+   "united-states",
+   "japan"
+  ],
+  "file": "2026/us-china-truce.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28"
+ },
+ {
+  "id": "chad-boko-haram",
+  "title": "Boko Haram attack kills 56 soldiers in Chad",
+  "date": "2026-12-24",
+  "thread": "lake-chad-security",
+  "category": "defense",
+  "region": "Africa",
+  "countries": [
+   "chad",
+   "niger",
+   "nigeria",
+   "cameroon"
+  ],
+  "file": "2026/chad-boko-haram.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28"
+ },
+ {
+  "id": "pakistan-afghanistan",
+  "title": "Pakistani strike in Afghanistan follows a deadly mine attack",
+  "date": "2026-12-23",
+  "thread": "pakistan-afghanistan",
+  "category": "defense",
+  "region": "Middle East & South/Central Asia",
+  "countries": [
+   "pakistan",
+   "afghanistan",
+   "india"
+  ],
+  "file": "2026/pakistan-afghanistan.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28"
+ },
+ {
+  "id": "canada-auto-tariff",
+  "title": "Canada nears a Jan 1 deadline for 50% US tariffs on cars",
+  "date": "2026-12-22",
+  "thread": "north-america-trade",
+  "category": "trade",
+  "region": "Americas",
+  "countries": [
+   "canada",
+   "united-states",
+   "mexico"
+  ],
+  "file": "2026/canada-auto-tariff.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-28"
+ }
+]

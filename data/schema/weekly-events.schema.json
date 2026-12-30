@@ -1,0 +1,38 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Weekly events",
+ "type": "object", "additionalProperties": false,
+ "required": ["schemaVersion", "weekOf", "generated", "window", "events"],
+ "properties": {
+  "schemaVersion": {"const": 1},
+  "weekOf": {"$ref": "#/$defs/day"}, "generated": {"$ref": "#/$defs/day"},
+  "window": {"type": "object", "required": ["from", "to"], "properties": {"from": {"$ref": "#/$defs/day"}, "to": {"$ref": "#/$defs/day"}}},
+  "events": {"type": "array", "minItems": 8, "maxItems": 12, "items": {"$ref": "#/$defs/event"}}
+ },
+ "$defs": {
+  "day": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+  "text": {"type": "string", "minLength": 8, "maxLength": 520},
+  "ids": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9-]+$"}, "minItems": 1, "maxItems": 8},
+  "view": {"type": "object", "required": ["who", "text"], "properties": {"who": {"type": "string"}, "text": {"$ref": "#/$defs/text"}}},
+  "event": {
+   "type": "object", "additionalProperties": false,
+   "required": ["id", "title", "date", "thread", "category", "region", "lat", "lon", "lead", "countries", "summary", "whyItMatters", "disputed", "terms", "sources", "roots", "whatIf", "quiz"],
+   "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]{3,48}$"}, "title": {"type": "string", "maxLength": 96}, "date": {"$ref": "#/$defs/day"},
+    "thread": {"type": "string", "pattern": "^[a-z0-9-]{3,48}$", "description": "Id from threads.json. Ties stories together across weeks."},
+    "category": {"enum": ["leadership", "trade", "defense", "resource"]},
+    "region": {"enum": ["Americas", "Europe", "Africa", "Middle East & South/Central Asia", "East Asia & Pacific"]},
+    "lat": {"type": "number", "minimum": -90, "maximum": 90}, "lon": {"type": "number", "minimum": -180, "maximum": 180},
+    "lead": {"type": "boolean", "description": "Exactly one event per week is the lead."},
+    "countries": {"$ref": "#/$defs/ids", "description": "Ids from countries.json. The first two are tinted on the globe."},
+    "summary": {"$ref": "#/$defs/text"}, "whyItMatters": {"$ref": "#/$defs/text"},
+    "disputed": {"type": ["string", "null"], "description": "What is unverified, or how accounts differ."},
+    "terms": {"type": "array", "items": {"type": "string"}, "description": "Exact terms from glossary.json."},
+    "sources": {"type": "array", "minItems": 2, "items": {"type": "object", "required": ["name", "url"], "properties": {"name": {"type": "string"}, "url": {"type": "string", "pattern": "^https://"}}}},
+    "roots": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "object", "required": ["when", "title", "text"]}},
+    "whatIf": {"type": "array", "minItems": 2, "maxItems": 3, "items": {"type": "object", "required": ["id", "label", "assumption", "domestic", "regional", "global", "waves"], "properties": {"domestic": {"$ref": "#/$defs/view"}, "regional": {"$ref": "#/$defs/view"}, "global": {"$ref": "#/$defs/view"}, "waves": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"$ref": "#/$defs/ids"}}}}},
+    "quiz": {"type": "object", "required": ["question", "choices", "answer", "explain"], "properties": {"choices": {"type": "array", "minItems": 4, "maxItems": 4}, "answer": {"type": "integer", "minimum": 0, "maximum": 3}}}
+   }
+  }
+ }
+}

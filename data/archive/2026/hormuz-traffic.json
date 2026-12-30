@@ -1,0 +1,143 @@
+{
+ "id": "hormuz-traffic",
+ "title": "Hormuz traffic runs at about a quarter of normal",
+ "date": "2026-12-27",
+ "thread": "iran-hormuz",
+ "category": "trade",
+ "region": "Middle East & South/Central Asia",
+ "lat": 26.57,
+ "lon": 56.25,
+ "lead": false,
+ "countries": [
+  "iran",
+  "united-states",
+  "oman",
+  "united-arab-emirates",
+  "qatar"
+ ],
+ "summary": "The Joint Maritime Information Centre says US forces helped 105 ships through the strait on Dec 24–26, or about 35 a day, compared with roughly 138 a day in 2025. About 310 ships were waiting nearby on Dec 27. Iran says the strait stays shut while the US blockade of its ports continues.",
+ "whyItMatters": "About a fifth of the world's oil and gas normally passes through the strait. Delays there affect fuel, fertilizer and shipping costs worldwide.",
+ "disputed": "The count covers US-assisted transits, so total traffic may be higher. An Iranian claim that a tanker hit a mine is unverified.",
+ "terms": [
+  "Chokepoint",
+  "Petrodollar",
+  "OPEC+"
+ ],
+ "sources": [
+  {
+   "name": "Gulf News, citing JMIC",
+   "url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725"
+  },
+  {
+   "name": "Gulf News daily summary",
+   "url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058"
+  },
+  {
+   "name": "Wikipedia background: 2026 Strait of Hormuz crisis",
+   "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+  }
+ ],
+ "roots": [
+  {
+   "when": "1984–88",
+   "title": "The Tanker War",
+   "text": "Iran and Iraq attacked shipping during their war, and the US Navy began escorting tankers."
+  },
+  {
+   "when": "Feb 2026",
+   "title": "War with Iran",
+   "text": "The US and Israel went to war with Iran on Feb 28. Iran restricted the strait and Washington blockaded Iranian ports."
+  },
+  {
+   "when": "Dec 2026",
+   "title": "A stalemate at sea",
+   "text": "Qatar and Pakistan are mediating, but no direct talks are under way."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "reopens",
+   "label": "A deal reopens the strait",
+   "assumption": "Mediators trade an easing of the blockade for free passage.",
+   "domestic": {
+    "who": "Iran",
+    "text": "Oil income and imports could recover, though sanctions would still limit trade."
+   },
+   "regional": {
+    "who": "Gulf states",
+    "text": "Qatar, Kuwait and the UAE could clear their export backlogs within weeks or months."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Fuel and insurance costs could fall, with the largest relief in Asia's importing countries."
+   },
+   "waves": [
+    [
+     "iran",
+     "united-states"
+    ],
+    [
+     "qatar",
+     "united-arab-emirates",
+     "kuwait",
+     "oman",
+     "saudi-arabia"
+    ],
+    [
+     "india",
+     "china",
+     "japan",
+     "south-korea"
+    ]
+   ]
+  },
+  {
+   "id": "confrontation",
+   "label": "Iran tries to break the blockade",
+   "assumption": "Iranian forces challenge US ships directly.",
+   "domestic": {
+    "who": "Iran",
+    "text": "Remaining trade could shrink further and shortages could deepen."
+   },
+   "regional": {
+    "who": "Gulf states",
+    "text": "Ports and desalination plants could be at risk. Exporters would lean on pipelines that bypass the strait."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Oil and gas prices could jump, and importers could release emergency stocks."
+   },
+   "waves": [
+    [
+     "iran",
+     "united-states"
+    ],
+    [
+     "united-arab-emirates",
+     "qatar",
+     "kuwait",
+     "saudi-arabia",
+     "oman"
+    ],
+    [
+     "india",
+     "japan",
+     "south-korea",
+     "china",
+     "pakistan"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "Roughly how much of the world's oil and gas normally passes through Hormuz?",
+  "choices": [
+   "About one-fifth",
+   "About one-half",
+   "About 2%",
+   "Nearly all of it"
+  ],
+  "answer": 0,
+  "explain": "That share is why a narrow strait can move prices everywhere."
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "chad-boko-haram",
+ "title": "Boko Haram attack kills 56 soldiers in Chad",
+ "date": "2026-12-24",
+ "thread": "lake-chad-security",
+ "category": "defense",
+ "region": "Africa",
+ "lat": 13.4,
+ "lon": 14.2,
+ "lead": false,
+ "countries": [
+  "chad",
+  "niger",
+  "nigeria",
+  "cameroon"
+ ],
+ "summary": "Chad's army says a patrol was ambushed in the Lake Chad region, leaving 56 soldiers dead and 145 wounded. It says more than 200 attackers were killed. France and the African Union condemned the attack.",
+ "whyItMatters": "Lake Chad is shared by four countries. The joint force built to police it has weakened since Niger left, and fighters move easily between borders.",
+ "disputed": "The figure for attackers killed comes only from the army and has not been verified.",
+ "terms": [
+  "African Union"
+ ],
+ "sources": [
+  {
+   "name": "AP via CBS News",
+   "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+  },
+  {
+   "name": "allAfrica",
+   "url": "https://allafrica.com/stories/202612280072.html"
+  }
+ ],
+ "roots": [
+  {
+   "when": "2009",
+   "title": "An insurgency begins",
+   "text": "Boko Haram launched an uprising in northeast Nigeria that spread around Lake Chad."
+  },
+  {
+   "when": "2015",
+   "title": "Neighbors form a joint force",
+   "text": "Nigeria, Niger, Chad, Cameroon and Benin expanded a multinational force to fight it."
+  },
+  {
+   "when": "2024–25",
+   "title": "Cooperation frays",
+   "text": "An October 2024 attack killed at least 40 Chadian soldiers. Niger left the joint force in 2025, and Chad ended its defense pact with France."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "cooperate",
+   "label": "The joint force is rebuilt",
+   "assumption": "The four lake countries agree to share intelligence and patrols again.",
+   "domestic": {
+    "who": "Chad",
+    "text": "Fishing and farming around the lake could recover slowly, easing food prices."
+   },
+   "regional": {
+    "who": "Lake Chad basin",
+    "text": "Displaced families in Nigeria, Niger and Cameroon could begin returning."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Donors could shift some money from emergency aid to rebuilding."
+   },
+   "waves": [
+    [
+     "chad"
+    ],
+    [
+     "niger",
+     "nigeria",
+     "cameroon"
+    ],
+    [
+     "france"
+    ]
+   ]
+  },
+  {
+   "id": "alone",
+   "label": "Chad acts alone",
+   "assumption": "N'Djamena launches its own offensive or withdraws troops from joint duties.",
+   "domestic": {
+    "who": "Chad",
+    "text": "Security costs could crowd out spending on schools and on refugees from Sudan."
+   },
+   "regional": {
+    "who": "Lake Chad basin",
+    "text": "Fighters could move into neighbors with thinner patrols."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Outside powers, including Russia, Turkey and the Gulf states, could compete to supply training and arms."
+   },
+   "waves": [
+    [
+     "chad"
+    ],
+    [
+     "niger",
+     "nigeria",
+     "cameroon"
+    ],
+    [
+     "russia",
+     "turkey",
+     "united-arab-emirates"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "Which country left the Lake Chad joint military force in 2025?",
+  "choices": [
+   "Niger",
+   "Nigeria",
+   "Cameroon",
+   "Benin"
+  ],
+  "answer": 0,
+  "explain": "Its exit left a gap along the northern shore of the lake."
+ }
+}

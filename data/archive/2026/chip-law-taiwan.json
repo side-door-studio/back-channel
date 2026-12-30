@@ -1,0 +1,136 @@
+{
+ "id": "chip-law-taiwan",
+ "title": "Trump's \"China (Taiwan!)\" post draws a rebuke from Taipei as chip law advances",
+ "date": "2026-12-27",
+ "thread": "chips-taiwan",
+ "category": "resource",
+ "region": "East Asia & Pacific",
+ "lat": 25.03,
+ "lon": 121.56,
+ "lead": false,
+ "countries": [
+  "taiwan",
+  "china",
+  "united-states",
+  "netherlands",
+  "japan"
+ ],
+ "summary": "Trump said he would not sign the Export Controls Modernization Act, which tightens curbs on advanced chip exports, but did not veto it, so it becomes law without him. In the same post he described Taiwan as part of China. Taipei replied that \"Taiwan is Taiwan.\" Beijing promised to retaliate against the law.",
+ "whyItMatters": "Taiwan makes most of the world's most advanced chips. The law presses allies to match US limits, and the wording Washington uses about Taiwan is watched closely on both sides of the strait.",
+ "disputed": "Reports differ on the date the law takes effect (Jan 1 or 2). Whether the post signals a change in US policy is a matter of interpretation.",
+ "terms": [
+  "One China policy",
+  "Strategic ambiguity",
+  "Taiwan Relations Act"
+ ],
+ "sources": [
+  {
+   "name": "The Hill",
+   "url": "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/"
+  },
+  {
+   "name": "Chip Dispatch",
+   "url": "https://chipdispatch.com/articles/trump-lets-ai-chip-export-bill-become-law-calls-taiwan-part-of-china"
+  },
+  {
+   "name": "Reuters via Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
+  }
+ ],
+ "roots": [
+  {
+   "when": "1979",
+   "title": "A deliberate ambiguity",
+   "text": "The US recognized Beijing and passed the Taiwan Relations Act, which commits it to help Taiwan defend itself without promising to fight."
+  },
+  {
+   "when": "2022",
+   "title": "Chips become a security issue",
+   "text": "Washington introduced sweeping limits on selling advanced chips and chipmaking tools to China."
+  },
+  {
+   "when": "2025–26",
+   "title": "Chips traded against minerals",
+   "text": "China used rare-earth export rules as leverage. A trade truce paused the toughest rules, but the chip law reopened the argument."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "align",
+   "label": "Allies match the US rules",
+   "assumption": "The Netherlands and Japan tighten chip-equipment exports within the law's 150-day window.",
+   "domestic": {
+    "who": "United States",
+    "text": "US toolmakers would face more equal competition abroad, while chip firms could lose more sales in China."
+   },
+   "regional": {
+    "who": "East Asia",
+    "text": "Japan and Taiwan would gain clearer shared rules but more exposure to Chinese countermeasures."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Two separate chip supply chains could form faster, raising costs for buyers in both."
+   },
+   "waves": [
+    [
+     "united-states",
+     "china"
+    ],
+    [
+     "taiwan",
+     "japan",
+     "netherlands"
+    ],
+    [
+     "south-korea",
+     "germany",
+     "malaysia"
+    ]
+   ]
+  },
+  {
+   "id": "retaliate",
+   "label": "Beijing answers with minerals",
+   "assumption": "China restricts rare earths or related equipment despite the truce.",
+   "domestic": {
+    "who": "China",
+    "text": "Mineral exporters would lose sales in the short run, while domestic chipmakers could receive more state support."
+   },
+   "regional": {
+    "who": "East Asia",
+    "text": "Japanese and Korean manufacturers rely on Chinese inputs and could face licensing delays."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Car, defense and electronics makers could draw down stockpiles and fund mines elsewhere, which take years to open."
+   },
+   "waves": [
+    [
+     "china",
+     "united-states"
+    ],
+    [
+     "japan",
+     "south-korea",
+     "taiwan"
+    ],
+    [
+     "germany",
+     "australia",
+     "india"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "What does \"strategic ambiguity\" mean for Taiwan?",
+  "choices": [
+   "The US does not say whether it would fight to defend Taiwan",
+   "Taiwan hides its election results",
+   "China does not state its claim",
+   "Chips are sold without labels"
+  ],
+  "answer": 0,
+  "explain": "The aim is to discourage both a Chinese attack and a formal declaration of independence."
+ }
+}

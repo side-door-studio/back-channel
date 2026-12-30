@@ -1,0 +1,131 @@
+{
+ "id": "us-china-truce",
+ "title": "US and China extend their trade truce to July 10, 2027",
+ "date": "2026-12-24",
+ "thread": "us-china-trade",
+ "category": "trade",
+ "region": "East Asia & Pacific",
+ "lat": 39.9,
+ "lon": 116.4,
+ "lead": false,
+ "countries": [
+  "china",
+  "united-states",
+  "japan"
+ ],
+ "summary": "US officials announced a six-month extension on Dec 23 and China's Commerce Ministry confirmed it the next day, saying details would follow. It keeps Beijing's toughest rare-earth rules on hold. The same week, China penalized two Japanese firms over exports of gallium, a metal used in chips.",
+ "whyItMatters": "China processes most of the world's rare earths, which go into motors, missiles and phones. The truce lowers the immediate risk of a cutoff but does not remove licensing.",
+ "disputed": "China has not published the implementation terms. Analysts disagree on how much the extension eases supply.",
+ "terms": [
+  "Rare earths leverage",
+  "Strategic competition"
+ ],
+ "sources": [
+  {
+   "name": "NPR",
+   "url": "https://www.hppr.org/npr-news/2026-12-24/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months"
+  },
+  {
+   "name": "Asia Times",
+   "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
+  },
+  {
+   "name": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/"
+  }
+ ],
+ "roots": [
+  {
+   "when": "2010",
+   "title": "An early warning",
+   "text": "Rare-earth shipments from China to Japan were disrupted during a dispute over islands in the East China Sea."
+  },
+  {
+   "when": "Oct 2025",
+   "title": "New rules, then a pause",
+   "text": "China announced wide export controls on rare earths. The US and China then agreed a truce that suspended them."
+  },
+  {
+   "when": "2026",
+   "title": "Extensions",
+   "text": "The truce was extended in stages: first to Jan 10, 2027, and now to July 10."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "holds",
+   "label": "The truce holds to July",
+   "assumption": "Both sides keep the current pauses in place.",
+   "domestic": {
+    "who": "China",
+    "text": "Exporters would get steadier orders, though licensing would still slow some shipments."
+   },
+   "regional": {
+    "who": "Japan and South Korea",
+    "text": "Manufacturers could rebuild stocks but would still face China's separate dispute with Tokyo."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Prices could settle, which may weaken the business case for new mines outside China."
+   },
+   "waves": [
+    [
+     "china",
+     "united-states"
+    ],
+    [
+     "japan",
+     "south-korea"
+    ],
+    [
+     "australia",
+     "india"
+    ]
+   ]
+  },
+  {
+   "id": "breaks",
+   "label": "The truce breaks early",
+   "assumption": "The chip law or another dispute leads one side to withdraw.",
+   "domestic": {
+    "who": "United States",
+    "text": "Tariffs could rise again, lifting prices for importers and shoppers."
+   },
+   "regional": {
+    "who": "Japan and South Korea",
+    "text": "Factories that depend on both markets could be pressed to pick suppliers."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Shipping and component costs could rise worldwide, with poorer importers least able to adjust."
+   },
+   "waves": [
+    [
+     "china",
+     "united-states"
+    ],
+    [
+     "japan",
+     "south-korea",
+     "vietnam"
+    ],
+    [
+     "germany",
+     "mexico",
+     "india"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "Until when was the US–China trade truce extended?",
+  "choices": [
+   "July 10, 2027",
+   "January 10, 2027",
+   "December 31, 2027",
+   "It has no end date"
+  ],
+  "answer": 0,
+  "explain": "It had been due to expire on January 10, 2027."
+ }
+}

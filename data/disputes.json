@@ -1,0 +1,77 @@
+[
+ {
+  "id": "crimea",
+  "name": "Crimea",
+  "lat": 45.3,
+  "lon": 34.4,
+  "note": "Annexed by Russia in 2014. Most UN members, and a 2014 UN General Assembly resolution, treat it as part of Ukraine. This map's source data draws it inside Russia, following de facto control; it is hatched here to show the dispute.",
+  "countries": [
+   "ukraine",
+   "russia"
+  ]
+ },
+ {
+  "id": "kashmir",
+  "name": "Kashmir",
+  "lat": 34.5,
+  "lon": 76,
+  "note": "Divided between India and Pakistan, with a smaller part held by China, and claimed by both India and Pakistan. The trigger for the May 2025 India–Pakistan clash.",
+  "countries": [
+   "india",
+   "pakistan",
+   "china"
+  ]
+ },
+ {
+  "id": "golan",
+  "name": "Golan Heights",
+  "lat": 33,
+  "lon": 35.8,
+  "note": "Captured by Israel from Syria in 1967 and later annexed. The US recognized Israeli sovereignty in 2019; most of the world does not. Syria said at the UN in September that the Golan will remain Syrian.",
+  "countries": [
+   "israel",
+   "syria"
+  ]
+ },
+ {
+  "id": "essequibo",
+  "name": "Essequibo",
+  "lat": 6,
+  "lon": -59.5,
+  "note": "Region of Guyana that Venezuela claims.",
+  "countries": [
+   "guyana",
+   "venezuela"
+  ]
+ },
+ {
+  "id": "western-sahara",
+  "name": "Western Sahara",
+  "lat": 24.5,
+  "lon": -13.5,
+  "note": "Morocco controls most of the territory and claims all of it; the Polisario Front, backed by Algeria, seeks independence as the Sahrawi Republic. The US recognizes Morocco's claim (see Morocco).",
+  "countries": [
+   "morocco"
+  ]
+ },
+ {
+  "id": "northern-cyprus",
+  "name": "Northern Cyprus",
+  "lat": 35.3,
+  "lon": 33.5,
+  "note": "Under Turkish Cypriot administration since 1974 and recognized as a state only by Turkey. Internationally it is regarded as part of Cyprus (see Cyprus).",
+  "countries": [
+   "cyprus"
+  ]
+ },
+ {
+  "id": "somaliland",
+  "name": "Somaliland",
+  "lat": 9.6,
+  "lon": 46,
+  "note": "Declared independence from Somalia in 1991 and governs itself, but is seeking wider international recognition (see Somalia).",
+  "countries": [
+   "somalia"
+  ]
+ }
+]
