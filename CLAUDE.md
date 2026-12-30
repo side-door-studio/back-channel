@@ -5,7 +5,7 @@ Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, 
 - Preview: `python3 -m http.server 8000`, then http://localhost:8000
 - Check data and scan for private details: `python3 scripts/validate.py` (run after any data change)
 - Refresh the news: the user types `/update-briefing`
-- Package for hosting: `python3 scripts/package.py` writes only public files to `dist/`. Hosted on Netlify by drag and drop
+- Package for hosting: `python3 scripts/package.py` writes only public files to `dist/`. The site is on Netlify by drag and drop; its news comes from GitHub Pages, which republishes on every push to `main`
 
 ## Structure
 | Path | Purpose |
