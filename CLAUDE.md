@@ -5,7 +5,7 @@ Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, 
 - Preview: `python3 -m http.server 8000`, then http://localhost:8000
 - Check data and scan for private details: `python3 scripts/validate.py` (run after any data change)
 - Refresh the news: the user types `/update-briefing`
-- Package for hosting: `python3 scripts/package.py` writes only public files to `dist/`. The site is on Netlify by drag and drop; its news comes from GitHub Pages, which republishes on every push to `main`
+- Package for hosting: `python3 scripts/package.py` writes only public files to `dist/`. The site is on Netlify by drag and drop; its news comes straight from the `main` branch on GitHub, about five minutes after a push
 
 ## Structure
 | Path | Purpose |
@@ -38,7 +38,7 @@ Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, 
 - **world-50m.json / world-110m.json / map2d.json**: country outlines for desktop, phones and the flat map.
 
 ## Where news comes from
-The live site reads the nine data files in `js/data.js` from `NEWS_URL` in `js/config.js`, as one complete set. If any file is missing, slow (over 7 seconds) or does not match this version, it uses the set that shipped with the site. Previews on localhost always use the local files. If the event format changes in a way old code cannot read, raise `schemaVersion` in the schema, the data and `SCHEMA` in `js/data.js`, and publish the site before the data.
+The live site reads the nine data files in `js/data.js` from `NEWS_URL` in `js/config.js` (the raw files on `main`), as one complete set. GitHub Pages was tried first, but its builds sat in a queue. If any file is missing, slow (over 7 seconds) or does not match this version, it uses the set that shipped with the site. Previews on localhost always use the local files. If the event format changes in a way old code cannot read, raise `schemaVersion` in the schema, the data and `SCHEMA` in `js/data.js`, and publish the site before the data.
 
 ## 3D tweaks
 - `LOOK` in `scene.js`: colors, rim glow, terrain relief, night brightness, and bloom as `[strength, radius, threshold]`.

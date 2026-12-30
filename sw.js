@@ -3,7 +3,7 @@ const CACHE = 'fpa-1', CDN = ['cdn.jsdelivr.net', 'esm.sh', 'fonts.googleapis.co
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('fpa-') && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
-  const u = new URL(e.request.url), own = u.origin === location.origin || u.hostname.endsWith('.github.io'); // the news files
+  const u = new URL(e.request.url), own = u.origin === location.origin || u.hostname === 'raw.githubusercontent.com'; // the news files
   if (e.request.method !== 'GET' || !(own || CDN.includes(u.hostname))) return; // sync traffic is never cached
   e.respondWith((async () => {
     const c = await caches.open(CACHE), hit = () => c.match(e.request, { ignoreVary: true });

@@ -84,7 +84,7 @@ Stop after phases 1, 3 and 5. Ask friends what they clicked first, where they go
 ## How the daily run works
 1. A scheduled Claude task starts in the cloud, so the Mac can be off.
 2. It copies the project from GitHub, researches, edits the data files and runs `scripts/validate.py`.
-3. If every check passes, it saves the change to GitHub. The site reads the new files on the next visit.
+3. If every check passes, it saves the change to GitHub. The site reads the new files directly from there within about five minutes.
 
 | Option | Verdict |
 |---|---|
@@ -92,9 +92,9 @@ Stop after phases 1, 3 and 5. Ask friends what they clicked first, where they go
 | Scheduled task on the Mac | **Backup.** Needs the Mac awake and the app open |
 | Scheduled task in the cloud, with data on GitHub | **Recommended.** Netlify credits are spent only when features change |
 
-Check before building: that the site can read the GitHub files directly, how much of the Claude plan one run uses, and how the run starts, because `/update-briefing` is set so that only a person can start it. If daily runs use too much, run three times a week.
+Check before building: how much of the Claude plan one run uses, and how the run starts, because `/update-briefing` is set so that only a person can start it. If daily runs use too much, run three times a week.
 
-Limits checked Dec 28, 2026: [Netlify credits](https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/how-credits-work/), [Claude cloud tasks](https://code.claude.com/docs/en/routines), [Claude desktop tasks](https://code.claude.com/docs/en/desktop-scheduled-tasks), [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
+Limits checked Dec 28, 2026: [Netlify credits](https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/how-credits-work/), [Claude cloud tasks](https://code.claude.com/docs/en/routines), [Claude desktop tasks](https://code.claude.com/docs/en/desktop-scheduled-tasks).
 
 ## Not planned
 Accounts, comments, leaderboards, live news feeds and a chatbot. Each adds upkeep or risk without helping someone understand more.
