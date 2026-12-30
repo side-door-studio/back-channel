@@ -13,7 +13,7 @@ Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, 
 | `index.html` | Page shell and the import map, the only place CDN versions are set |
 | `js/main.js` | Startup and the `app` object (`country`, `event`, `spot`, `route`, `lens`, `setView`), also `window.atlas` in the console |
 | `js/globe/` | `scene.js` look and shaders, `layers.js` globe.gl setup, `quality.js` device tiers, `fallback.js` flat map |
-| `js/ui/` | `panel.js` slide-over and bottom sheet, `dossier.js`, `event.js` (timeline, What-If), `hud.js`, `glossary.js` |
+| `js/ui/` | `panel.js` slide-over and bottom sheet, `dossier.js`, `event.js` (story page, What-If), `primers.js`, `start.js` (New here? path), `hud.js`, `glossary.js` |
 | `js/game/` | `challenges.js` builds rounds from data, `pulse.js` runs them, `feedback.js` sound and effects |
 | `js/state/` | `store.js` localStorage, `merge.js` merging, XP, streaks, ranks |
 | `js/sync/` | `adapter.js` sync contract, `supabase.js` one implementation |
@@ -25,11 +25,14 @@ Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, 
 - No personal details, home folder paths or secret keys in any file.
 - Build DOM with `h()` from `util.js`. Never put data into `innerHTML`.
 - Content is neutral. Mark judgments Interpretation and disputed facts Contested. What-If text says "could" and never favors a path.
+- Write for someone with no background. Every story has `catchUp`, and `validate.py` rejects unexplained abbreviations in stories and primers.
+- Story order: Catch me up, What happened, How we got here, What if, Check yourself, Sources. A shared link to an older story opens it from the online archive.
 - Respect `prefers-reduced-motion`. Everything on the globe must also be reachable from search, a list or a panel.
 
 ## Data
 - **countries.json**: 197 records with identical fields. `tier` 1 has a full profile. `alignment` is relative to the US. `verified` is when a person or Claude last checked it. `small` marks states drawn as dots. Missing figures are `null` and show as "No data".
 - **weekly-events.json**: 8–12 events. See the schema. `countries` and `waves` use country ids, `terms` uses exact glossary terms.
+- **primers.json**: eight evergreen explainers, four parts each, about 230 words. Stories link to them through `primers`. Avoid facts that change weekly.
 - **threads.json**: names of long-running stories. Every event has a `thread` id from here.
 - **archive/**: one file per story plus `index.json`, written by `scripts/archive.py`. Never reuse an event id. Not included in the packaged site.
 - **arcs.json**: `kind` is `trade`, `disrupted` or `diplomatic`. **hotspots.json**: `kind` is `conflict` or `chokepoint`.
@@ -38,7 +41,7 @@ Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, 
 - **world-50m.json / world-110m.json / map2d.json**: country outlines for desktop, phones and the flat map.
 
 ## Where news comes from
-The live site reads the nine data files in `js/data.js` from `NEWS_URL` in `js/config.js` (the raw files on `main`), as one complete set. GitHub Pages was tried first, but its builds sat in a queue. If any file is missing, slow (over 7 seconds) or does not match this version, it uses the set that shipped with the site. Previews on localhost always use the local files. If the event format changes in a way old code cannot read, raise `schemaVersion` in the schema, the data and `SCHEMA` in `js/data.js`, and publish the site before the data.
+The live site reads the ten data files in `js/data.js` from `NEWS_URL` in `js/config.js` (the raw files on `main`), as one complete set. GitHub Pages was tried first, but its builds sat in a queue. If any file is missing, slow (over 7 seconds) or does not match this version, it uses the set that shipped with the site. Previews on localhost always use the local files. If the event format changes in a way old code cannot read, raise `schemaVersion` in the schema, the data and `SCHEMA` in `js/data.js`, and publish the site before the data.
 
 ## 3D tweaks
 - `LOOK` in `scene.js`: colors, rim glow, terrain relief, night brightness, and bloom as `[strength, radius, threshold]`.

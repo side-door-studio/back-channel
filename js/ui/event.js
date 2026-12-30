@@ -1,9 +1,11 @@
-import { h, fmtDate, CATS, glyph } from '../util.js';
+import { h, fmtDate, CATS, glyph, phone, toast } from '../util.js';
 import { rich, termButton } from './glossary.js';
 import { lab } from './dossier.js';
+import { quizBox, sources } from './primers.js';
+import { isNew, nextButton, startCard } from './start.js';
 import { mark, progress } from '../state/store.js';
 const sec = (t, ...k) => h('section', { class: 'sec' }, h('h3', {}, t), ...k);
-function roots(e) { // Historical Roots: three steps, opened one at a time
+function roots(e) { // How we got here: three steps, opened one at a time
   const list = h('ol', { class: 'roots' }); const draw = open => list.replaceChildren(...e.roots.map((r, i) => h('li', {}, h('button', { type: 'button', 'aria-expanded': String(i === open), onclick: () => draw(i === open ? -1 : i) }, h('time', {}, r.when), h('b', {}, r.title)), i === open && h('p', {}, rich(r.text)))));
   draw(0); return list;
 }
@@ -15,21 +17,32 @@ function sandbox(e, app) {
         h('div', { class: 'waves' }, b.waves.map((w, i) => h('span', {}, h('i', { class: 'sw', style: { '--c': ['#F2B95C', '#E08F4E', '#8FA9B4'][i] } }), `${['First', 'Next', 'Further out'][i]}: ${nm(w)}`)))] : [h('p', { class: 'soft', style: { 'margin-top': '10px' } }, 'Choose a path to see who feels it first and watch it spread across the globe.')]));
   }; draw(null); return box;
 }
+async function share(e) {
+  const url = `${location.origin}${location.pathname}#event=${e.id}`;
+  if (phone() && navigator.share) try { return await navigator.share({ title: e.title, url }); } catch (err) { if (err.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(url); toast('Link copied'); } catch { prompt('Copy this link', url); }
+}
+const catchUp = (e, app) => h('section', { class: 'catchup' }, h('h3', {}, 'Catch me up'), h('dl', {}, [['What this is', e.catchUp.what], ['Who wants what', e.catchUp.who], ['Why people care', e.catchUp.why]].map(([k, v]) => [h('dt', {}, k), h('dd', {}, rich(v))])),
+  h('div', { class: 'chips' }, (e.primers || []).map(id => app.data.primers.find(p => p.id === id)).filter(Boolean).map(p => h('button', { class: 'chip', type: 'button', onclick: () => app.primer(p.id) }, `${p.title}: 2-minute primer`))));
 export function eventView(e, app) {
+  const old = !app.data.events.some(x => x.id === e.id);
   return [
-    h('div', { class: 'row' }, glyph(e.category), h('span', { class: 'soft' }, CATS[e.category][0]), h('span', { class: 'small' }, `${fmtDate(e.date)} · ${e.region}`)),
-    h('p', {}, rich(e.summary)), sec('Why it matters', h('p', {}, rich(e.whyItMatters))),
+    h('div', { class: 'row' }, glyph(e.category), h('span', { class: 'soft' }, CATS[e.category][0]), h('span', { class: 'small' }, `${fmtDate(e.date)} · ${e.region}`), h('button', { class: 'chip share', type: 'button', 'aria-label': 'Share this story', onclick: () => share(e) }, 'Share')),
+    old && h('p', { class: 'news' }, `This story is from ${fmtDate(e.date)} and has left the weekly list. Things may have changed since.`),
+    e.catchUp && catchUp(e, app),
+    sec('What happened', h('p', {}, rich(e.summary)), h('p', {}, rich(e.whyItMatters))),
     e.disputed && h('p', { class: 'news' }, lab('C'), ' ', e.disputed),
     h('div', { class: 'chips' }, e.countries.map(id => app.data.byId.get(id)).filter(Boolean).map(c => h('button', { class: 'chip', type: 'button', onclick: () => app.country(c.id) }, c.name))),
+    e.terms?.length > 0 && h('p', { class: 'soft' }, 'Words to know: ', e.terms.flatMap((t, i) => [i ? ', ' : '', termButton(t)])),
+    sec('How we got here', roots(e)),
     h('section', { class: 'sec' }, h('div', { class: 'row', style: { 'margin-bottom': '8px' } }, h('h3', { style: { margin: 0 } }, 'What if…'), lab('I')), sandbox(e, app), h('p', { class: 'small', style: { 'margin-top': '10px' } }, 'These are possible outcomes, not predictions, and no path is presented as better.')),
-    sec('Historical roots', roots(e)),
-    e.terms?.length > 0 && sec('Useful terms', h('p', {}, e.terms.flatMap((t, i) => [i ? ', ' : '', termButton(t)]))),
-    sec('Sources', h('ul', {}, e.sources.map(s => h('li', {}, h('a', { href: /^https:\/\//.test(s.url) ? s.url : '#', target: '_blank', rel: 'noopener noreferrer' }, s.name)))))
+    e.quiz && quizBox(e.quiz), isNew() && e.lead && !old && nextButton('Next: play a round', () => app.play()),
+    sources(e.sources)
   ].filter(Boolean);
 }
 export function weekList(app, { heading = true } = {}) {
   let cat = ''; const root = h('div', { style: { display: 'contents' } });
   const draw = () => { const W = app.data.weekly, list = app.data.events.filter(e => !cat || e.category === cat), chips = h('div', { class: 'chips' }, Object.entries(CATS).map(([k, [n]]) => h('button', { class: 'chip', type: 'button', 'aria-pressed': String(cat === k), onclick: () => { cat = cat === k ? '' : k; draw(); } }, n.split(' ')[0])));
-    root.replaceChildren(heading ? h('header', {}, h('div', { class: 'weekhead' }, h('h2', {}, 'This week'), h('span', {}, `Updated ${fmtDate(W.generated)}`)), chips) : chips, h('div', { class: 'weeklist' }, list.map(e => h('button', { class: 'evt' + (e.lead ? ' lead' : ''), type: 'button', 'data-ev': e.id, onclick: () => app.event(e.id) }, glyph(e.category), h('span', {}, h('b', {}, e.title), h('small', {}, `${fmtDate(e.date, false)} · ${e.region}`, progress().events[e.id] ? h('span', { class: 'seen' }, ' · read') : '')))))); };
+    root.replaceChildren(heading ? h('header', {}, h('div', { class: 'weekhead' }, h('h2', {}, 'This week'), h('span', {}, `Updated ${fmtDate(W.generated)}`)), chips) : chips, h('div', { class: 'weeklist' }, startCard(app, draw), list.map(e => h('button', { class: 'evt' + (e.lead ? ' lead' : ''), type: 'button', 'data-ev': e.id, onclick: () => app.event(e.id) }, glyph(e.category), h('span', {}, h('b', {}, e.title), h('small', {}, `${fmtDate(e.date, false)} · ${e.region}`, progress().events[e.id] ? h('span', { class: 'seen' }, ' · read') : '')))))); };
   draw(); root.redraw = draw; return root;
 }

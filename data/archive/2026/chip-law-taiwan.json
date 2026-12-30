@@ -15,6 +15,15 @@
   "netherlands",
   "japan"
  ],
+ "catchUp": {
+  "what": "Advanced computer chips run phones, artificial intelligence and weapons. A new US law makes it harder to sell them abroad. A post by Trump about that law also described Taiwan as part of China, which Taiwan's government rejects.",
+  "who": "Supporters of the law want to keep the best chips away from China's military and want allies to follow the same rules. China wants the limits dropped. Taiwan's government wants to be treated as separate from China.",
+  "why": "Taiwan makes most of the world's most advanced chips. If this dispute disrupts supplies, phones, cars and computers could cost more or arrive late, whichever country you live in."
+ },
+ "primers": [
+  "chips",
+  "alliances"
+ ],
  "summary": "Trump said he would not sign the Export Controls Modernization Act (ECMA), which tightens limits on selling advanced chips abroad, but did not veto it, so it becomes law without him. In the same post he described Taiwan as part of China. Taipei replied that \"Taiwan is Taiwan.\" Beijing promised to retaliate against the law.",
  "whyItMatters": "Taiwan makes most of the world's most advanced chips. The law presses allies to match US limits, and the wording Washington uses about Taiwan is watched closely on both sides of the strait.",
  "disputed": "Reports differ on the date the law takes effect (Jan 1 or 2). Whether the post signals a change in US policy is a matter of interpretation.",

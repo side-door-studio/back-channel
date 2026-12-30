@@ -14,6 +14,14 @@
   "egypt",
   "eritrea"
  ],
+ "catchUp": {
+  "what": "Sudan has been in a civil war since 2023 between its army and a rival force, the Rapid Support Forces (RSF). Sudan now says RSF fighters attacked from neighboring Ethiopia.",
+  "who": "Sudan's army wants Ethiopia to stop what it calls support for the RSF. Ethiopia denies any role and wants a ceasefire. Each says the other helps its enemies.",
+  "why": "Millions of people in Sudan have already lost their homes. If two large neighbors start fighting each other, more people could have to flee and aid would be even harder to deliver."
+ },
+ "primers": [
+  "alliances"
+ ],
  "summary": "Sudan says RSF fighters and drones attacked the border area near Gedaref from Ethiopian territory. Ethiopia \"categorically rejects\" responsibility and called for a ceasefire. Control of the Gallabat crossing was reported to have changed hands and then returned to the army.",
  "whyItMatters": "Sudan's civil war is already one of the world's worst humanitarian crises. A clash between two of Africa's largest countries could draw in Eritrea and Egypt.",
  "disputed": "The number and origin of the drones have not been independently confirmed. The army and the RSF give conflicting accounts of who holds the crossing.",

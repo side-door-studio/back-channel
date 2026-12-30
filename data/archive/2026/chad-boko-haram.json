@@ -14,6 +14,14 @@
   "nigeria",
   "cameroon"
  ],
+ "catchUp": {
+  "what": "Boko Haram is an armed Islamist group that began in Nigeria. It killed 56 soldiers in Chad, near a lake that four countries share.",
+  "who": "Chad wants to secure the lake region and needs its neighbors' help. Boko Haram wants to overthrow local governments and impose its own strict version of Islamic law.",
+  "why": "People around the lake live by fishing and farming, and violence drives them from their homes. When neighboring armies stop working together, armed groups can escape across a border."
+ },
+ "primers": [
+  "alliances"
+ ],
  "summary": "Chad's army says a patrol was ambushed in the Lake Chad region, leaving 56 soldiers dead and 145 wounded. It says more than 200 attackers were killed. France and the African Union condemned the attack.",
  "whyItMatters": "Lake Chad is shared by four countries. The joint force built to police it has weakened since Niger left, and fighters move easily between borders.",
  "disputed": "The figure for attackers killed comes only from the army and has not been verified.",

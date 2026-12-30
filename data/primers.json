@@ -1,0 +1,490 @@
+[
+ {
+  "id": "chips",
+  "title": "Chips",
+  "hook": "Why a part smaller than a fingernail can shape foreign policy.",
+  "parts": [
+   {
+    "title": "What they are",
+    "text": "A chip is a small piece of silicon packed with tiny switches that store and process information. Phones, cars, hospital machines, missiles and data centers all need them. Older, simpler chips are made in many countries. The most advanced ones, used for artificial intelligence and top-end phones, are extremely hard to make."
+   },
+   {
+    "title": "How one gets made",
+    "text": "Making a chip is a relay race. One company designs it, often in the US. Another builds it in a factory called a foundry, adding layer after layer of patterns to a silicon wafer. The finest patterns need machines made by one Dutch company, ASML. Others then test and package the chip. A single chip can depend on suppliers in many countries."
+   },
+   {
+    "title": "Who holds the cards",
+    "text": "Taiwan has more than 90% of the world's most advanced chip manufacturing, mostly at one company, TSMC. The Netherlands and Japan make key machines. The US leads in design and software. China is a huge buyer and maker of everyday chips, but it depends on others for the most advanced ones and is spending heavily to change that."
+   },
+   {
+    "title": "Why it makes news",
+    "text": "Because so few places can do each step, any one of them can become a pressure point. Governments use export controls, which are rules on what can be sold to whom, to slow a rival. Rivals can answer by limiting the minerals that chips need. A crisis around Taiwan could disrupt supplies for the whole world, and new factories take years to build."
+   }
+  ],
+  "places": [
+   {
+    "kind": "country",
+    "id": "taiwan",
+    "label": "Taiwan"
+   },
+   {
+    "kind": "country",
+    "id": "netherlands",
+    "label": "Netherlands"
+   },
+   {
+    "kind": "route",
+    "id": "taiwan-la",
+    "label": "Chip route to the US"
+   }
+  ],
+  "quiz": {
+   "question": "Why does Taiwan matter so much to the chip supply?",
+   "choices": [
+    "It makes most of the world's most advanced chips",
+    "It mines most of the world's silicon",
+    "It designs every phone",
+    "It owns the Dutch machine maker ASML"
+   ],
+   "answer": 0,
+   "explain": "Designs often come from the US and key machines from the Netherlands and Japan, but most of the most advanced chips are built in Taiwan."
+  },
+  "sources": [
+   {
+    "name": "US International Trade Administration: Taiwan semiconductors",
+    "url": "https://www.trade.gov/country-commercial-guides/taiwan-semiconductors-including-chip-design-ai"
+   },
+   {
+    "name": "ASML: How microchips are made",
+    "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made"
+   }
+  ]
+ },
+ {
+  "id": "oil-gas",
+  "title": "Oil and gas",
+  "hook": "Why trouble in one narrow strait can raise prices at a pump far away.",
+  "parts": [
+   {
+    "title": "What they are",
+    "text": "Oil becomes gasoline, diesel, jet fuel and plastics. Natural gas heats homes, makes electricity and is used to make fertilizer. Both are found in some countries and needed in almost all of them, so huge amounts are always on the move."
+   },
+   {
+    "title": "How they travel",
+    "text": "Oil is easy to ship by tanker, so it trades on something close to a single world market. Gas is harder. It moves by pipeline, which ties a buyer to one seller, or it is chilled to about −260°F until it becomes a liquid. That liquefied natural gas (LNG) takes up about 600 times less space and can go by ship to any port with the right equipment."
+   },
+   {
+    "title": "Who holds the cards",
+    "text": "Big sellers include the US, Saudi Arabia, Russia and Qatar. A group called OPEC+ agrees how much oil its members pump, which can push prices up or down. Large buyers such as China, India, Japan and much of Europe need steady deliveries. In 2024 about a fifth of the oil the world used passed through one waterway, the Strait of Hormuz."
+   },
+   {
+    "title": "Why it makes news",
+    "text": "Oil prices are set worldwide, so a cutoff in one place can raise costs even in countries that buy nothing from there. Sellers can use supply as pressure, and buyers can refuse to buy. Both sides usually pay something. Switching away from pipeline gas takes longer because new terminals and contracts are needed first."
+   }
+  ],
+  "places": [
+   {
+    "kind": "hotspot",
+    "id": "hormuz",
+    "label": "Strait of Hormuz"
+   },
+   {
+    "kind": "country",
+    "id": "qatar",
+    "label": "Qatar"
+   },
+   {
+    "kind": "route",
+    "id": "houston-rotterdam",
+    "label": "US gas to Europe"
+   }
+  ],
+  "quiz": {
+   "question": "Why is it hard to replace pipeline gas quickly?",
+   "choices": [
+    "Shipping gas needs special terminals and new contracts",
+    "Gas can only be used where it is found",
+    "Pipelines are owned by the UN",
+    "Liquefied gas takes up more space"
+   ],
+   "answer": 0,
+   "explain": "Gas has to be chilled into a liquid to go by ship, and both ends need the right equipment."
+  },
+  "sources": [
+   {
+    "name": "US Energy Information Administration: Strait of Hormuz",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504"
+   },
+   {
+    "name": "US Energy Information Administration: Liquefied natural gas",
+    "url": "https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php"
+   }
+  ]
+ },
+ {
+  "id": "minerals",
+  "title": "Critical minerals",
+  "hook": "The metals inside magnets, batteries and chips, and why the refining matters more than the mine.",
+  "parts": [
+   {
+    "title": "What they are",
+    "text": "Critical minerals are materials an economy needs but could struggle to get. Lithium and cobalt go into batteries, copper into wiring, and gallium into some chips. Rare earths are a group of 17 metals. Some of them make very strong magnets for electric motors, wind turbines and missiles."
+   },
+   {
+    "title": "How they get to you",
+    "text": "First comes the mine, then refining, which turns rock into pure metal, then a factory that makes parts such as magnets. Refining is the tight spot. Rare earths are not especially scarce in the ground, but deposits worth mining are uncommon, and separating them is difficult and can pollute. A country can have a mine and still send its ore abroad to be processed."
+   },
+   {
+    "title": "Who holds the cards",
+    "text": "China refines most of the world's rare earths: about 85% in 2025, according to the International Energy Agency, down from over 90% in 2023. The Democratic Republic of the Congo mines most of the cobalt. Australia, Chile and Indonesia are major suppliers of other metals. The US, Europe and Japan are paying to build supplies elsewhere, which takes years."
+   },
+   {
+    "title": "Why it makes news",
+    "text": "A country that controls a key step can slow exports by requiring a license for each sale. The amounts are small, but a car plant can stop for lack of one magnet. That makes minerals useful in trade fights, often as an answer to limits on chips. It also draws outside powers toward countries with large deposits."
+   }
+  ],
+  "places": [
+   {
+    "kind": "country",
+    "id": "china",
+    "label": "China"
+   },
+   {
+    "kind": "country",
+    "id": "congo-democratic-republic",
+    "label": "DR Congo"
+   },
+   {
+    "kind": "country",
+    "id": "chile",
+    "label": "Chile"
+   }
+  ],
+  "quiz": {
+   "question": "Where is China's hold on rare earths strongest?",
+   "choices": [
+    "Refining them into usable metal",
+    "Owning every mine",
+    "Inventing them",
+    "Buying them from Japan"
+   ],
+   "answer": 0,
+   "explain": "Other countries have deposits too, but most refining happens in China."
+  },
+  "sources": [
+   {
+    "name": "International Energy Agency: Critical Minerals Outlook 2026",
+    "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"
+   },
+   {
+    "name": "US Geological Survey: Rare earths",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-rare-earths.pdf"
+   }
+  ]
+ },
+ {
+  "id": "shipping",
+  "title": "Shipping lanes",
+  "hook": "Most of what you own crossed an ocean, and probably a narrow gap or two.",
+  "parts": [
+   {
+    "title": "What they are",
+    "text": "More than 80% of world trade by volume goes by sea. Ships follow regular routes, a bit like highways. At a few points those routes squeeze through a narrow strait or canal. Such a place is called a chokepoint, because blocking it holds up everything behind it."
+   },
+   {
+    "title": "The main gaps",
+    "text": "Hormuz carries oil and gas out of the Persian Gulf. Bab al-Mandab and the Suez Canal link Asia to Europe through the Red Sea. The Strait of Malacca joins the Indian and Pacific oceans. The Panama Canal joins the Atlantic and Pacific, and it depends on fresh water, so a drought can cut traffic."
+   },
+   {
+    "title": "What happens when one closes",
+    "text": "Some ships can go around. When attacks made the Red Sea dangerous, many sailed around the southern tip of Africa instead, which adds time and fuel. Hormuz is different, because the Gulf has no other way out by sea. Even a threat can be enough: insurers raise prices, and shipping companies stay away."
+   },
+   {
+    "title": "Why it makes news",
+    "text": "A small force with drones, mines or fast boats can disrupt trade worth far more than its weapons. Larger navies respond by escorting ships or blockading ports, which raises the risk of a clash. Delays then spread to factories, food prices and fuel, often in countries with no part in the dispute."
+   }
+  ],
+  "places": [
+   {
+    "kind": "hotspot",
+    "id": "hormuz",
+    "label": "Strait of Hormuz"
+   },
+   {
+    "kind": "hotspot",
+    "id": "suez",
+    "label": "Suez Canal"
+   },
+   {
+    "kind": "route",
+    "id": "cape",
+    "label": "Route around Africa"
+   }
+  ],
+  "quiz": {
+   "question": "Why is a closure of Hormuz harder to work around than one in the Red Sea?",
+   "choices": [
+    "The Gulf has no other way out by sea",
+    "It is the world's longest canal",
+    "Only warships may use it",
+    "It freezes in winter"
+   ],
+   "answer": 0,
+   "explain": "Red Sea traffic can go around Africa. Ships inside the Gulf have only one exit, and pipelines can replace only part of the flow."
+  },
+  "sources": [
+   {
+    "name": "UN Trade and Development: Review of Maritime Transport",
+    "url": "https://unctad.org/publication/review-maritime-transport-2024"
+   },
+   {
+    "name": "US Energy Information Administration: Strait of Hormuz",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504"
+   }
+  ]
+ },
+ {
+  "id": "tariffs",
+  "title": "Tariffs and trade deals",
+  "hook": "Who really pays a tariff, and why countries still use them.",
+  "parts": [
+   {
+    "title": "What they are",
+    "text": "A tariff is a tax on goods coming into a country. If the US puts a 25% tariff on a $20,000 car, the company importing it owes $5,000 to the US government. The foreign country does not get a bill. The importer can absorb the cost, push the seller for a lower price or charge customers more, and often it does some of each."
+   },
+   {
+    "title": "Why countries use them",
+    "text": "Tariffs can protect local jobs by making foreign goods cost more, raise money, or put pressure on another government. Supporters say they rebuild industries and win better terms. Critics say they raise prices and invite retaliation, when the other side taxes your exports in return. Both effects can happen at once."
+   },
+   {
+    "title": "What trade deals do",
+    "text": "Members of the World Trade Organization (WTO) are generally meant to charge each other the same rates. A free trade agreement is an allowed exception: its members lower tariffs just for one another. USMCA, for example, covers the US, Mexico and Canada. To qualify, a product must be made mostly inside the group, so deals include detailed rules on where parts come from."
+   },
+   {
+    "title": "Why it makes news",
+    "text": "A threat can move markets before any tax is collected, so deadlines matter and are often delayed. A truce pauses a fight without settling it. Watch three things: whether an official order has been signed, which goods are exempt, and how the other side says it will respond."
+   }
+  ],
+  "places": [
+   {
+    "kind": "country",
+    "id": "canada",
+    "label": "Canada"
+   },
+   {
+    "kind": "country",
+    "id": "mexico",
+    "label": "Mexico"
+   },
+   {
+    "kind": "route",
+    "id": "us-china",
+    "label": "US–China truce"
+   }
+  ],
+  "quiz": {
+   "question": "Who pays a US tariff to the government when goods arrive?",
+   "choices": [
+    "The company importing the goods",
+    "The foreign government",
+    "The shipping line",
+    "The World Trade Organization"
+   ],
+   "answer": 0,
+   "explain": "The importer pays first. The cost may then be shared with sellers or passed on to customers."
+  },
+  "sources": [
+   {
+    "name": "PBS NewsHour: 5 things to know about tariffs",
+    "url": "https://www.pbs.org/newshour/economy/5-things-to-know-about-tariffs-and-how-they-work"
+   },
+   {
+    "name": "World Trade Organization: Principles of the trading system",
+    "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact2_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "sanctions",
+  "title": "Sanctions and export controls",
+  "hook": "How governments apply pressure without sending soldiers.",
+  "parts": [
+   {
+    "title": "What they are",
+    "text": "Sanctions cut off normal trade or banking to change how a government, company or person behaves. They can freeze bank accounts, ban travel or block whole industries. An embargo is the broadest kind and stops most trade. Export controls are narrower: they limit the sale of particular goods, such as advanced chips, that could help a rival's military."
+   },
+   {
+    "title": "How they work",
+    "text": "One country can act alone, or many can act together through the European Union or the UN Security Council. Much of the pressure comes from banking. Because so much trade is paid for in dollars, losing access to US banks can hurt a company anywhere. Export controls usually work through licenses, and some US rules even cover goods made abroad with US technology."
+   },
+   {
+    "title": "Do they work?",
+    "text": "Experts disagree. Sanctions can raise costs and slow weapons programs, and they tend to do more when many countries join in. They have a weaker record of making governments give up something they see as vital. Targets find other buyers, smugglers and friendly banks. Ordinary people can also suffer, even when food and medicine are officially exempt."
+   },
+   {
+    "title": "Why it makes news",
+    "text": "Allies do not always agree, and secondary sanctions, which punish outsiders for dealing with the target, can anger friends. Loosening sanctions is also a bargaining chip in talks. When you read about new ones, ask who else is joining, what is exempt and what the target would have to do to have them lifted."
+   }
+  ],
+  "places": [
+   {
+    "kind": "country",
+    "id": "cuba",
+    "label": "Cuba"
+   },
+   {
+    "kind": "country",
+    "id": "russia",
+    "label": "Russia"
+   },
+   {
+    "kind": "country",
+    "id": "iran",
+    "label": "Iran"
+   }
+  ],
+  "quiz": {
+   "question": "What is the main difference between export controls and an embargo?",
+   "choices": [
+    "Export controls limit particular goods, while an embargo stops most trade",
+    "Export controls apply only to food",
+    "An embargo is voluntary",
+    "There is no difference"
+   ],
+   "answer": 0,
+   "explain": "Both limit trade. Export controls target sensitive items, such as advanced chips."
+  },
+  "sources": [
+   {
+    "name": "Council on Foreign Relations: What are economic sanctions?",
+    "url": "https://www.cfr.org/backgrounder/what-are-economic-sanctions"
+   },
+   {
+    "name": "US Bureau of Industry and Security: Foreign direct product rules",
+    "url": "https://bis.gov/node/6187"
+   }
+  ]
+ },
+ {
+  "id": "alliances",
+  "title": "Alliances and deterrence",
+  "hook": "How a promise to fight can be meant to prevent a war.",
+  "parts": [
+   {
+    "title": "What they are",
+    "text": "An alliance is a promise between countries, usually to help if one is attacked. NATO is the best known. Its Article 5 says an attack on one member is treated as an attack on all, though each member decides what help to give. It has been used once, after the attacks on the US of September 11, 2001. Many countries work together closely without any such promise."
+   },
+   {
+    "title": "How deterrence works",
+    "text": "Deterrence means convincing someone not to attack. One way is to make success unlikely, with strong defenses. Another is to threaten a painful response. Either way, the other side has to believe you can do it and that you would. That is why troops, exercises and public statements get so much attention."
+   },
+   {
+    "title": "Where it gets hard",
+    "text": "Protecting a distant friend is harder to make believable than protecting yourself. Sometimes a country stays vague on purpose. The US does not say exactly what it would do if Taiwan were attacked, a policy called strategic ambiguity. Governments also use proxies, armed groups they support, which makes it harder to say who is responsible."
+   },
+   {
+    "title": "Why it makes news",
+    "text": "Steps one side calls defensive can look like a threat to the other, so both may arm further. Small clashes test whether promises are real. After a strike, watch the reply: a limited answer or a call for talks can signal a wish to stop, while moving forces or widening targets can point the other way."
+   }
+  ],
+  "places": [
+   {
+    "kind": "country",
+    "id": "taiwan",
+    "label": "Taiwan"
+   },
+   {
+    "kind": "route",
+    "id": "tokyo-dc",
+    "label": "US–Japan alliance"
+   },
+   {
+    "kind": "hotspot",
+    "id": "ukraine",
+    "label": "Ukraine front line"
+   }
+  ],
+  "quiz": {
+   "question": "What does deterrence depend on most?",
+   "choices": [
+    "The other side believing you can and would respond",
+    "Keeping every plan secret",
+    "Having the largest population",
+    "Signing a treaty with every country"
+   ],
+   "answer": 0,
+   "explain": "A threat or promise that nobody believes does not deter."
+  },
+  "sources": [
+   {
+    "name": "NATO: Collective defence and Article 5",
+    "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm"
+   },
+   {
+    "name": "RAND: Understanding Deterrence",
+    "url": "https://www.rand.org/pubs/perspectives/PE295.html"
+   }
+  ]
+ },
+ {
+  "id": "power",
+  "title": "How governments gain and lose power",
+  "hook": "Who is really in charge, and what can remove them.",
+  "parts": [
+   {
+    "title": "Two common designs",
+    "text": "In a presidential system, such as the US or Brazil, voters choose a president who serves a fixed term. In a parliamentary system, such as the UK or India, voters choose a parliament, and whoever can command a majority there becomes prime minister. Some countries, such as France, have both. A monarch or president may also be mostly ceremonial."
+   },
+   {
+    "title": "How leaders leave",
+    "text": "Presidents usually go by losing an election, reaching a term limit or, rarely, being removed by impeachment. A prime minister can fall much faster. Losing a confidence vote in parliament normally means resigning or facing an election. When no party has a majority, several form a coalition, and one partner walking out can bring it down."
+   },
+   {
+    "title": "When the rules are not the real story",
+    "text": "Titles do not always show who decides. Power can sit with a ruling party, the army, a religious leader or a family. Some governments hold elections but limit the press, courts or rivals. In a coup, a small group, often soldiers, takes power by force. A useful question is who could tell the leader no, and make it stick."
+   },
+   {
+    "title": "Why it makes news",
+    "text": "A new government can change alliances, trade deals and wars. Winning is only the start: turnout, a boycott or a thin majority affects how much a leader can do. Limits matter too. In the US, the Constitution gives Congress the power to declare war and makes the president commander in chief, and the two have long argued over where the line falls."
+   }
+  ],
+  "places": [
+   {
+    "kind": "country",
+    "id": "united-kingdom",
+    "label": "United Kingdom"
+   },
+   {
+    "kind": "country",
+    "id": "france",
+    "label": "France"
+   },
+   {
+    "kind": "country",
+    "id": "serbia",
+    "label": "Serbia"
+   }
+  ],
+  "quiz": {
+   "question": "Why can a prime minister lose power faster than a president?",
+   "choices": [
+    "Parliament can remove a government by a confidence vote",
+    "Prime ministers serve only one year",
+    "Courts choose the prime minister",
+    "Presidents cannot be removed"
+   ],
+   "answer": 0,
+   "explain": "A prime minister needs parliament's support all the time. A president usually serves a fixed term."
+  },
+  "sources": [
+   {
+    "name": "Institute for Government: Confidence motions and parliament",
+    "url": "https://www.instituteforgovernment.org.uk/article/explainer/confidence-motions-and-parliament"
+   },
+   {
+    "name": "US National Archives: The Constitution",
+    "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+   }
+  ]
+ }
+]

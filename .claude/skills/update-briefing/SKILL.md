@@ -10,7 +10,7 @@ Refresh `data/weekly-events.json` with the past 7 days, then update what those e
 
 ## 1. Set up
 - Run `date +%F`. The window is that day and the 7 days before it.
-- Read `data/weekly-events.json` (last week's file is the style guide), `data/schema/weekly-events.schema.json`, `data/meta.json` and `data/calendar.json`.
+- Read `data/weekly-events.json` (last week's file is the style guide), `data/primers.json`, `data/schema/weekly-events.schema.json`, `data/meta.json` and `data/calendar.json`.
 - `data/countries.json` is large. Search it for the ids and records you need instead of reading it whole.
 
 ## 2. Research
@@ -38,6 +38,9 @@ Replace `weekOf`, `generated`, `window` and `events`. Follow the schema exactly.
 - **Plain and neutral.** Short sentences. Attribute claims ("Saudi civil defense says"). Avoid loaded words and never say who is right.
 - **`id`**: keep the same id when updating a story from last week. A new story needs an id that is not in `data/archive/index.json`.
 - **`thread`**: an id from `data/threads.json`. Reuse one when the story continues something, and add a new one only when nothing fits.
+- **`catchUp`**: three short passages for a smart friend who knows nothing about this. `what`: what this is, naming any place, group or thing they may not know. `who`: who wants what, in each side's own terms. `why`: how it could touch ordinary people. One or two everyday sentences each, no jargon, and nothing that `sources` do not support. Do not just repeat `summary`.
+- **`primers`**: one or two ids from `data/primers.json`, most useful first. The lead story's first primer is what newcomers read first.
+- **Abbreviations**: spell out every one in the story, as in "Rapid Support Forces (RSF)", or add it to "Abbreviations in the news" in `data/glossary.json`. The validator rejects the rest.
 - **`summary`**: what happened, with dates and numbers. **`whyItMatters`**: the wider consequence. **`disputed`**: what is unverified, or null.
 - **`roots`**: exactly three steps from oldest to newest that explain why this is happening. Only well-established history.
 - **`whatIf`**: two or three genuinely different paths. Use "could", never "will". Give each path the same length and care. Name who is meant in `domestic.who` and `regional.who`. `waves` lists country ids in the order they would feel it: first, next, further out. A country appears in one wave only.

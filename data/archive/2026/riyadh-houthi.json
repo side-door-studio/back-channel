@@ -13,6 +13,15 @@
   "yemen",
   "iran"
  ],
+ "catchUp": {
+  "what": "The Houthis are an armed group that controls much of Yemen, including its capital. They fired a missile at the Saudi capital, and falling pieces killed two people after it was shot down.",
+  "who": "The Houthis want Saudi strikes on Yemen to stop and want to be treated as its rulers. Saudi Arabia wants the attacks to end and backs Yemen's recognized government. Iran supports the Houthis.",
+  "why": "Yemen's people have lived through more than ten years of war. The fighting is also next to the Red Sea, a main route for goods moving between Asia and Europe."
+ },
+ "primers": [
+  "alliances",
+  "shipping"
+ ],
  "summary": "Saudi civil defense says debris from an intercepted missile killed two women and injured 24 people. The Houthis said they were retaliating for Saudi strikes on power plants in Yemen. Yemen's government separately accused the Houthis of a deadly drone strike on a school sheltering displaced people in Taiz.",
  "whyItMatters": "The 2022 truce has collapsed, and attacks are reaching both capitals. The fighting also threatens Red Sea ports and shipping.",
  "disputed": "Each side blames the other for civilian deaths in Yemen, and several of those claims have not been verified.",

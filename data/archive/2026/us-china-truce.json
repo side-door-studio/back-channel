@@ -13,6 +13,15 @@
   "united-states",
   "japan"
  ],
+ "catchUp": {
+  "what": "The US and China have been fighting over trade with taxes and export limits. They have agreed to keep a pause in that fight going for six more months.",
+  "who": "The US wants a steady supply of rare earths, metals used in strong magnets. China wants relief from US tariffs and limits on technology. Both want to avoid a sudden break.",
+  "why": "Rare earths are in phones, cars and wind turbines, and China processes most of them. A cutoff could slow factories around the world, so even a pause matters."
+ },
+ "primers": [
+  "minerals",
+  "tariffs"
+ ],
  "summary": "US officials announced a six-month extension on Dec 23 and China's Commerce Ministry confirmed it the next day, saying details would follow. It keeps Beijing's toughest rare-earth rules on hold. The same week, China penalized two Japanese firms over exports of gallium, a metal used in chips.",
  "whyItMatters": "China processes most of the world's rare earths, which go into motors, missiles and phones. The truce lowers the immediate risk of a cutoff but does not remove licensing.",
  "disputed": "China has not published the implementation terms. Analysts disagree on how much the extension eases supply.",

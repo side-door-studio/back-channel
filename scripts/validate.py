@@ -56,6 +56,22 @@ if not errors:
         for i in e["countries"] + [i for w in e["whatIf"] for x in w["waves"] for i in x]: check(i in ids, f"{at}: unknown country id {i!r}")
         for t in e["terms"]: check(t in terms, f"{at}: unknown term {t!r}")
         check(len({s["url"].split("/")[2] for s in e["sources"]}) >= 2, f"{at}: all sources are from one site", warnings)
+# Every abbreviation must be a glossary entry or be spelled out in the same text, as in "Rapid Support Forces (RSF)".
+def words(v): return v if isinstance(v, str) else " ".join(words(x) for k, x in (v.items() if isinstance(v, dict) else enumerate(v)) if k not in ("sources", "terms", "id", "places")) if isinstance(v, (dict, list)) else ""
+def abbreviations(v, at):
+    text = words(v)
+    for a in sorted(set(re.findall(r"(?<![\w-])[A-Z][A-Z&]*[A-Z]\+?(?![\w-])", text)) - {"US", "UK", "UN"}): check(a in terms or re.search(r"[a-z] \(" + re.escape(a) + r"\)", text), f"{at}: {a} is not explained. Spell it out in the text or add it to glossary.json.")
+primers = load("primers.json"); primer_ids = {p["id"] for p in primers}; places = {"country": ids, "hotspot": {x["id"] for x in load("hotspots.json")}, "route": {x["id"] for x in load("arcs.json")}}
+check(len(primer_ids) == len(primers), "primers.json: duplicate ids")
+for p in primers:
+    at = f"primer {p['id']}"; abbreviations(p, at); n = sum(len(x["text"].split()) for x in p["parts"])
+    check(len(p["parts"]) == 4 and 150 <= n <= 330, f"{at}: needs four parts and 150 to 330 words, has {len(p['parts'])} and {n}")
+    check(len(p["quiz"]["choices"]) == 4 and 0 <= p["quiz"]["answer"] <= 3 and p["quiz"]["explain"], f"{at}: the question is incomplete")
+    check(len(p["sources"]) >= 2 and all(s["url"].startswith("https://") for s in p["sources"]), f"{at}: needs two https sources")
+    for x in p["places"]: check(x["id"] in places.get(x["kind"], ()), f"{at}: unknown {x['kind']} {x['id']!r}")
+for e in ev:
+    abbreviations(e, f"event {e.get('id')}")
+    for i in e.get("primers", []): check(i in primer_ids, f"event {e.get('id')}: unknown primer {i!r}")
 threads = {t["id"] for t in load("threads.json")}; index = load("archive/index.json"); archived = {x["id"]: x for x in index}
 check(len(archived) == len(index), "archive/index.json: duplicate story ids")
 for e in ev:

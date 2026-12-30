@@ -1,5 +1,5 @@
 import { $, phone, toast, h } from './util.js';
-import { loadData, shapes } from './data.js';
+import { loadData, shapes, pastStory } from './data.js';
 import { lensColor, LENSES } from './lenses.js';
 import { prefs, savePrefs, mark, onProgress } from './state/store.js';
 import { startSync } from './sync/adapter.js';
@@ -9,15 +9,19 @@ import { glossaryInit, rich } from './ui/glossary.js';
 import { panelInit, openPanel, closePanel, panelKey } from './ui/panel.js';
 import { dossier } from './ui/dossier.js';
 import { eventView, weekList } from './ui/event.js';
+import { primerView } from './ui/primers.js';
+import { isNew, startPanel } from './ui/start.js';
 import * as hud from './ui/hud.js';
 import { pulsePanel, missionClick, quit, playing } from './game/pulse.js';
 
 const idle = { setPaused() { }, frame() { }, intro() { }, setLens() { }, setLayers() { }, home() { }, country() { }, event() { }, ripple() { }, spot() { }, route() { }, mission() { }, reveal() { }, destroy() { } };
 const hash = s => history.replaceState(null, '', s ? '#' + s : location.pathname + location.search);
+const past = new Map(); // older stories opened from a shared link
 const app = {
   data: null, globe: idle, view: 'globe', three: null, flat: null,
   country(id) { const c = app.data.byId.get(id); if (!c) return; if (playing()) quit(app); app.globe.country(c); openPanel({ key: 'c:' + id, title: c.name, render: () => dossier(c, app), enter: () => app.globe.country(c) }); hash('country=' + id); hud.pressed(); if (mark('countries', id)) app.xp(5); },
-  event(id) { const e = app.data.events.find(x => x.id === id); if (!e) return; if (playing()) quit(app); app.globe.event(e); openPanel({ key: 'e:' + id, title: e.title, render: () => eventView(e, app), enter: () => app.globe.event(e) }); hash('event=' + id); hud.pressed(phone() ? 'week' : ''); if (mark('events', id)) app.xp(5); document.querySelectorAll('.evt').forEach(b => b.setAttribute('aria-current', String(b.dataset.ev === id))); },
+  async event(id) { let e = app.data.events.find(x => x.id === id) || past.get(id); if (!e) { e = await pastStory(id).catch(() => null); if (!e) return toast('That story could not be found'); past.set(id, e); } if (playing()) quit(app); app.globe.event(e); openPanel({ key: 'e:' + id, title: e.title, render: () => eventView(e, app), enter: () => app.globe.event(e) }); hash('event=' + id); hud.pressed(phone() ? 'week' : ''); if (mark('events', id)) app.xp(5); document.querySelectorAll('.evt').forEach(b => b.setAttribute('aria-current', String(b.dataset.ev === id))); },
+  primer(id) { const p = app.data.primers.find(x => x.id === id); if (!p) return; if (playing()) quit(app); openPanel({ key: 'p:' + id, title: p.title, render: () => primerView(p, app) }); hash('primer=' + id); hud.pressed(); },
   spot(x) { app.globe.spot(x); openPanel({ key: 's:' + x.id, title: x.name, render: () => [h('p', {}, rich(x.note)), h('div', { class: 'chips' }, x.countries.map(i => h('button', { class: 'chip', type: 'button', onclick: () => app.country(i) }, app.data.byId.get(i).name)))], enter: () => app.globe.spot(x) }); },
   route(a) { const enter = () => app.globe.route(a); enter(); openPanel({ key: 'a:' + a.id, title: a.label, enter, render: () => [h('p', {}, a.note), h('div', { class: 'chips' }, a.countries.map(i => h('button', { class: 'chip', type: 'button', onclick: () => app.country(i) }, app.data.byId.get(i).name)))] }); },
   xp(n) { toast(`+${n} XP`); },
@@ -48,14 +52,16 @@ async function build3D(force) {
     return 'globe';
   } catch (e) { console.error(e); app.three = null; toast('The 3D globe could not load, so this is the flat map'); return 'map'; }
 }
+const follow = () => { const link = new URLSearchParams(location.hash.slice(1)), k = ['country', 'event', 'primer'].find(x => link.get(x)); if (k) app[k](link.get(k)); return !!k; };
 async function boot() {
   app.data = await loadData(); glossaryInit(app.data); if (!LENSES[prefs.lens]) prefs.lens = 'week';
   panelInit({ onClose: () => { hash(''); hud.pressed(); if (!playing()) app.globe.home(); document.querySelectorAll('.evt[aria-current=true]').forEach(b => b.removeAttribute('aria-current')); }, onFrame: () => app.globe.frame() });
   const wk = weekList(app); $('#week').append(wk); onProgress(() => { hud.rankChip(); wk.redraw(); }); hud.rankChip(); hud.dock(app); hud.searchInit(app); hud.legend();
   $('#brand').onclick = () => { quit(app); closePanel(); app.globe.home(); }; $('#rank').onclick = app.progress; $('#skip').onclick = async e => { e.preventDefault(); await app.setView('list'); $('#list').focus(); };
   addEventListener('keydown', e => { if (e.key === 'Escape') playing() ? quit(app) : closePanel(); if (e.key === '/' && !/INPUT|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); $('#q').focus(); } });
-  const link = new URLSearchParams(location.hash.slice(1)); await app.setView('globe'); $('#loader').classList.add('done'); setTimeout(() => $('#loader').remove(), 1000);
-  if (link.get('country')) app.country(link.get('country')); else if (link.get('event')) app.event(link.get('event')); else app.globe.intro();
+  await app.setView('globe'); $('#loader').classList.add('done'); setTimeout(() => $('#loader').remove(), 1000);
+  addEventListener('hashchange', follow);
+  if (!follow()) { app.globe.intro(); if (phone() && isNew() && !prefs.startSeen) { prefs.startSeen = true; savePrefs(); openPanel(startPanel(app), { root: true }); } } // phones have no week list on screen, so say hello once
   startSync(); if ('serviceWorker' in navigator && (location.protocol === 'https:' || /^(localhost|127\.)/.test(location.hostname))) navigator.serviceWorker.register('sw.js').catch(() => { });
 }
 boot().catch(e => { console.error(e); $('#loader').replaceChildren(h('p', {}, location.protocol === 'file:' ? 'Open the atlas through a local server. See README.md for the one-line command.' : 'The atlas data could not load. Reload the page to try again.')); });

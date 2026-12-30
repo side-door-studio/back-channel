@@ -418,5 +418,54 @@
     "text": "Colombia's agreement ending a 50-year guerrilla war, still only partly implemented."
    }
   ]
+ },
+ {
+  "group": "Abbreviations in the news",
+  "items": [
+   {
+    "term": "ASML",
+    "text": "A Dutch company whose machines print the finest patterns on advanced chips. The name is no longer short for anything."
+   },
+   {
+    "term": "CARICOM",
+    "text": "Caribbean Community. A group of Caribbean countries that cooperate on trade and foreign policy."
+   },
+   {
+    "term": "ECMA",
+    "text": "Export Controls Modernization Act. A US law that tightens limits on selling advanced chips abroad and presses allies to match them."
+   },
+   {
+    "term": "GDP",
+    "text": "Gross domestic product. The value of everything a country produces in a year, used to compare the size of economies."
+   },
+   {
+    "term": "LNG",
+    "text": "Liquefied natural gas. Gas chilled until it turns into a liquid, so it can travel by ship instead of pipeline."
+   },
+   {
+    "term": "NAFTA",
+    "text": "North American Free Trade Agreement. The 1994 trade deal between the US, Canada and Mexico, replaced by USMCA in 2020."
+   },
+   {
+    "term": "RSF",
+    "text": "Rapid Support Forces. The armed force fighting Sudan's army since April 2023. It grew out of militias used in Darfur."
+   },
+   {
+    "term": "TSMC",
+    "text": "Taiwan Semiconductor Manufacturing Company. The largest contract chipmaker, which builds chips that other companies design."
+   },
+   {
+    "term": "TTP",
+    "text": "Tehrik-i-Taliban Pakistan, or the Pakistani Taliban. An armed group fighting Pakistan's government. It is separate from the Taliban who govern Afghanistan."
+   },
+   {
+    "term": "UAE",
+    "text": "United Arab Emirates. A Gulf country of seven emirates, including Dubai and Abu Dhabi."
+   },
+   {
+    "term": "WTO",
+    "text": "World Trade Organization. Sets shared rules for trade between its members and hears disputes."
+   }
+  ]
  }
 ]

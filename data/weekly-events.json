@@ -24,6 +24,15 @@
     "brazil",
     "canada"
    ],
+   "catchUp": {
+    "what": "The US bombed military sites in Havana, Cuba's capital. The two countries have been at odds since Cuba's 1959 revolution, and the US has limited trade with Cuba for more than 60 years.",
+    "who": "The Trump administration says it wants to stop attack drones from being built close to the US. Cuba says it poses no threat and wants the attacks to stop. Some lawmakers want Congress to vote before any military action.",
+    "why": "Cuba is 90 miles from Florida. A wider fight could affect travel, migration and Cuban families in both countries, and it raises the question of who in the US gets to decide on war."
+   },
+   "primers": [
+    "sanctions",
+    "power"
+   ],
    "summary": "President Trump said US jets hit a military facility and naval shipyard in Havana that he says was building and testing attack drones. Cuba reported one person injured, called the attack \"completely unjustified,\" and cut its remaining diplomatic ties with Washington. The UN Security Council is due to meet on Tuesday, Dec 29.",
    "whyItMatters": "It is an open US attack on a neighbor 90 miles from Florida, launched while Congress was debating whether the president could act without its approval.",
    "disputed": "The drone-program claims come from US officials. Cuba denies posing a threat, and outside experts have questioned the evidence. Bomb counts are US figures.",
@@ -168,6 +177,15 @@
     "netherlands",
     "japan"
    ],
+   "catchUp": {
+    "what": "Advanced computer chips run phones, artificial intelligence and weapons. A new US law makes it harder to sell them abroad. A post by Trump about that law also described Taiwan as part of China, which Taiwan's government rejects.",
+    "who": "Supporters of the law want to keep the best chips away from China's military and want allies to follow the same rules. China wants the limits dropped. Taiwan's government wants to be treated as separate from China.",
+    "why": "Taiwan makes most of the world's most advanced chips. If this dispute disrupts supplies, phones, cars and computers could cost more or arrive late, whichever country you live in."
+   },
+   "primers": [
+    "chips",
+    "alliances"
+   ],
    "summary": "Trump said he would not sign the Export Controls Modernization Act (ECMA), which tightens limits on selling advanced chips abroad, but did not veto it, so it becomes law without him. In the same post he described Taiwan as part of China. Taipei replied that \"Taiwan is Taiwan.\" Beijing promised to retaliate against the law.",
    "whyItMatters": "Taiwan makes most of the world's most advanced chips. The law presses allies to match US limits, and the wording Washington uses about Taiwan is watched closely on both sides of the strait.",
    "disputed": "Reports differ on the date the law takes effect (Jan 1 or 2). Whether the post signals a change in US policy is a matter of interpretation.",
@@ -302,6 +320,15 @@
     "united-states",
     "japan"
    ],
+   "catchUp": {
+    "what": "The US and China have been fighting over trade with taxes and export limits. They have agreed to keep a pause in that fight going for six more months.",
+    "who": "The US wants a steady supply of rare earths, metals used in strong magnets. China wants relief from US tariffs and limits on technology. Both want to avoid a sudden break.",
+    "why": "Rare earths are in phones, cars and wind turbines, and China processes most of them. A cutoff could slow factories around the world, so even a pause matters."
+   },
+   "primers": [
+    "minerals",
+    "tariffs"
+   ],
    "summary": "US officials announced a six-month extension on Dec 23 and China's Commerce Ministry confirmed it the next day, saying details would follow. It keeps Beijing's toughest rare-earth rules on hold. The same week, China penalized two Japanese firms over exports of gallium, a metal used in chips.",
    "whyItMatters": "China processes most of the world's rare earths, which go into motors, missiles and phones. The truce lowers the immediate risk of a cutoff but does not remove licensing.",
    "disputed": "China has not published the implementation terms. Analysts disagree on how much the extension eases supply.",
@@ -433,6 +460,14 @@
     "united-states",
     "mexico"
    ],
+   "catchUp": {
+    "what": "A tariff is a tax on goods entering a country. The US plans to double its tax on Canadian cars and parts to 50% on Jan 1 unless the two sides make a deal.",
+    "who": "The Trump administration says tariffs will bring car production back to the US. Canada wants the tax lifted, but says it will not accept a bad deal to get there.",
+    "why": "Cars built in North America use parts from both countries. A higher tax could raise prices for buyers and put factory jobs at risk on both sides of the border."
+   },
+   "primers": [
+    "tariffs"
+   ],
    "summary": "US tariffs on Canadian cars, trucks and parts are set to double from 25% to 50% on Jan 1 unless there is a deal. The US ambassador said the date could slip if talks progress. Prime Minister Mark Carney said the sides were \"almost there\" but that Canada would not accept a bad deal.",
    "whyItMatters": "Car parts cross the US–Canada border several times before a vehicle is finished, so a tariff at the border falls on factories in both countries.",
    "disputed": "As of late last week, no order putting the higher tariff into effect had been reported.",
@@ -559,6 +594,14 @@
     "serbia",
     "russia",
     "hungary"
+   ],
+   "catchUp": {
+    "what": "Serbia is a country of under seven million people in southeastern Europe. A movement started by student protesters has now won the presidency, after winning parliament in October.",
+    "who": "The movement wants to fight corruption. The party that ran Serbia for over a decade sat out this vote. The European Union, Russia and China all want influence with whoever governs.",
+    "why": "It is rare for a protest movement to win full control through elections. Serbia's choices also affect stability in the Balkans and how far the European Union grows."
+   },
+   "primers": [
+    "power"
    ],
    "summary": "The Student List candidate won about 85% of the vote in a near-complete count. Former president Aleksandar Vučić's Progressive Party boycotted, and turnout was about 33%. The movement won parliament in October and has put forward former central bank chief Dejan Šoškić as prime minister.",
    "whyItMatters": "A protest movement now holds both the presidency and a parliamentary majority in a country that balances EU membership talks with ties to Russia and China.",
@@ -692,6 +735,15 @@
     "hungary",
     "ukraine"
    ],
+   "catchUp": {
+    "what": "Europe used to buy much of its gas from Russia. Since the 2022 invasion of Ukraine, the European Union has been cutting that off, and a ban on Russian gas shipped by sea starts on Jan 1.",
+    "who": "Most of the European Union wants to stop paying Russia for fuel. Slovakia and Hungary want to keep their gas supply and are fighting the ban in court. Russia wants to keep its customers.",
+    "why": "Gas heats homes and runs factories, so the switch can affect bills. The money at stake also helps pay for Russia's war, and the dispute shows how hard it is for 27 countries to act together."
+   },
+   "primers": [
+    "oil-gas",
+    "sanctions"
+   ],
    "summary": "Prime Minister Robert Fico met Vladimir Putin in Moscow and restated his opposition to the EU's phase-out of Russian gas. A ban on Russian liquefied gas starts on Jan 1, with pipeline gas to follow later in 2027. Slovakia and Hungary are challenging the ban at the EU's top court.",
    "whyItMatters": "Slovakia and Hungary are described as Russia's last two pipeline gas customers in the EU, so their position tests how united the bloc is on energy and Ukraine.",
    "disputed": "Fico's claim that the EU and Russia need each other was rejected by Poland's Donald Tusk. No agreement was announced.",
@@ -820,6 +872,14 @@
     "ethiopia",
     "egypt",
     "eritrea"
+   ],
+   "catchUp": {
+    "what": "Sudan has been in a civil war since 2023 between its army and a rival force, the Rapid Support Forces (RSF). Sudan now says RSF fighters attacked from neighboring Ethiopia.",
+    "who": "Sudan's army wants Ethiopia to stop what it calls support for the RSF. Ethiopia denies any role and wants a ceasefire. Each says the other helps its enemies.",
+    "why": "Millions of people in Sudan have already lost their homes. If two large neighbors start fighting each other, more people could have to flee and aid would be even harder to deliver."
+   },
+   "primers": [
+    "alliances"
    ],
    "summary": "Sudan says RSF fighters and drones attacked the border area near Gedaref from Ethiopian territory. Ethiopia \"categorically rejects\" responsibility and called for a ceasefire. Control of the Gallabat crossing was reported to have changed hands and then returned to the army.",
    "whyItMatters": "Sudan's civil war is already one of the world's worst humanitarian crises. A clash between two of Africa's largest countries could draw in Eritrea and Egypt.",
@@ -956,6 +1016,14 @@
     "nigeria",
     "cameroon"
    ],
+   "catchUp": {
+    "what": "Boko Haram is an armed Islamist group that began in Nigeria. It killed 56 soldiers in Chad, near a lake that four countries share.",
+    "who": "Chad wants to secure the lake region and needs its neighbors' help. Boko Haram wants to overthrow local governments and impose its own strict version of Islamic law.",
+    "why": "People around the lake live by fishing and farming, and violence drives them from their homes. When neighboring armies stop working together, armed groups can escape across a border."
+   },
+   "primers": [
+    "alliances"
+   ],
    "summary": "Chad's army says a patrol was ambushed in the Lake Chad region, leaving 56 soldiers dead and 145 wounded. It says more than 200 attackers were killed. France and the African Union condemned the attack.",
    "whyItMatters": "Lake Chad is shared by four countries. The joint force built to police it has weakened since Niger left, and fighters move easily between borders.",
    "disputed": "The figure for attackers killed comes only from the army and has not been verified.",
@@ -1085,6 +1153,15 @@
     "oman",
     "united-arab-emirates",
     "qatar"
+   ],
+   "catchUp": {
+    "what": "The Strait of Hormuz is the only sea route out of the oil-rich Persian Gulf. Because of the war involving Iran, only about a quarter of the usual ships are getting through.",
+    "who": "Iran says it will keep the strait shut until the US stops blocking its ports. The US wants ships to pass freely while it keeps up that pressure. Gulf countries want to sell their oil and gas.",
+    "why": "About a fifth of the world's oil and gas normally goes this way. When it slows, fuel, food and shipping can cost more, even in countries far from the Gulf."
+   },
+   "primers": [
+    "shipping",
+    "oil-gas"
    ],
    "summary": "The Joint Maritime Information Centre says US forces helped 105 ships through the strait on Dec 24–26, or about 35 a day, compared with roughly 138 a day in 2025. About 310 ships were waiting nearby on Dec 27. Iran says the strait stays shut while the US blockade of its ports continues.",
    "whyItMatters": "About a fifth of the world's oil and gas normally passes through the strait. Delays there affect fuel, fertilizer and shipping costs worldwide.",
@@ -1227,6 +1304,15 @@
     "yemen",
     "iran"
    ],
+   "catchUp": {
+    "what": "The Houthis are an armed group that controls much of Yemen, including its capital. They fired a missile at the Saudi capital, and falling pieces killed two people after it was shot down.",
+    "who": "The Houthis want Saudi strikes on Yemen to stop and want to be treated as its rulers. Saudi Arabia wants the attacks to end and backs Yemen's recognized government. Iran supports the Houthis.",
+    "why": "Yemen's people have lived through more than ten years of war. The fighting is also next to the Red Sea, a main route for goods moving between Asia and Europe."
+   },
+   "primers": [
+    "alliances",
+    "shipping"
+   ],
    "summary": "Saudi civil defense says debris from an intercepted missile killed two women and injured 24 people. The Houthis said they were retaliating for Saudi strikes on power plants in Yemen. Yemen's government separately accused the Houthis of a deadly drone strike on a school sheltering displaced people in Taiz.",
    "whyItMatters": "The 2022 truce has collapsed, and attacks are reaching both capitals. The fighting also threatens Red Sea ports and shipping.",
    "disputed": "Each side blames the other for civilian deaths in Yemen, and several of those claims have not been verified.",
@@ -1358,6 +1444,15 @@
     "pakistan",
     "afghanistan",
     "india"
+   ],
+   "catchUp": {
+    "what": "Pakistan bombed a target in neighboring Afghanistan. It says armed groups there help carry out attacks in Pakistan, including one this month at a huge copper and gold mine.",
+    "who": "Pakistan wants Afghanistan's Taliban government to stop those groups. The Taliban say they had no part in the mine attack and want the strikes to stop. Investors want the mine to be safe.",
+    "why": "Accounts of who was killed differ, and civilians are among the dead. Copper is needed for power lines and electric cars, so the safety of the mine matters outside the region too."
+   },
+   "primers": [
+    "minerals",
+    "alliances"
    ],
    "summary": "Pakistan said it killed 19 militants in Paktika province. The Taliban government said 12 people died, most of them women and children, and the UN mission counted at least eight civilians killed. Pakistan links the target to an attack earlier in December on the Reko Diq mine.",
    "whyItMatters": "Reko Diq is one of the world's largest undeveloped copper and gold deposits. The dispute mixes border security with a project that foreign investors are watching.",

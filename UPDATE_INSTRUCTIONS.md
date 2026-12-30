@@ -23,6 +23,7 @@ It runs only when you type it. Once a week is about right.
 | File | What changes |
 |---|---|
 | `data/weekly-events.json` | Replaced every week |
+| `data/primers.json` | The eight two-minute primers. They rarely need changing |
 | `data/archive/`, `data/threads.json` | Every story is saved here, so past weeks are kept |
 | `data/countries.json` | Headlines, check dates and confirmed leadership changes |
 | `data/hotspots.json`, `data/arcs.json`, `data/calendar.json`, `data/meta.json` | Notes, route status, dates |
