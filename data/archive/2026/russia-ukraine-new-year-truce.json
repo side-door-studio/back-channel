@@ -1,7 +1,7 @@
 {
  "id": "russia-ukraine-new-year-truce",
  "title": "Russia and Ukraine swap prisoners and begin a New Year truce",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "thread": "russia-ukraine",
  "category": "defense",
  "region": "Europe",
@@ -22,9 +22,9 @@
   "alliances",
   "power"
  ],
- "summary": "Russia and Ukraine exchanged 350 prisoners each on Dec 30, part of a US-backed swap of 700 per side over two days, and began a 48-hour truce. Hours before, President Volodymyr Zelenskyy said Russia fired about 350 drones and 55 missiles, cutting power to more than 420,000 households. Russian officials said a Ukrainian attack on the town of Lgov killed at least 10 people, including two police officers.",
+ "summary": "Russia and Ukraine exchanged 350 prisoners each on Dec 30 and again on Dec 31, during a 48-hour truce. In the day before it, Ukrainian local authorities reported at least 8 people killed by Russian strikes, and a Russian regional governor said Ukrainian attacks on the Kursk region killed at least 15. After a Dec 30 call between President Trump and President Vladimir Putin, the Kremlin said talks could be held in Abu Dhabi as early as January.",
  "whyItMatters": "News reports describe it as the largest prisoner exchange of the war. It shows the two sides can carry out limited deals while the main questions for peace stay unsettled.",
- "disputed": "The Lgov death toll comes from Russian officials. Each side accused the other of breaking the earlier Christmas truce.",
+ "disputed": "The death tolls come from each side's own officials and have not been independently verified. Russia's Defense Ministry says Ukraine broke this truce 420 times, while also noting less intense fire along the front. No date for talks has been confirmed.",
  "terms": [
   "Security guarantees",
   "Sovereignty",
@@ -39,6 +39,18 @@
   {
    "name": "PBS NewsHour",
    "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+  },
+  {
+   "name": "France 24",
+   "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+  },
+  {
+   "name": "Kyiv Independent",
+   "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
   }
  ],
  "roots": [
@@ -135,5 +147,9 @@
   ],
   "answer": 0,
   "explain": "The two-day exchange is for 700 per side, with 350 each on the first day."
+ },
+ "update": {
+  "date": "2026-12-31",
+  "text": "The second day of the prisoner swap went ahead. Russia accused Ukraine of breaking the truce 420 times, with no immediate Ukrainian response. The Kremlin says new peace talks could be held in Abu Dhabi in January."
  }
 }

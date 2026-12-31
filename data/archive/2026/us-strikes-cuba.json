@@ -24,7 +24,7 @@
   "sanctions",
   "power"
  ],
- "summary": "US jets struck a military facility and naval shipyard in Havana on Dec 28, which President Trump says was building and testing attack drones. Cuba reported one person injured and cut diplomatic ties. The UN Security Council met on Dec 29 and took no action. Trump says talks with Cuba are \"extremely good\"; Cuba's deputy foreign minister said on Dec 30 the two sides are in contact but not negotiating.",
+ "summary": "US jets struck a military facility and naval shipyard in Havana on Dec 28, which President Trump says was building and testing attack drones. Cuba reported one person injured and cut diplomatic ties. The UN Security Council met on Dec 29 and took no action. Trump says talks are \"extremely good\"; Cuba says the sides are in contact but not negotiating. The White House has formally notified Congress, where Democrats plan a vote on halting military action.",
  "whyItMatters": "It is an open US attack on a neighbor 90 miles from Florida, launched while Congress was debating whether the president could act without its approval.",
  "disputed": "The drone claims come from US officials, and Cuba denies posing a threat. Two US officials told reporters that American intelligence judged Cuban-made drones could not reach the US mainland. The two governments describe their contacts differently.",
  "terms": [
@@ -49,6 +49,10 @@
   {
    "name": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+  },
+  {
+   "name": "NBC News",
+   "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
   }
  ],
  "roots": [
@@ -152,6 +156,6 @@
  },
  "update": {
   "date": "2026-12-31",
-  "text": "The UN Security Council met and took no action. President Trump says talks with Cuba are going very well, while Cuba says no negotiation is under way."
+  "text": "The White House has sent Congress formal written notice of the strikes. House Democrats say they will push next week for a resolution to halt military action against Cuba."
  }
 }

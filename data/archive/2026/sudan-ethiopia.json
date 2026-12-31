@@ -1,7 +1,7 @@
 {
  "id": "sudan-ethiopia",
  "title": "Border fighting raises fears of war between Sudan and Ethiopia",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "thread": "sudan-war",
  "category": "defense",
  "region": "Africa",
@@ -22,9 +22,9 @@
  "primers": [
   "alliances"
  ],
- "summary": "Sudan says RSF fighters attacked its Gedaref region from Ethiopian territory. On Dec 27 it declared Ethiopia an \"aggressor state,\" recalled its ambassador and closed the Gallabat crossing. Ethiopia denies backing the fighters and says Sudan's army shelled the town of Metema, killing many civilians. The UN migration agency says more than 10,000 people have fled two Sudanese districts since Dec 5.",
+ "summary": "A drone strike on a hotel in Gedaref on Dec 31 killed an Al Jazeera cameraman. The Sudan Doctors Network said three civilians died in all and 18 were hurt. Sudan says the Rapid Support Forces (RSF) have been attacking the region from Ethiopian territory, and on Dec 27 it declared Ethiopia an \"aggressor state.\" Ethiopia denies this and says Sudan's army shelled the town of Metema. The UN migration agency says more than 10,000 people have fled two Sudanese districts since Dec 5.",
  "whyItMatters": "Sudan's civil war is already one of the world's worst humanitarian crises. A clash between two of Africa's largest countries could draw in Eritrea and Egypt.",
- "disputed": "The two governments give opposite accounts of who attacked. Casualties in Metema have not been independently verified.",
+ "disputed": "The two governments give opposite accounts of who attacked. A Sudanese army source says the RSF drone came from Ethiopia, and the RSF had not commented. Casualties in Metema have not been independently verified.",
  "terms": [
   "Proxy",
   "Humanitarian access",
@@ -42,6 +42,10 @@
   {
    "name": "Sudan Tribune",
    "url": "https://sudantribune.com/article/322751"
+  },
+  {
+   "name": "BBC via Yahoo News",
+   "url": "https://www.yahoo.com/news/world/articles/al-jazeera-cameraman-killed-drone-040350672.html"
   }
  ],
  "roots": [
@@ -142,6 +146,6 @@
  },
  "update": {
   "date": "2026-12-31",
-  "text": "Sudan named Ethiopia an aggressor state, recalled its ambassador and closed a border crossing. Ethiopia accuses Sudan's army of shelling a border town."
+  "text": "A drone strike on a hotel in the Sudanese city of Gedaref killed an Al Jazeera cameraman on Dec 31. A Sudanese army source blamed the RSF and said the drone came from Ethiopia, which is not independently verified."
  }
 }

@@ -1,7 +1,7 @@
 {
  "id": "us-china-truce",
- "title": "US and China extend their trade truce to July 10, 2027",
- "date": "2026-12-24",
+ "title": "US and China extend their trade truce, then clash over a car ban",
+ "date": "2026-12-31",
  "thread": "us-china-trade",
  "category": "trade",
  "region": "East Asia & Pacific",
@@ -22,9 +22,9 @@
   "minerals",
   "tariffs"
  ],
- "summary": "US officials announced a six-month extension on Dec 23 and China's Commerce Ministry confirmed it the next day, saying details would follow. It keeps Beijing's toughest rare-earth rules on hold. The same week, China penalized two Japanese firms over exports of gallium, a metal used in chips.",
+ "summary": "US officials announced a six-month extension of the trade truce on Dec 23, and China's Commerce Ministry confirmed it the next day. It keeps Beijing's toughest rare-earth rules on hold. On Dec 30 President Trump signed a law barring Chinese cars from the US market until at least 2042. China's Foreign Ministry said on Dec 31 that it firmly opposes the ban.",
  "whyItMatters": "China processes most of the world's rare earths, which go into motors, missiles and phones. The truce lowers the immediate risk of a cutoff but does not remove licensing.",
- "disputed": "China has not published the implementation terms. Analysts disagree on how much the extension eases supply.",
+ "disputed": "China has not published the truce's terms. The US law treats connected Chinese vehicles as a security risk, while China calls the ban protectionism.",
  "terms": [
   "Rare earths leverage",
   "Strategic competition"
@@ -41,6 +41,14 @@
   {
    "name": "The Japan Times",
    "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/"
+  },
+  {
+   "name": "Bloomberg via Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-chinese-car-ban-040150133.html"
+  },
+  {
+   "name": "Xinhua",
+   "url": "https://english.news.cn/20261231/1d1a3faa51a04d64b881900c8abf990f/c.html"
   }
  ],
  "roots": [
@@ -136,5 +144,9 @@
   ],
   "answer": 0,
   "explain": "It had been due to expire on January 10, 2027."
+ },
+ "update": {
+  "date": "2026-12-31",
+  "text": "President Trump signed a law keeping Chinese cars out of the US market until at least 2042. China said on Dec 31 that it firmly opposes the move."
  }
 }

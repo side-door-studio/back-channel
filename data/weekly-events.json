@@ -33,7 +33,7 @@
     "sanctions",
     "power"
    ],
-   "summary": "US jets struck a military facility and naval shipyard in Havana on Dec 28, which President Trump says was building and testing attack drones. Cuba reported one person injured and cut diplomatic ties. The UN Security Council met on Dec 29 and took no action. Trump says talks with Cuba are \"extremely good\"; Cuba's deputy foreign minister said on Dec 30 the two sides are in contact but not negotiating.",
+   "summary": "US jets struck a military facility and naval shipyard in Havana on Dec 28, which President Trump says was building and testing attack drones. Cuba reported one person injured and cut diplomatic ties. The UN Security Council met on Dec 29 and took no action. Trump says talks are \"extremely good\"; Cuba says the sides are in contact but not negotiating. The White House has formally notified Congress, where Democrats plan a vote on halting military action.",
    "whyItMatters": "It is an open US attack on a neighbor 90 miles from Florida, launched while Congress was debating whether the president could act without its approval.",
    "disputed": "The drone claims come from US officials, and Cuba denies posing a threat. Two US officials told reporters that American intelligence judged Cuban-made drones could not reach the US mainland. The two governments describe their contacts differently.",
    "terms": [
@@ -58,6 +58,10 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
     }
    ],
    "roots": [
@@ -161,7 +165,7 @@
    },
    "update": {
     "date": "2026-12-31",
-    "text": "The UN Security Council met and took no action. President Trump says talks with Cuba are going very well, while Cuba says no negotiation is under way."
+    "text": "The White House has sent Congress formal written notice of the strikes. House Democrats say they will push next week for a resolution to halt military action against Cuba."
    }
   },
   {
@@ -311,8 +315,8 @@
   },
   {
    "id": "us-china-truce",
-   "title": "US and China extend their trade truce to July 10, 2027",
-   "date": "2026-12-24",
+   "title": "US and China extend their trade truce, then clash over a car ban",
+   "date": "2026-12-31",
    "thread": "us-china-trade",
    "category": "trade",
    "region": "East Asia & Pacific",
@@ -333,9 +337,9 @@
     "minerals",
     "tariffs"
    ],
-   "summary": "US officials announced a six-month extension on Dec 23 and China's Commerce Ministry confirmed it the next day, saying details would follow. It keeps Beijing's toughest rare-earth rules on hold. The same week, China penalized two Japanese firms over exports of gallium, a metal used in chips.",
+   "summary": "US officials announced a six-month extension of the trade truce on Dec 23, and China's Commerce Ministry confirmed it the next day. It keeps Beijing's toughest rare-earth rules on hold. On Dec 30 President Trump signed a law barring Chinese cars from the US market until at least 2042. China's Foreign Ministry said on Dec 31 that it firmly opposes the ban.",
    "whyItMatters": "China processes most of the world's rare earths, which go into motors, missiles and phones. The truce lowers the immediate risk of a cutoff but does not remove licensing.",
-   "disputed": "China has not published the implementation terms. Analysts disagree on how much the extension eases supply.",
+   "disputed": "China has not published the truce's terms. The US law treats connected Chinese vehicles as a security risk, while China calls the ban protectionism.",
    "terms": [
     "Rare earths leverage",
     "Strategic competition"
@@ -352,6 +356,14 @@
     {
      "name": "The Japan Times",
      "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/"
+    },
+    {
+     "name": "Bloomberg via Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-chinese-car-ban-040150133.html"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261231/1d1a3faa51a04d64b881900c8abf990f/c.html"
     }
    ],
    "roots": [
@@ -447,6 +459,10 @@
     ],
     "answer": 0,
     "explain": "It had been due to expire on January 10, 2027."
+   },
+   "update": {
+    "date": "2026-12-31",
+    "text": "President Trump signed a law keeping Chinese cars out of the US market until at least 2042. China said on Dec 31 that it firmly opposes the move."
    }
   },
   {
@@ -868,7 +884,7 @@
   {
    "id": "sudan-ethiopia",
    "title": "Border fighting raises fears of war between Sudan and Ethiopia",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "thread": "sudan-war",
    "category": "defense",
    "region": "Africa",
@@ -889,9 +905,9 @@
    "primers": [
     "alliances"
    ],
-   "summary": "Sudan says RSF fighters attacked its Gedaref region from Ethiopian territory. On Dec 27 it declared Ethiopia an \"aggressor state,\" recalled its ambassador and closed the Gallabat crossing. Ethiopia denies backing the fighters and says Sudan's army shelled the town of Metema, killing many civilians. The UN migration agency says more than 10,000 people have fled two Sudanese districts since Dec 5.",
+   "summary": "A drone strike on a hotel in Gedaref on Dec 31 killed an Al Jazeera cameraman. The Sudan Doctors Network said three civilians died in all and 18 were hurt. Sudan says the Rapid Support Forces (RSF) have been attacking the region from Ethiopian territory, and on Dec 27 it declared Ethiopia an \"aggressor state.\" Ethiopia denies this and says Sudan's army shelled the town of Metema. The UN migration agency says more than 10,000 people have fled two Sudanese districts since Dec 5.",
    "whyItMatters": "Sudan's civil war is already one of the world's worst humanitarian crises. A clash between two of Africa's largest countries could draw in Eritrea and Egypt.",
-   "disputed": "The two governments give opposite accounts of who attacked. Casualties in Metema have not been independently verified.",
+   "disputed": "The two governments give opposite accounts of who attacked. A Sudanese army source says the RSF drone came from Ethiopia, and the RSF had not commented. Casualties in Metema have not been independently verified.",
    "terms": [
     "Proxy",
     "Humanitarian access",
@@ -909,6 +925,10 @@
     {
      "name": "Sudan Tribune",
      "url": "https://sudantribune.com/article/322751"
+    },
+    {
+     "name": "BBC via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/al-jazeera-cameraman-killed-drone-040350672.html"
     }
    ],
    "roots": [
@@ -1009,7 +1029,7 @@
    },
    "update": {
     "date": "2026-12-31",
-    "text": "Sudan named Ethiopia an aggressor state, recalled its ambassador and closed a border crossing. Ethiopia accuses Sudan's army of shelling a border town."
+    "text": "A drone strike on a hotel in the Sudanese city of Gedaref killed an Al Jazeera cameraman on Dec 31. A Sudanese army source blamed the RSF and said the drone came from Ethiopia, which is not independently verified."
    }
   },
   {
@@ -1151,8 +1171,8 @@
   },
   {
    "id": "hormuz-traffic",
-   "title": "Iran says mines hit tankers near Hormuz; the claims are unconfirmed",
-   "date": "2026-12-30",
+   "title": "Trump reported to be weighing new Iran strikes as tanker attacks continue",
+   "date": "2026-12-31",
    "thread": "iran-hormuz",
    "category": "trade",
    "region": "Middle East & South/Central Asia",
@@ -1175,9 +1195,9 @@
     "shipping",
     "oil-gas"
    ],
-   "summary": "Iran's navy said four tankers caught fire after hitting mines east of the strait overnight on Dec 29–30, and its Revolutionary Guards claimed two more. The US called similar claims false last week. A British maritime agency separately reported that an unknown projectile hit an inbound tanker. Traffic was already far below normal: about 35 ships a day with US help on Dec 24–26, against roughly 138 a day in 2025.",
+   "summary": "Iran's army said on Dec 31 that 13 ships had hit mines east of the strait over two nights. Experts cited by the Agence France-Presse news agency believe Iran is instead attacking ships with drones and missiles. The New York Times and Axios reported that President Trump is seriously weighing new strikes on Iran, with no final decision made. Oil rose more than 4.5% to over $88 a barrel.",
    "whyItMatters": "About a fifth of the world's oil and gas normally passes through the strait. Delays there affect fuel, fertilizer and shipping costs worldwide.",
-   "disputed": "The US Treasury secretary said last week that Iran's Guards were lying about tankers hitting mines. The new claims have not been independently verified, and Iran did not name the ships. The traffic count covers US-assisted transits, so total traffic may be higher.",
+   "disputed": "The mine claims have not been independently verified. The US Treasury secretary said last week that Iran's Revolutionary Guards were lying about similar claims. The report that new strikes are being considered rests on unnamed US and Israeli officials.",
    "terms": [
     "Chokepoint",
     "Petrodollar",
@@ -1195,6 +1215,14 @@
     {
      "name": "Gulf News, citing JMIC",
      "url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725"
+    },
+    {
+     "name": "AFP via Arab News",
+     "url": "https://www.arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
     }
    ],
    "roots": [
@@ -1302,7 +1330,7 @@
    },
    "update": {
     "date": "2026-12-31",
-    "text": "Iran says mines set more tankers on fire near the strait overnight on Dec 29–30. The claims are unconfirmed, and the US called similar ones false last week."
+    "text": "Iran's army now says mines hit 13 ships over two nights, a claim not independently verified. News reports say President Trump is weighing new strikes on Iran but has not decided, and oil prices rose."
    }
   },
   {
@@ -1457,7 +1485,7 @@
   {
    "id": "russia-ukraine-new-year-truce",
    "title": "Russia and Ukraine swap prisoners and begin a New Year truce",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "thread": "russia-ukraine",
    "category": "defense",
    "region": "Europe",
@@ -1478,9 +1506,9 @@
     "alliances",
     "power"
    ],
-   "summary": "Russia and Ukraine exchanged 350 prisoners each on Dec 30, part of a US-backed swap of 700 per side over two days, and began a 48-hour truce. Hours before, President Volodymyr Zelenskyy said Russia fired about 350 drones and 55 missiles, cutting power to more than 420,000 households. Russian officials said a Ukrainian attack on the town of Lgov killed at least 10 people, including two police officers.",
+   "summary": "Russia and Ukraine exchanged 350 prisoners each on Dec 30 and again on Dec 31, during a 48-hour truce. In the day before it, Ukrainian local authorities reported at least 8 people killed by Russian strikes, and a Russian regional governor said Ukrainian attacks on the Kursk region killed at least 15. After a Dec 30 call between President Trump and President Vladimir Putin, the Kremlin said talks could be held in Abu Dhabi as early as January.",
    "whyItMatters": "News reports describe it as the largest prisoner exchange of the war. It shows the two sides can carry out limited deals while the main questions for peace stay unsettled.",
-   "disputed": "The Lgov death toll comes from Russian officials. Each side accused the other of breaking the earlier Christmas truce.",
+   "disputed": "The death tolls come from each side's own officials and have not been independently verified. Russia's Defense Ministry says Ukraine broke this truce 420 times, while also noting less intense fire along the front. No date for talks has been confirmed.",
    "terms": [
     "Security guarantees",
     "Sovereignty",
@@ -1495,6 +1523,18 @@
     {
      "name": "PBS NewsHour",
      "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
     }
    ],
    "roots": [
@@ -1591,6 +1631,10 @@
     ],
     "answer": 0,
     "explain": "The two-day exchange is for 700 per side, with 350 each on the first day."
+   },
+   "update": {
+    "date": "2026-12-31",
+    "text": "The second day of the prisoner swap went ahead. Russia accused Ukraine of breaking the truce 420 times, with no immediate Ukrainian response. The Kremlin says new peace talks could be held in Abu Dhabi in January."
    }
   },
   {

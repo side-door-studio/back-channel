@@ -1,5 +1,21 @@
 [
  {
+  "id": "us-china-truce",
+  "title": "US and China extend their trade truce, then clash over a car ban",
+  "date": "2026-12-31",
+  "thread": "us-china-trade",
+  "category": "trade",
+  "region": "East Asia & Pacific",
+  "countries": [
+   "china",
+   "united-states",
+   "japan"
+  ],
+  "file": "2026/us-china-truce.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-31"
+ },
+ {
   "id": "unifil-mandate-ends",
   "title": "UN peacekeeping mandate in Lebanon ends after 48 years",
   "date": "2026-12-31",
@@ -14,6 +30,57 @@
   ],
   "file": "2026/unifil-mandate-ends.json",
   "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31"
+ },
+ {
+  "id": "sudan-ethiopia",
+  "title": "Border fighting raises fears of war between Sudan and Ethiopia",
+  "date": "2026-12-31",
+  "thread": "sudan-war",
+  "category": "defense",
+  "region": "Africa",
+  "countries": [
+   "sudan",
+   "ethiopia",
+   "egypt",
+   "eritrea"
+  ],
+  "file": "2026/sudan-ethiopia.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-31"
+ },
+ {
+  "id": "russia-ukraine-new-year-truce",
+  "title": "Russia and Ukraine swap prisoners and begin a New Year truce",
+  "date": "2026-12-31",
+  "thread": "russia-ukraine",
+  "category": "defense",
+  "region": "Europe",
+  "countries": [
+   "ukraine",
+   "russia",
+   "united-states"
+  ],
+  "file": "2026/russia-ukraine-new-year-truce.json",
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31"
+ },
+ {
+  "id": "hormuz-traffic",
+  "title": "Trump reported to be weighing new Iran strikes as tanker attacks continue",
+  "date": "2026-12-31",
+  "thread": "iran-hormuz",
+  "category": "trade",
+  "region": "Middle East & South/Central Asia",
+  "countries": [
+   "iran",
+   "united-states",
+   "oman",
+   "united-arab-emirates",
+   "qatar"
+  ],
+  "file": "2026/hormuz-traffic.json",
+  "firstSeen": "2026-12-28",
   "lastSeen": "2026-12-31"
  },
  {
@@ -35,39 +102,6 @@
   "lastSeen": "2026-12-31"
  },
  {
-  "id": "sudan-ethiopia",
-  "title": "Border fighting raises fears of war between Sudan and Ethiopia",
-  "date": "2026-12-30",
-  "thread": "sudan-war",
-  "category": "defense",
-  "region": "Africa",
-  "countries": [
-   "sudan",
-   "ethiopia",
-   "egypt",
-   "eritrea"
-  ],
-  "file": "2026/sudan-ethiopia.json",
-  "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
- },
- {
-  "id": "russia-ukraine-new-year-truce",
-  "title": "Russia and Ukraine swap prisoners and begin a New Year truce",
-  "date": "2026-12-30",
-  "thread": "russia-ukraine",
-  "category": "defense",
-  "region": "Europe",
-  "countries": [
-   "ukraine",
-   "russia",
-   "united-states"
-  ],
-  "file": "2026/russia-ukraine-new-year-truce.json",
-  "firstSeen": "2026-12-31",
-  "lastSeen": "2026-12-31"
- },
- {
   "id": "riyadh-houthi",
   "title": "Houthis and Saudi Arabia trade strikes as Red Sea ports are told to evacuate",
   "date": "2026-12-30",
@@ -80,24 +114,6 @@
    "iran"
   ],
   "file": "2026/riyadh-houthi.json",
-  "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
- },
- {
-  "id": "hormuz-traffic",
-  "title": "Iran says mines hit tankers near Hormuz; the claims are unconfirmed",
-  "date": "2026-12-30",
-  "thread": "iran-hormuz",
-  "category": "trade",
-  "region": "Middle East & South/Central Asia",
-  "countries": [
-   "iran",
-   "united-states",
-   "oman",
-   "united-arab-emirates",
-   "qatar"
-  ],
-  "file": "2026/hormuz-traffic.json",
   "firstSeen": "2026-12-28",
   "lastSeen": "2026-12-31"
  },
@@ -165,22 +181,6 @@
    "japan"
   ],
   "file": "2026/chip-law-taiwan.json",
-  "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
- },
- {
-  "id": "us-china-truce",
-  "title": "US and China extend their trade truce to July 10, 2027",
-  "date": "2026-12-24",
-  "thread": "us-china-trade",
-  "category": "trade",
-  "region": "East Asia & Pacific",
-  "countries": [
-   "china",
-   "united-states",
-   "japan"
-  ],
-  "file": "2026/us-china-truce.json",
   "firstSeen": "2026-12-28",
   "lastSeen": "2026-12-31"
  },

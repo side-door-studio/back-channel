@@ -1,7 +1,7 @@
 {
  "id": "hormuz-traffic",
- "title": "Iran says mines hit tankers near Hormuz; the claims are unconfirmed",
- "date": "2026-12-30",
+ "title": "Trump reported to be weighing new Iran strikes as tanker attacks continue",
+ "date": "2026-12-31",
  "thread": "iran-hormuz",
  "category": "trade",
  "region": "Middle East & South/Central Asia",
@@ -24,9 +24,9 @@
   "shipping",
   "oil-gas"
  ],
- "summary": "Iran's navy said four tankers caught fire after hitting mines east of the strait overnight on Dec 29–30, and its Revolutionary Guards claimed two more. The US called similar claims false last week. A British maritime agency separately reported that an unknown projectile hit an inbound tanker. Traffic was already far below normal: about 35 ships a day with US help on Dec 24–26, against roughly 138 a day in 2025.",
+ "summary": "Iran's army said on Dec 31 that 13 ships had hit mines east of the strait over two nights. Experts cited by the Agence France-Presse news agency believe Iran is instead attacking ships with drones and missiles. The New York Times and Axios reported that President Trump is seriously weighing new strikes on Iran, with no final decision made. Oil rose more than 4.5% to over $88 a barrel.",
  "whyItMatters": "About a fifth of the world's oil and gas normally passes through the strait. Delays there affect fuel, fertilizer and shipping costs worldwide.",
- "disputed": "The US Treasury secretary said last week that Iran's Guards were lying about tankers hitting mines. The new claims have not been independently verified, and Iran did not name the ships. The traffic count covers US-assisted transits, so total traffic may be higher.",
+ "disputed": "The mine claims have not been independently verified. The US Treasury secretary said last week that Iran's Revolutionary Guards were lying about similar claims. The report that new strikes are being considered rests on unnamed US and Israeli officials.",
  "terms": [
   "Chokepoint",
   "Petrodollar",
@@ -44,6 +44,14 @@
   {
    "name": "Gulf News, citing JMIC",
    "url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725"
+  },
+  {
+   "name": "AFP via Arab News",
+   "url": "https://www.arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
   }
  ],
  "roots": [
@@ -151,6 +159,6 @@
  },
  "update": {
   "date": "2026-12-31",
-  "text": "Iran says mines set more tankers on fire near the strait overnight on Dec 29–30. The claims are unconfirmed, and the US called similar ones false last week."
+  "text": "Iran's army now says mines hit 13 ships over two nights, a claim not independently verified. News reports say President Trump is weighing new strikes on Iran but has not decided, and oil prices rose."
  }
 }
