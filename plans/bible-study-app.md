@@ -83,6 +83,8 @@ Use the reading order, credit Finochio, and link to the plan and his cheat sheet
 
 ## Before launch
 
+**Owner’s decisions, December 31, 2026 (these replace anything below or above that says otherwise):** no Bible text in the app. Every reference opens on Bible.com in the reader's chosen version. All written content lives in one file, `unrolled/data/studyData.json`. The three views are Today, Atlas and Codex, inside one shared header. The structure comes first and the visual redesign second.
+
 **Owner’s decision, December 31, 2026:** the design gets an overhaul before the app is published or made public. The direction is still to be discussed.
 
 ## Then and now: the link to Back Channel

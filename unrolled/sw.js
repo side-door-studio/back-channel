@@ -1,6 +1,6 @@
-// Own files: network first, so updates show up at once, with a short wait. Font files: cache first. Everything opened once works offline.
-const CACHE = 'bible-1', CDN = ['fonts.googleapis.com', 'fonts.gstatic.com'], SHELL = ['./', 'index.html', 'css/app.css', 'js/vendor/maplibre-gl.css', 'js/vendor/maplibre-gl.mjs', 'js/vendor/maplibre-gl-worker.mjs', ...['main', 'util', 'store', 'data', 'visuals', 'today', 'reader', 'map'].map(x => `js/${x}.js`), ...['plans/shred', 'bible/index', 'visuals', 'then-now', 'routes/abraham', 'routes/ark', 'places', 'land', 'lakes', 'rivers'].map(x => `data/${x}.json`)];
-const STILL = /\/(data\/(bible|terrain)|js\/vendor)\//; // never changes, so the saved copy is always good
+// Own files: network first, so updates show up at once, with a short wait. Font files: cache first. Everything except the Bible.com links works offline once opened.
+const CACHE = 'bible-2', CDN = ['fonts.googleapis.com', 'fonts.gstatic.com'], SHELL = ['./', 'index.html', 'css/app.css', 'js/vendor/maplibre-gl.css', 'js/vendor/maplibre-gl.mjs', 'js/vendor/maplibre-gl-worker.mjs', ...['main', 'util', 'store', 'data', 'bible', 'visuals', 'views/today', 'views/atlas', 'views/codex'].map(x => `js/${x}.js`), ...['studyData', 'places', 'land', 'lakes', 'rivers'].map(x => `data/${x}.json`)];
+const STILL = /\/(data\/terrain|js\/vendor)\//; // never changes, so the saved copy is always good
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('bible-') && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

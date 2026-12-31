@@ -1,33 +1,39 @@
 # Open Scroll
 
-The folder and `window.unrolled` keep the working name, Unrolled. Readers never see it.
+The folder keeps the working name, `unrolled`. Readers never see it.
 Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, no framework. It sits in the Back Channel repository only until it has its own.
 
 - Preview: `python3 -m http.server 8000`
-- Check content: `python3 scripts/validate.py` (after any data change)
+- Check content: `python3 scripts/validate.py --quotes` (after any data change; `--quotes` needs internet)
 - Package: `python3 scripts/package.py` writes `dist/`, leaving out news cards that are not approved
 
 ## Files
 | Path | Purpose |
 |---|---|
-| `js/main.js` | Startup, tabs, links (`#day-3`, `#read-GEN-12`, `#map`, `#more`), and `window.unrolled` for the console |
-| `js/today.js` | The day page (before, during, after), plan list, settings |
-| `js/reader.js` | Continuous reading and the place strip |
-| `js/map.js` | Map, places, alleged locations, routes, search |
-| `js/visuals.js` | One function per kind of visual |
-| `js/store.js` | Progress on the device. The storage name must not change |
+| `index.html` | The shell: one header (Today, Atlas, Codex, version menu) and three view containers |
+| `data/studyData.json` | All written content: `plan`, `versions`, `days`, `visuals`, `routes`, `places`, `books` |
+| `data/places.json` | The other places on the map, loaded after the page. No place is in both files |
+| `data/land`, `lakes`, `rivers`, `terrain/` | Map drawing data, made by `scripts/import_map.py` |
+| `js/main.js` | Startup and view switching. Links: `#today`, `#day-3`, `#atlas`, `#codex`. `window.openScroll` for the console |
+| `js/bible.js` | Every Bible.com link and the version menu. Use `bibleLink(ref)`, never build the address elsewhere |
+| `js/data.js`, `js/store.js`, `js/util.js` | Loading and lookups, progress on the device, DOM helper |
+| `js/visuals.js` | One function per kind of chart |
+| `js/views/` | `today.js`, `atlas.js`, `codex.js`: one file per view, no content inside |
 | `js/vendor/` | MapLibre GL 6.22.0, unchanged except for its source-map line. Bundled so the map works offline |
-| `data/plans/shred.json` | All 30 readings, and the written background for each day |
-| `data/visuals.json`, `data/routes/`, `data/then-now.json` | Visuals, routes, Back Channel cards |
-| `data/bible/`, `data/places.json`, `data/terrain/`, `land`, `lakes`, `rivers` | Made by `scripts/import_*.py`. Do not edit by hand |
+
+## Rules for structure
+- No Bible text in this project. Scripture opens at `https://www.bible.com/bible/{VERSION_ID}/{BOOK}.{CHAPTER}`. Short quotations in the notes are fine.
+- Content goes in `studyData.json`, never in a view. Every view uses the shell header and `.wrap` for its width.
+- To add a version, add its Bible.com number to `versions` after opening a link to check it.
+- The storage names in `store.js` must not change, or people lose their progress.
 
 ## Rules for content
 - Context never competes with the reading: under 200 words before, one main visual, at most seven places.
-- Quotations in “curly quotes” must match the Berean Standard Bible exactly. The validator checks them against that day's reading.
+- Quotations in “curly quotes” must match the Berean Standard Bible exactly. `validate.py --quotes` checks them against that day's reading.
 - Present the main views fairly where Christians or scholars disagree. Historical claims need a source in `notes`.
 - Say how we know: named in the text, proposed, or tradition. Anything not named needs its alternative.
-- News cards (`then-now.json`) must be about the same place as the reading, not just a similar theme. If Back Channel has no story from that place, use another reliable source. They never suggest prophecy, never equate modern nations with ancient ones, never take sides. Only the owner sets `approved` to true.
+- News cards (`news` inside a day) must be about the same place as the reading, not just a similar theme. If Back Channel has no story from that place, use another reliable source. They never suggest prophecy, never equate modern nations with ancient ones, never take sides. Only the owner sets `approved` to true.
 - Do not copy Nathan Finochio's notes. Use the name "Whole Bible in 30 days" until he agrees to "Shred".
-- To add a day, fill in the same fields as days 1–7. A day without them still shows its reading and map.
+- To add a day, fill in the same fields as days 1–7. A day without them still shows its reading links and map.
 - No personal details, home folder paths or keys in any file. Build DOM with `h()`, never `innerHTML`.
 - When a file in the app shell changes name, update `SHELL` in `sw.js`.
