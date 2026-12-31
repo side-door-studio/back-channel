@@ -11,14 +11,16 @@ Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, 
 | Path | Purpose |
 |---|---|
 | `index.html` | The shell: one header (Today, Atlas, Codex, version menu) and three view containers |
-| `data/studyData.json` | All written content: `plan`, `versions`, `days`, `terms`, `visuals`, `routes`, `places`, `books` |
+| `data/studyData.json` | All written content: `plan`, `versions`, `days`, `terms`, `visuals`, `tracks`, `routes`, `modern`, `places`, `books` |
 | `data/places.json` | The other places on the map, loaded after the page. No place is in both files |
 | `data/land`, `lakes`, `rivers`, `terrain/` | Map drawing data, made by `scripts/import_map.py` |
+| `data/modern.json` | Today's borders, country names and the country each place is in, made by `scripts/import_borders.py`. Loaded only when the switch is on |
 | `js/main.js` | Startup and view switching. Links: `#today`, `#day-3`, `#atlas`, `#codex`. `window.openScroll` for the console |
 | `js/bible.js` | Every Bible.com link and the version menu. Use `bibleLink(ref)`, never build the address elsewhere |
 | `js/data.js`, `js/store.js`, `js/util.js` | Loading and lookups, progress on the device, DOM helper |
 | `js/visuals.js` | One function per kind of chart |
 | `js/terms.js` | Underlines defined words and shows the `.term-tooltip` card. Wrap written text in `rich(text, seen)` |
+| `js/pins.js` | Pins and names on the map, laid out so none overlap |
 | `img/relief.jpg` | Terrain behind the page headers, drawn by `scripts/make_relief.py` |
 | `js/views/` | `today.js`, `atlas.js`, `codex.js`: one file per view, no content inside |
 | `js/vendor/` | MapLibre GL 6.22.0, unchanged except for its source-map line. Bundled so the map works offline |
@@ -34,6 +36,12 @@ Chosen by the owner: a historical atlas at night, like Civilization VI's Civilop
 - Obsidian page, charcoal cards with a 1px gold edge, parchment text, stone secondary text. Gold means active or tappable. No bright red or royal blue.
 - Cinzel for headings, Cormorant Garamond for the day's main idea, Inter for everything else.
 - Everything clickable has a 150ms ease transition, a hover state and `scale(.98)` when pressed. Hover styles stay inside `@media(hover:hover)` so they do not stick on phones.
+
+## Atlas
+- The map opens on the day's `region` (a name and a box of west, south, east, north), not on every place at once. A button offers the rest.
+- One track shows at a time: the day's places, or a track from `tracks`, whose parts are in `routes`. Everything else stays off until a switch or a search asks for it.
+- `modern` holds one neutral note per present-day country, at most 35 words, only facts that change slowly. Disputed areas stay separate from every country and get dotted lines.
+- Pins are placed with the CSS `translate` property, because `scale` on hover would otherwise move them.
 
 ## Rules for content
 - Context never competes with the reading: under 200 words before, one main visual, at most seven places.

@@ -11,7 +11,7 @@
  ],
  "days": [
   {
-   "day": 1,
+   "day": 1, "region": {"name": "Fertile Crescent", "box": [34.9, 30.8, 46.4, 37.2]},
    "frm": "GEN.1",
    "to": "GEN.42",
    "where": "The very beginning, then one family. By tonight they are in Egypt.",
@@ -50,7 +50,7 @@
    ]
   },
   {
-   "day": 2,
+   "day": 2, "region": {"name": "Egypt and Sinai", "box": [30.9, 28.0, 35.4, 31.4]},
    "frm": "GEN.43",
    "to": "EXO.29",
    "where": "From a family in Egypt to a nation at the foot of a mountain.",
@@ -83,7 +83,7 @@
    "carry": "They are free, they are at Sinai, and they have promised to obey."
   },
   {
-   "day": 3,
+   "day": 3, "region": {"name": "Mount Sinai", "box": [33.2, 28.0, 34.8, 29.2]},
    "frm": "EXO.30",
    "to": "LEV.27",
    "where": "Israel camps at Sinai for the whole of today’s reading.",
@@ -119,7 +119,7 @@
    ]
   },
   {
-   "day": 4,
+   "day": 4, "region": {"name": "Sinai to Moab", "box": [33.7, 28.3, 36.0, 31.6]},
    "frm": "NUM.1",
    "to": "NUM.31",
    "where": "A trip that could have taken weeks turns into forty years.",
@@ -152,7 +152,7 @@
    ]
   },
   {
-   "day": 5,
+   "day": 5, "region": {"name": "Moab and the Jordan Valley", "box": [34.9, 31.0, 36.4, 32.8]},
    "frm": "NUM.32",
    "to": "DEU.32",
    "where": "Israel waits beside the Jordan. Moses has weeks to live.",
@@ -181,7 +181,7 @@
    "carry": "Moses has said everything he can. Tomorrow he climbs a mountain."
   },
   {
-   "day": 6,
+   "day": 6, "region": {"name": "The hills of Canaan", "box": [35.0, 31.65, 35.8, 33.1]},
    "frm": "DEU.33",
    "to": "JDG.9",
    "where": "Over the Jordan at last, then the first signs of trouble.",
@@ -213,7 +213,7 @@
    "carry": "Everyone has land. Almost no one remembers why."
   },
   {
-   "day": 7,
+   "day": 7, "region": {"name": "Judah and the Philistine coast", "box": [34.55, 31.55, 35.45, 32.15]},
    "frm": "JDG.10",
    "to": "1SA.22",
    "where": "The judges fall apart, and Israel asks for a king.",
@@ -249,7 +249,7 @@
    ]
   },
   {
-   "day": 8,
+   "day": 8, "region": {"name": "Judah", "box": [34.6, 31.25, 36.1, 32.2]},
    "frm": "1SA.23",
    "to": "1KI.1",
    "places": ["a15257a", "a85151a", "ae686c9", "a6046fa", "a18873f", "ad9df93", "a053f15"],
@@ -260,7 +260,7 @@
    ]
   },
   {
-   "day": 9,
+   "day": 9, "region": {"name": "Israel and Judah", "box": [34.6, 30.6, 36.5, 33.6]},
    "frm": "1KI.2",
    "to": "2KI.8",
    "places": ["a15257a", "a041bb3", "a159fa4", "af301ca", "aa0b1d6", "a64f355", "a2735ff"],
@@ -270,7 +270,7 @@
    ]
   },
   {
-   "day": 10,
+   "day": 10, "region": {"name": "Israel, Judah and Assyria", "box": [34.8, 31.2, 45.0, 36.8]},
    "frm": "2KI.9",
    "to": "1CH.20",
    "places": ["a15257a", "a3d1321", "a041bb3", "a217d18", "a159fa4", "a6046fa", "af301ca"],
@@ -280,7 +280,7 @@
    ]
   },
   {
-   "day": 11,
+   "day": 11, "region": {"name": "Judah and its neighbors", "box": [34.8, 30.6, 36.4, 33.6]},
    "frm": "1CH.21",
    "to": "2CH.33",
    "places": ["a15257a", "a84f426", "a3d1321", "af301ca", "a159fa4", "a2735ff", "a2fe63c"],
@@ -290,7 +290,7 @@
    ]
   },
   {
-   "day": 12,
+   "day": 12, "region": {"name": "Babylon and Persia", "box": [43.5, 31.0, 49.0, 35.3]},
    "frm": "2CH.34",
    "to": "JOB.5",
    "places": ["a15257a", "ab9696f", "a033b84", "a217d18", "a88310a", "a8394b8", "addc3e7"],
@@ -303,7 +303,7 @@
    ]
   },
   {
-   "day": 13,
+   "day": 13, "region": {"name": "Jerusalem and the Jordan", "box": [34.9, 31.4, 35.9, 32.1]},
    "frm": "JOB.6",
    "to": "PSA.18",
    "places": ["af20c46", "ac6b210", "a104820", "ab45bd3", "ae686c9", "a81ab85", "acd48d6"],
@@ -313,7 +313,7 @@
    ]
   },
   {
-   "day": 14,
+   "day": 14, "region": {"name": "Jerusalem to Lebanon", "box": [34.8, 31.2, 36.2, 33.8]},
    "frm": "PSA.19",
    "to": "PSA.78",
    "places": ["af20c46", "af301ca", "abd9596", "a730058", "a2735ff", "a15257a", "aa7a40a"],
@@ -322,7 +322,7 @@
    ]
   },
   {
-   "day": 15,
+   "day": 15, "region": {"name": "Jerusalem and Edom", "box": [34.7, 30.5, 36.0, 32.9]},
    "frm": "PSA.79",
    "to": "PSA.147",
    "places": ["a15257a", "af20c46", "af301ca", "a3d18b2", "a581f0c", "a217d18", "a2735ff"],
@@ -331,7 +331,7 @@
    ]
   },
   {
-   "day": 16,
+   "day": 16, "region": {"name": "Jerusalem", "box": [34.95, 31.55, 35.5, 32.0]},
    "frm": "PSA.148",
    "to": "ECC.12",
    "places": ["a15257a", "af301ca", "af20c46"],
@@ -342,7 +342,7 @@
    ]
   },
   {
-   "day": 17,
+   "day": 17, "region": {"name": "Judah and its neighbors", "box": [34.8, 31.0, 36.0, 33.7]},
    "frm": "SNG.1",
    "to": "ISA.34",
    "places": ["a15257a", "af301ca", "a3d1321", "af20c46", "aa0b1d6", "a217d18", "a730058"],
@@ -352,7 +352,7 @@
    ]
   },
   {
-   "day": 18,
+   "day": 18, "region": {"name": "Judah to Babylon", "box": [34.8, 31.0, 46.3, 36.7]},
    "frm": "ISA.35",
    "to": "JER.3",
    "places": ["a15257a", "a3d1321", "af20c46", "af301ca", "a217d18", "a32a4f8", "a730058"],
@@ -362,7 +362,7 @@
    ]
   },
   {
-   "day": 19,
+   "day": 19, "region": {"name": "Jerusalem", "box": [35.05, 31.65, 35.45, 31.9]},
    "frm": "JER.4",
    "to": "JER.36",
    "places": ["a15257a", "a217d18", "af301ca", "a32a4f8", "af20c46", "ad81b79", "ab34789"],
@@ -371,7 +371,7 @@
    ]
   },
   {
-   "day": 20,
+   "day": 20, "region": {"name": "Judah to Babylon", "box": [34.8, 30.8, 46.3, 34.5]},
    "frm": "JER.37",
    "to": "EZK.12",
    "places": ["a217d18", "a15257a", "af301ca", "aa0b1d6", "a32a4f8", "af20c46", "a2735ff"],
@@ -382,7 +382,7 @@
    ]
   },
   {
-   "day": 21,
+   "day": 21, "region": {"name": "Judah and its neighbors", "box": [34.8, 31.0, 36.2, 33.5]},
    "frm": "EZK.13",
    "to": "EZK.47",
    "places": ["af301ca", "a15257a", "a217d18", "a160272", "a041bb3", "a0aa664", "a6046fa"],
@@ -391,7 +391,7 @@
    ]
   },
   {
-   "day": 22,
+   "day": 22, "region": {"name": "Judah to Babylon", "box": [34.8, 31.0, 46.3, 36.7]},
    "frm": "EZK.48",
    "to": "AMO.9",
    "places": ["af301ca", "a15257a", "a217d18", "a041bb3", "a1c0469", "a3d1321", "a32a4f8"],
@@ -404,7 +404,7 @@
    ]
   },
   {
-   "day": 23,
+   "day": 23, "region": {"name": "Jerusalem to Nineveh", "box": [34.8, 31.0, 43.6, 36.8]},
    "frm": "OBA.1",
    "to": "MAL.4",
    "places": ["a15257a", "a70fd5d", "af20c46", "af301ca", "a3d1321", "a2735ff", "abd9596"],
@@ -421,7 +421,7 @@
    ]
   },
   {
-   "day": 24,
+   "day": 24, "region": {"name": "Galilee and Judea", "box": [34.9, 31.6, 35.9, 33.1]},
    "frm": "MAT.1",
    "to": "MRK.5",
    "places": ["a9cf1e8", "a15257a", "a149f13", "ae686c9", "af5884f", "a112427", "af2161c"],
@@ -431,7 +431,7 @@
    ]
   },
   {
-   "day": 25,
+   "day": 25, "region": {"name": "Galilee and the coast", "box": [34.9, 31.6, 35.9, 33.7]},
    "frm": "MRK.6",
    "to": "LUK.15",
    "places": ["a15257a", "a9cf1e8", "a149f13", "af5884f", "af2161c", "a98e4d7", "a160272"],
@@ -441,7 +441,7 @@
    ]
   },
   {
-   "day": 26,
+   "day": 26, "region": {"name": "Jerusalem", "box": [35.12, 31.68, 35.38, 31.86]},
    "frm": "LUK.16",
    "to": "ACT.2",
    "places": ["a15257a", "a9cf1e8", "a149f13", "af5884f", "a4f35bc", "af2161c", "ac2c4c5"],
@@ -452,7 +452,7 @@
    ]
   },
   {
-   "day": 27,
+   "day": 27, "region": {"name": "Jerusalem to Ephesus", "box": [27.0, 31.6, 36.6, 38.4]},
    "frm": "ACT.3",
    "to": "ROM.8",
    "places": ["a15257a", "a58735e", "ae41ab4", "a69c1d4", "af301ca", "a197f19", "a5feb15"],
@@ -462,7 +462,7 @@
    ]
   },
   {
-   "day": 28,
+   "day": 28, "region": {"name": "Greece and Asia Minor", "box": [22.0, 37.2, 29.0, 41.3]},
    "frm": "ROM.9",
    "to": "EPH.6",
    "places": ["a15257a", "a69e1b8", "aef4242", "a6f437a", "a197f19", "a5feb15", "a149f13"],
@@ -475,7 +475,7 @@
    ]
   },
   {
-   "day": 29,
+   "day": 29, "region": {"name": "Greece and Asia Minor", "box": [22.0, 37.2, 29.4, 41.3]},
    "frm": "PHP.1",
    "to": "1PE.2",
    "places": ["af301ca", "ab60a74", "a69e1b8", "a83fb1e", "a9acaaf", "afa9d8e", "a5feb15"],
@@ -494,7 +494,7 @@
    ]
   },
   {
-   "day": 30,
+   "day": 30, "region": {"name": "Asia Minor", "box": [26.8, 37.6, 29.3, 39.2]},
    "frm": "1PE.3",
    "to": "REV.22",
    "places": ["a3f0756", "a15257a", "a0aa664", "aab4a5f", "a94b661", "a197f19", "af301ca"],
@@ -579,28 +579,167 @@
   "tribes": {"type": "tribes", "title": "Who settled where", "west": ["Asher", "Naphtali", "Zebulun", "Issachar", "Manasseh, west half", "Ephraim", "Dan, then moved north", "Benjamin", "Judah", "Simeon, inside Judah"], "east": ["Manasseh, east half", "Gad", "Reuben"], "note": "A rough sketch, north at the top. Levi has forty-eight cities spread among the others. Joseph’s share went to his two sons, Ephraim and Manasseh."},
   "judges": {"type": "bars", "title": "Years of trouble, years of rest", "cols": ["Trouble", "Rest"], "rows": [["Othniel", 8, 40, "JDG.3.8"], ["Ehud", 18, 80, "JDG.3.14"], ["Deborah", 20, 40, "JDG.4.3"], ["Gideon", 7, 40, "JDG.6.1"], ["Jephthah", 18, 0, "JDG.10.8"], ["Samson", 40, 0, "JDG.13.1"]], "note": "After Gideon, Judges never again says the land had rest. The six and twenty years Jephthah and Samson led are not called rest."}
  },
+ "tracks": [
+  {"id": "abraham", "title": "Abraham’s Route", "color": "#F0D98C", "routes": ["abraham"]},
+  {"id": "ark", "title": "Path of the Ark", "color": "#D9905A", "routes": ["ark-out", "ark", "ark-home"]},
+  {"id": "paul", "title": "Paul’s Journeys", "color": "#8FBBC9", "routes": ["paul-1", "paul-2", "paul-3", "paul-4"]}
+ ],
+ "modern": {
+  "Iraq": {"capital": "Baghdad", "text": "The land between the Tigris and Euphrates rivers. The ruins of Ur, Babylon and Nineveh are all here."},
+  "Turkey": {"capital": "Ankara", "text": "Its west coast held many of the first churches. Haran is in the southeast, near Syria."},
+  "Egypt": {"capital": "Cairo", "text": "Most people live beside the Nile, as they did in Bible times. The Sinai Peninsula is also part of Egypt."},
+  "Israel": {"capital": "Jerusalem, though most countries keep their embassies in Tel Aviv", "text": "Founded in 1948. It holds much of the land of the Bible, including Galilee and the coast."},
+  "West Bank": {"capital": "", "text": "Home to most of the Bible’s hill towns. Israel has occupied it since 1967, and Palestinians govern parts of it and seek a state here."},
+  "Jerusalem": {"capital": "", "text": "Israel governs the whole city and calls it its capital. Palestinians want the east as their capital. Most countries say its status is still to be settled."},
+  "Gaza": {"capital": "", "text": "A narrow coastal strip, home to about two million Palestinians. The war that began in 2023 has destroyed much of it."},
+  "Golan Heights": {"capital": "", "text": "High ground captured by Israel from Syria in 1967. Israel claims it as its own, but most countries see it as Syrian."},
+  "Jordan": {"capital": "Amman", "text": "A kingdom east of the Jordan River. Ancient Ammon, Moab and Edom were all here."},
+  "Syria": {"capital": "Damascus", "text": "Damascus is one of the oldest cities still lived in. A long civil war ended the Assad family’s rule in 2024."},
+  "Lebanon": {"capital": "Beirut", "text": "A small, mountainous country on the coast. The ancient ports of Tyre and Sidon are still towns here."},
+  "Iran": {"capital": "Tehran", "text": "The heartland of the Persian Empire. The ruins of Susa, where the story of Esther is set, are in the southwest."},
+  "Cyprus": {"capital": "Nicosia", "text": "An island divided since 1974. The north is run by a separate government that only Turkey recognizes."},
+  "Greece": {"capital": "Athens", "text": "Paul wrote to churches in Corinth, Philippi and Thessalonica. All three sites are in Greece."},
+  "Italy": {"capital": "Rome", "text": "Rome was the capital of the empire that ruled Judea in the time of Jesus and Paul."},
+  "Malta": {"capital": "Valletta", "text": "A small island country south of Sicily. Its people still remember Paul’s shipwreck with a yearly feast."},
+  "Saudi Arabia": {"capital": "Riyadh", "text": "It covers most of the Arabian Peninsula. Ancient trade roads carried incense across it."},
+  "Yemen": {"capital": "Sanaa", "text": "Many scholars link it with ancient Sheba. A civil war that began in 2014 has divided the country."},
+  "Sudan": {"capital": "Khartoum", "text": "Home of ancient Cush, which many Bibles call Ethiopia. It has pyramids of its own."},
+  "North Macedonia": {"capital": "Skopje", "text": "Part of the wider region once called Macedonia. The cities Paul visited are across the border in Greece."},
+  "Libya": {"capital": "Tripoli", "text": "The ancient city of Cyrene was here. Simon, who carried Jesus’ cross, came from there."},
+  "Croatia": {"capital": "Zagreb", "text": "Its coast was part of the Roman region of Illyricum, which Paul mentions in Romans."},
+  "Armenia": {"capital": "Yerevan", "text": "Mount Ararat can be seen from its capital, though the mountain itself is in Turkey."},
+  "Crimea": {"capital": "", "text": "A peninsula on the Black Sea. Russia seized it from Ukraine in 2014, and most countries still see it as Ukrainian."}
+ },
  "routes": {
-  "abraham": {"title": "Abraham’s journey", "intro": "From a city in the east to a burial cave in Hebron. The stops are named in Genesis. The roads between them are our best guess.", "stops": [
-   {"place": "a6cf75c", "ref": "GEN.11.31", "label": "proposed", "text": "His father Terah leaves Ur with the family.", "alt": "Urfa, in Turkey, is the other main candidate."},
-   {"place": "a6d9af3", "ref": "GEN.11.31", "label": "named", "text": "They stop here and settle. Later God tells Abram to go."},
-   {"place": "adf74d4", "ref": "GEN.12.6", "label": "named", "text": "First stop in Canaan. God promises him this land."},
-   {"place": "a64f355", "ref": "GEN.12.8", "label": "named", "text": "He camps between Bethel and Ai and builds an altar."},
-   {"place": "af301ca", "ref": "GEN.12.10", "label": "named", "text": "A famine drives him south. The exact place is not given."},
-   {"place": "a85151a", "ref": "GEN.13.18", "label": "named", "text": "Back in Canaan, he settles by the oaks of Mamre."},
-   {"place": "a3f5814", "ref": "GEN.20.1", "label": "proposed", "text": "He stays among a foreign king’s people.", "alt": "The site of Gerar is likely, not certain."},
-   {"place": "a075d61", "ref": "GEN.21.33", "label": "named", "text": "He makes a treaty over a well and plants a tree.", "alt": "The town is well known. Which nearby site held Abraham’s well is less clear."},
-   {"place": "adaf385", "ref": "GEN.22.2", "label": "tradition", "text": "He is asked to offer Isaac, and is stopped.", "alt": "2 Chronicles 3:1 puts Mount Moriah in Jerusalem. Samaritan tradition says Mount Gerizim."},
-   {"place": "a85151a", "ref": "GEN.23.19", "label": "named", "text": "He buys a cave to bury Sarah. It is the first piece of the land he owns."}
-  ]},
-  "ark": {"title": "The ark is captured", "intro": "Part one of the ark tracker: seven months in enemy hands, from 1 Samuel 4–7.", "stops": [
-   {"place": "aa4680a", "ref": "1SA.4.4", "label": "named", "text": "The ark is carried out of the tent to the battlefield."},
-   {"place": "abfdefc", "ref": "1SA.4.1", "label": "proposed", "text": "Israel is defeated and the ark is taken.", "alt": "This site is likely, but not certain."},
-   {"place": "a30c937", "ref": "1SA.5.1", "label": "named", "text": "It is set beside the idol Dagon, which falls on its face."},
-   {"place": "a18873f", "ref": "1SA.5.8", "label": "named", "text": "Moved here, and the people fall ill."},
-   {"place": "a3fc47a", "ref": "1SA.5.10", "label": "named", "text": "Ekron does not want it either."},
-   {"place": "a3b5b53", "ref": "1SA.6.12", "label": "named", "text": "Two cows pull it home on a new cart."},
-   {"place": "a9bba61", "ref": "1SA.7.1", "label": "named", "text": "It stays in Abinadab’s house for twenty years."}
-  ]}
+  "abraham": {
+   "title": "Abraham’s journey",
+   "intro": "From a city in the east to a burial cave in Hebron. The stops are named in Genesis. The roads between them are our best guess.",
+   "stops": [
+    {"place": "a6cf75c", "ref": "GEN.11.31", "label": "proposed", "text": "His father Terah leaves Ur with the family.", "alt": "Urfa, in Turkey, is the other main candidate."},
+    {"place": "a6d9af3", "ref": "GEN.11.31", "label": "named", "text": "They stop here and settle. Later God tells Abram to go."},
+    {"place": "adf74d4", "ref": "GEN.12.6", "label": "named", "text": "First stop in Canaan. God promises him this land."},
+    {"place": "a64f355", "ref": "GEN.12.8", "label": "named", "text": "He camps between Bethel and Ai and builds an altar."},
+    {"place": "af301ca", "ref": "GEN.12.10", "label": "named", "text": "A famine drives him south. The exact place is not given."},
+    {"place": "a85151a", "ref": "GEN.13.18", "label": "named", "text": "Back in Canaan, he settles by the oaks of Mamre."},
+    {"place": "a3f5814", "ref": "GEN.20.1", "label": "proposed", "text": "He stays among a foreign king’s people.", "alt": "The site of Gerar is likely, not certain."},
+    {"place": "a075d61", "ref": "GEN.21.33", "label": "named", "text": "He makes a treaty over a well and plants a tree.", "alt": "The town is well known. Which nearby site held Abraham’s well is less clear."},
+    {"place": "adaf385", "ref": "GEN.22.2", "label": "tradition", "text": "He is asked to offer Isaac, and is stopped.", "alt": "2 Chronicles 3:1 puts Mount Moriah in Jerusalem. Samaritan tradition says Mount Gerizim."},
+    {"place": "a85151a", "ref": "GEN.23.19", "label": "named", "text": "He buys a cave to bury Sarah. It is the first piece of the land he owns."}
+   ],
+   "part": "Abraham"
+  },
+  "ark": {
+   "title": "The ark is captured",
+   "intro": "Part two: seven months in enemy hands, from 1 Samuel 4–7.",
+   "stops": [
+    {"place": "aa4680a", "ref": "1SA.4.4", "label": "named", "text": "The ark is carried out of the tent to the battlefield."},
+    {"place": "abfdefc", "ref": "1SA.4.1", "label": "proposed", "text": "Israel is defeated and the ark is taken.", "alt": "This site is likely, but not certain."},
+    {"place": "a30c937", "ref": "1SA.5.1", "label": "named", "text": "It is set beside the idol Dagon, which falls on its face."},
+    {"place": "a18873f", "ref": "1SA.5.8", "label": "named", "text": "Moved here, and the people fall ill."},
+    {"place": "a3fc47a", "ref": "1SA.5.10", "label": "named", "text": "Ekron does not want it either."},
+    {"place": "a3b5b53", "ref": "1SA.6.12", "label": "named", "text": "Two cows pull it home on a new cart."},
+    {"place": "a9bba61", "ref": "1SA.7.1", "label": "named", "text": "It stays in Abinadab’s house for twenty years."}
+   ],
+   "part": "Captured"
+  },
+  "ark-out": {
+   "title": "From Sinai to Shiloh",
+   "part": "Sinai to Shiloh",
+   "intro": "Part one: the ark is built in the desert and carried into Canaan.",
+   "stops": [
+    {"place": "abfba2a", "ref": "EXO.37.1", "label": "proposed", "text": "Bezalel builds the ark here, at Israel’s camp by the mountain.", "alt": "The mountain’s location is debated. Jebel Musa is the traditional site."},
+    {"place": "ac2cef0", "ref": "NUM.14.44", "label": "named", "text": "Israel attacks without God’s blessing. The ark stays in camp, and they lose."},
+    {"place": "ae686c9", "ref": "JOS.3.17", "label": "named", "text": "The priests stand in the riverbed with the ark while Israel crosses."},
+    {"place": "a231f80", "ref": "JOS.6.6", "label": "named", "text": "The ark is carried around the city for seven days."},
+    {"place": "aa5cc66", "ref": "JOS.8.33", "label": "named", "text": "Israel stands on both sides of the ark to hear the law read."},
+    {"place": "a64f355", "ref": "JDG.20.27", "label": "named", "text": "Israel comes here to ask God for guidance during a civil war."},
+    {"place": "aa4680a", "ref": "1SA.3.3", "label": "named", "text": "The ark rests in God’s tent, where the boy Samuel sleeps nearby."}
+   ]
+  },
+  "ark-home": {
+   "title": "To Jerusalem",
+   "part": "To Jerusalem",
+   "intro": "Part three: David brings the ark to Jerusalem, and then it drops out of the story.",
+   "stops": [
+    {"place": "a9bba61", "ref": "2SA.6.3", "label": "named", "text": "David sets out to fetch the ark. Uzzah touches it and dies on the way."},
+    {"place": "a84f426", "ref": "2SA.6.12", "label": "named", "text": "After three months in the house of Obed-edom, it enters the city as David dances."},
+    {"place": "a15257a", "ref": "1KI.8.6", "label": "named", "text": "Solomon’s priests place it in the new temple. Babylon later destroys the temple, and the Bible never says what became of the ark.", "alt": "Ethiopian tradition says it is in the town of Aksum. That has not been confirmed."}
+   ]
+  },
+  "paul-1": {
+   "title": "Paul’s first journey",
+   "part": "First",
+   "intro": "Paul and Barnabas travel through Cyprus and what is now southern Turkey, in Acts 13–14.",
+   "stops": [
+    {"place": "ae41ab4", "ref": "ACT.13.3", "label": "named", "text": "The church here sends out Paul and Barnabas."},
+    {"place": "a6d306d", "ref": "ACT.13.4", "label": "named", "text": "They sail from this port."},
+    {"place": "afa863b", "ref": "ACT.13.5", "label": "named", "text": "They speak in the synagogues."},
+    {"place": "a314765", "ref": "ACT.13.6", "label": "named", "text": "The Roman governor believes."},
+    {"place": "aff04b8", "ref": "ACT.13.13", "label": "named", "text": "John Mark leaves them and goes home."},
+    {"place": "a6c704a", "ref": "ACT.13.14", "label": "named", "text": "Paul preaches in the synagogue, then turns to those who are not Jewish."},
+    {"place": "ae425aa", "ref": "ACT.14.1", "label": "named", "text": "Many believe, but a plot forces them out."},
+    {"place": "af0719d", "ref": "ACT.14.8", "label": "named", "text": "Paul heals a man who has never walked. Later a crowd stones Paul and leaves him for dead."},
+    {"place": "aa401a9", "ref": "ACT.14.20", "label": "proposed", "text": "They make many disciples, then go back through the same towns.", "alt": "This site is likely, but not certain."},
+    {"place": "ac744c1", "ref": "ACT.14.25", "label": "named", "text": "They board a ship for home."},
+    {"place": "ae41ab4", "ref": "ACT.14.26", "label": "named", "text": "They return and tell the church everything."}
+   ]
+  },
+  "paul-2": {
+   "title": "Paul’s second journey",
+   "part": "Second",
+   "intro": "Paul and Silas cross into what is now Greece, in Acts 15–18.",
+   "stops": [
+    {"place": "ae41ab4", "ref": "ACT.15.40", "label": "named", "text": "Paul sets out again, this time with Silas."},
+    {"place": "aa401a9", "ref": "ACT.16.1", "label": "proposed", "text": "He revisits the churches he started.", "alt": "This site is likely, but not certain."},
+    {"place": "af0719d", "ref": "ACT.16.1", "label": "named", "text": "Timothy joins them."},
+    {"place": "a91c509", "ref": "ACT.16.8", "label": "named", "text": "In a vision, a man from Macedonia asks for help."},
+    {"place": "a6a7150", "ref": "ACT.16.11", "label": "named", "text": "They land in Macedonia."},
+    {"place": "a49e1d0", "ref": "ACT.16.12", "label": "named", "text": "Lydia believes. Paul and Silas are jailed, and an earthquake opens the doors."},
+    {"place": "afa9d8e", "ref": "ACT.17.1", "label": "named", "text": "Some believe, and a mob forms."},
+    {"place": "a62fe31", "ref": "ACT.17.10", "label": "named", "text": "People here check Paul’s message against the Scriptures every day."},
+    {"place": "a1fe6e7", "ref": "ACT.17.15", "label": "named", "text": "Paul speaks to the thinkers of the city about an unknown god."},
+    {"place": "a6f437a", "ref": "ACT.18.1", "label": "named", "text": "He stays a year and a half and works as a tentmaker."},
+    {"place": "a5feb15", "ref": "ACT.18.19", "label": "named", "text": "A short visit. He promises to return if God wills."},
+    {"place": "a58735e", "ref": "ACT.18.22", "label": "named", "text": "He lands here and greets the church."},
+    {"place": "ae41ab4", "ref": "ACT.18.22", "label": "named", "text": "Home again."}
+   ]
+  },
+  "paul-3": {
+   "title": "Paul’s third journey",
+   "part": "Third",
+   "intro": "A long stay in Ephesus, then a farewell trip to Jerusalem, in Acts 18–21.",
+   "stops": [
+    {"place": "ae41ab4", "ref": "ACT.18.23", "label": "named", "text": "He sets out through Galatia and Phrygia."},
+    {"place": "a5feb15", "ref": "ACT.19.10", "label": "named", "text": "He teaches here for two years, until silversmiths start a riot."},
+    {"place": "a6f437a", "ref": "ACT.20.3", "label": "proposed", "text": "He spends three months in Greece.", "alt": "Acts says only Greece. Corinth is the usual reading, because Paul seems to have written Romans there."},
+    {"place": "a49e1d0", "ref": "ACT.20.6", "label": "named", "text": "He sails from here after Passover week."},
+    {"place": "a91c509", "ref": "ACT.20.9", "label": "named", "text": "Eutychus falls asleep, drops from a window and is brought back to life."},
+    {"place": "a0a2ca7", "ref": "ACT.20.13", "label": "named", "text": "Paul walks here and meets the ship."},
+    {"place": "a55027d", "ref": "ACT.20.17", "label": "named", "text": "He says goodbye to the leaders from Ephesus."},
+    {"place": "ade301b", "ref": "ACT.21.1", "label": "named", "text": "He changes ships."},
+    {"place": "a160272", "ref": "ACT.21.3", "label": "named", "text": "Believers urge him not to go to Jerusalem."},
+    {"place": "abc2af0", "ref": "ACT.21.7", "label": "named", "text": "A one-day stop."},
+    {"place": "a58735e", "ref": "ACT.21.8", "label": "named", "text": "He stays with Philip. A prophet warns that he will be arrested."},
+    {"place": "a15257a", "ref": "ACT.21.17", "label": "named", "text": "He arrives, and is soon arrested in the temple."}
+   ]
+  },
+  "paul-4": {
+   "title": "Paul’s voyage to Rome",
+   "part": "To Rome",
+   "intro": "Paul sails to Rome as a prisoner and is shipwrecked on the way, in Acts 27–28.",
+   "stops": [
+    {"place": "a58735e", "ref": "ACT.25.11", "label": "named", "text": "After two years in prison, Paul appeals to the emperor."},
+    {"place": "a98e4d7", "ref": "ACT.27.3", "label": "named", "text": "He is allowed to visit friends."},
+    {"place": "aa4b3e2", "ref": "ACT.27.5", "label": "named", "text": "They change to a grain ship from Egypt."},
+    {"place": "aae626a", "ref": "ACT.27.8", "label": "named", "text": "Paul warns them not to sail on. They do."},
+    {"place": "aca2b0a", "ref": "ACT.27.16", "label": "named", "text": "A storm drives them past this small island."},
+    {"place": "a57835d", "ref": "ACT.28.1", "label": "named", "text": "The ship is wrecked, and everyone reaches land.", "alt": "A few writers suggest other islands. Malta is the usual view."},
+    {"place": "a1e3697", "ref": "ACT.28.12", "label": "named", "text": "Three days in port."},
+    {"place": "a63bb26", "ref": "ACT.28.13", "label": "named", "text": "They wait a day for the south wind."},
+    {"place": "a4488e9", "ref": "ACT.28.13", "label": "named", "text": "They land, and believers take them in for a week."},
+    {"place": "afc8e7a", "ref": "ACT.28.16", "label": "named", "text": "Paul lives under guard and keeps teaching. Acts ends here."}
+   ]
+  }
  },
  "places": [
   {"id": "aef4242", "name": "Achaia", "names": ["Achaia", "Greece"], "type": "region", "sites": [["Achaia", 22.54, 38.72, 100]], "verses": ["ACT 18:12", "ACT 18:27", "ACT 19:21", "ROM 15:26", "1CO 16:15", "2CO 1:1", "2CO 9:2", "2CO 11:10", "1TH 1:7", "1TH 1:8"]},
@@ -699,7 +838,33 @@
   {"id": "a160272", "name": "Tyre", "names": ["Tyre", "Tyrus", "Tyrians", "Tyrian", "Zemer"], "type": "settlement", "sites": [["Tyre", 35.1961, 33.2708, 100]], "verses": ["JOS 19:29", "2SA 5:11", "2SA 24:7", "1KI 5:1", "1KI 7:13", "1KI 7:14", "1KI 9:11", "1KI 9:12", "1CH 14:1", "1CH 22:4", "2CH 2:3", "2CH 2:11", "2CH 2:14", "EZR 3:7", "NEH 13:16", "PSA 45:12", "PSA 83:7", "PSA 87:4", "ISA 23:1", "ISA 23:3", "ISA 23:4", "ISA 23:5", "ISA 23:8", "ISA 23:10", "ISA 23:15", "ISA 23:17", "JER 25:22", "JER 27:3", "JER 47:4", "EZK 26:2", "EZK 26:3", "EZK 26:4", "EZK 26:5", "EZK 26:7", "EZK 26:15", "EZK 26:19", "EZK 27:2", "EZK 27:3", "EZK 27:8", "EZK 27:32", "EZK 28:2", "EZK 28:12", "EZK 29:18", "EZK 29:20", "HOS 9:13", "JOL 3:4", "AMO 1:9", "AMO 1:10", "ZEC 9:2", "ZEC 9:3", "ZEC 9:4", "ZEC 9:5", "MAT 11:21", "MAT 11:22", "MAT 15:21", "MRK 3:8", "MRK 7:24", "MRK 7:31", "LUK 6:17", "LUK 10:13", "LUK 10:14", "ACT 12:20", "ACT 21:3", "ACT 21:7"]},
   {"id": "a6cf75c", "name": "Ur", "names": ["Ur"], "type": "region", "sites": [["Same place as Ur", 46.1044, 30.9622, 70], ["Urfa", 38.7844, 37.1478, 5], ["Same place as Ura", 40.226, 40.2546, 2], ["Urartu", 44.3004, 39.7028, 1]], "verses": ["GEN 11:28", "GEN 11:31", "GEN 15:7", "NEH 9:7"]},
   {"id": "ab183f8", "name": "Valley of Elah", "names": ["Valley of Elah", "valley of Elah"], "type": "valley", "sites": [["Valley of Elah", 34.998, 31.6754, 100]], "verses": ["1SA 17:2", "1SA 17:19", "1SA 21:9"]},
-  {"id": "af20c46", "name": "Zion", "names": ["Zion", "Jerusalem", "Mount Zion", "Israel", "Sion"], "type": "settlement", "sites": [["Same place as Jerusalem", 35.2342, 31.7767, 100]], "verses": ["2SA 5:7", "1KI 8:1", "2KI 19:21", "1CH 11:5", "2CH 5:2", "PSA 2:6", "PSA 9:11", "PSA 9:14", "PSA 14:7", "PSA 20:2", "PSA 48:12", "PSA 50:2", "PSA 51:18", "PSA 53:6", "PSA 65:1", "PSA 69:35", "PSA 76:2", "PSA 84:5", "PSA 84:7", "PSA 87:2", "PSA 87:5", "PSA 97:8", "PSA 99:2", "PSA 102:13", "PSA 102:16", "PSA 102:21", "PSA 110:2", "PSA 126:1", "PSA 128:5", "PSA 129:5", "PSA 132:13", "PSA 133:3", "PSA 134:3", "PSA 135:21", "PSA 137:1", "PSA 137:3", "PSA 146:10", "PSA 147:12", "PSA 149:2", "SNG 3:11", "ISA 1:8", "ISA 1:27", "ISA 2:3", "ISA 3:16", "ISA 3:17", "ISA 3:26", "ISA 4:3", "ISA 4:4", "ISA 10:24", "ISA 10:32", "ISA 12:6", "ISA 14:32", "ISA 16:1", "ISA 28:16", "ISA 30:19", "ISA 31:9", "ISA 33:5", "ISA 33:6", "ISA 33:14", "ISA 33:20", "ISA 33:24", "ISA 34:8", "ISA 35:10", "ISA 37:22", "ISA 40:9", "ISA 41:27", "ISA 46:13", "ISA 49:14", "ISA 51:3", "ISA 51:11", "ISA 51:16", "ISA 52:1", "ISA 52:2", "ISA 52:7", "ISA 52:8", "ISA 59:20", "ISA 60:14", "ISA 61:3", "ISA 62:1", "ISA 62:11", "ISA 64:10", "ISA 66:8", "JER 3:14", "JER 4:6", "JER 4:30", "JER 4:31", "JER 6:2", "JER 6:23", "JER 8:19", "JER 9:19", "JER 14:19", "JER 26:18", "JER 30:12", "JER 30:17", "JER 31:6", "JER 31:12", "JER 50:5", "JER 50:28", "JER 51:10", "JER 51:24", "JER 51:35", "LAM 1:4", "LAM 1:6", "LAM 1:17", "LAM 2:1", "LAM 2:4", "LAM 2:6", "LAM 2:8", "LAM 2:9", "LAM 2:10", "LAM 2:13", "LAM 2:18", "LAM 4:2", "LAM 4:11", "LAM 4:22", "LAM 5:11", "JOL 2:1", "JOL 2:15", "JOL 2:23", "JOL 3:16", "JOL 3:17", "JOL 3:21", "AMO 1:2", "AMO 6:1", "MIC 1:13", "MIC 3:10", "MIC 3:12", "MIC 4:2", "MIC 4:8", "MIC 4:10", "MIC 4:11", "MIC 4:13", "ZEP 3:14", "ZEP 3:16", "ZEP 3:18", "ZEC 1:14", "ZEC 1:17", "ZEC 2:7", "ZEC 2:10", "ZEC 8:2", "ZEC 8:3", "ZEC 9:9", "ZEC 9:13", "MAT 21:5", "JHN 12:15", "ROM 9:33", "ROM 11:26", "1PE 2:6"]}
+  {"id": "af20c46", "name": "Zion", "names": ["Zion", "Jerusalem", "Mount Zion", "Israel", "Sion"], "type": "settlement", "sites": [["Same place as Jerusalem", 35.2342, 31.7767, 100]], "verses": ["2SA 5:7", "1KI 8:1", "2KI 19:21", "1CH 11:5", "2CH 5:2", "PSA 2:6", "PSA 9:11", "PSA 9:14", "PSA 14:7", "PSA 20:2", "PSA 48:12", "PSA 50:2", "PSA 51:18", "PSA 53:6", "PSA 65:1", "PSA 69:35", "PSA 76:2", "PSA 84:5", "PSA 84:7", "PSA 87:2", "PSA 87:5", "PSA 97:8", "PSA 99:2", "PSA 102:13", "PSA 102:16", "PSA 102:21", "PSA 110:2", "PSA 126:1", "PSA 128:5", "PSA 129:5", "PSA 132:13", "PSA 133:3", "PSA 134:3", "PSA 135:21", "PSA 137:1", "PSA 137:3", "PSA 146:10", "PSA 147:12", "PSA 149:2", "SNG 3:11", "ISA 1:8", "ISA 1:27", "ISA 2:3", "ISA 3:16", "ISA 3:17", "ISA 3:26", "ISA 4:3", "ISA 4:4", "ISA 10:24", "ISA 10:32", "ISA 12:6", "ISA 14:32", "ISA 16:1", "ISA 28:16", "ISA 30:19", "ISA 31:9", "ISA 33:5", "ISA 33:6", "ISA 33:14", "ISA 33:20", "ISA 33:24", "ISA 34:8", "ISA 35:10", "ISA 37:22", "ISA 40:9", "ISA 41:27", "ISA 46:13", "ISA 49:14", "ISA 51:3", "ISA 51:11", "ISA 51:16", "ISA 52:1", "ISA 52:2", "ISA 52:7", "ISA 52:8", "ISA 59:20", "ISA 60:14", "ISA 61:3", "ISA 62:1", "ISA 62:11", "ISA 64:10", "ISA 66:8", "JER 3:14", "JER 4:6", "JER 4:30", "JER 4:31", "JER 6:2", "JER 6:23", "JER 8:19", "JER 9:19", "JER 14:19", "JER 26:18", "JER 30:12", "JER 30:17", "JER 31:6", "JER 31:12", "JER 50:5", "JER 50:28", "JER 51:10", "JER 51:24", "JER 51:35", "LAM 1:4", "LAM 1:6", "LAM 1:17", "LAM 2:1", "LAM 2:4", "LAM 2:6", "LAM 2:8", "LAM 2:9", "LAM 2:10", "LAM 2:13", "LAM 2:18", "LAM 4:2", "LAM 4:11", "LAM 4:22", "LAM 5:11", "JOL 2:1", "JOL 2:15", "JOL 2:23", "JOL 3:16", "JOL 3:17", "JOL 3:21", "AMO 1:2", "AMO 6:1", "MIC 1:13", "MIC 3:10", "MIC 3:12", "MIC 4:2", "MIC 4:8", "MIC 4:10", "MIC 4:11", "MIC 4:13", "ZEP 3:14", "ZEP 3:16", "ZEP 3:18", "ZEC 1:14", "ZEC 1:17", "ZEC 2:7", "ZEC 2:10", "ZEC 8:2", "ZEC 8:3", "ZEC 9:9", "ZEC 9:13", "MAT 21:5", "JHN 12:15", "ROM 9:33", "ROM 11:26", "1PE 2:6"]},
+  {"id": "a6c704a", "name": "Pisidian Antioch", "names": ["Antioch", "Antioch of Pisidia"], "type": "settlement", "sites": [["Antioch in Pisidia", 31.1892, 38.3061, 100]], "verses": ["ACT 13:14", "ACT 14:19", "ACT 14:21", "2TI 3:11"]},
+  {"id": "a0a2ca7", "name": "Assos", "names": ["Assos"], "type": "settlement", "sites": [["Assos", 26.3367, 39.4906, 100]], "verses": ["ACT 20:13", "ACT 20:14"]},
+  {"id": "a1fe6e7", "name": "Athens", "names": ["Athens", "Athenians"], "type": "settlement", "sites": [["Athens", 23.7267, 37.9719, 100]], "verses": ["ACT 17:15", "ACT 17:16", "ACT 17:21", "ACT 17:22", "ACT 18:1", "1TH 3:1"]},
+  {"id": "ac744c1", "name": "Attalia", "names": ["Attalia"], "type": "settlement", "sites": [["Antalya", 30.7036, 36.8813, 100]], "verses": ["ACT 14:25", "ACT 14:26"]},
+  {"id": "a62fe31", "name": "Berea", "names": ["Berea", "Beroea", "Berean"], "type": "settlement", "sites": [["Veria", 22.2, 40.5183, 100]], "verses": ["ACT 17:10", "ACT 17:11", "ACT 17:13", "ACT 17:14", "ACT 17:15", "ACT 20:4"]},
+  {"id": "aca2b0a", "name": "Cauda", "names": ["Cauda", "Clauda"], "type": "island", "sites": [["Gavdos", 24.0833, 34.8333, 100]], "verses": ["ACT 27:16"]},
+  {"id": "aa401a9", "name": "Derbe", "names": ["Derbe"], "type": "settlement", "sites": [["Kerti Hüyük", 33.3615, 37.3486, 86], ["Devri Şehri", 33.3948, 37.3188, 5]], "verses": ["ACT 14:6", "ACT 14:20", "ACT 14:21", "ACT 16:1", "ACT 20:4"]},
+  {"id": "aae626a", "name": "Fair Havens", "names": ["Fair Havens", "The fair havens"], "type": "settlement", "sites": [["Kaloi Limenes", 24.8003, 34.9297, 100]], "verses": ["ACT 27:8", "ACT 27:12"]},
+  {"id": "ae425aa", "name": "Iconium", "names": ["Iconium"], "type": "settlement", "sites": [["Konya", 32.4923, 37.8722, 100]], "verses": ["ACT 13:51", "ACT 14:1", "ACT 14:19", "ACT 14:21", "ACT 16:2", "2TI 3:11"]},
+  {"id": "af0719d", "name": "Lystra", "names": ["Lystra"], "type": "settlement", "sites": [["Tel Lystra", 32.3384, 37.6017, 100]], "verses": ["ACT 14:6", "ACT 14:8", "ACT 14:21", "ACT 16:1", "ACT 16:2", "2TI 3:11"]},
+  {"id": "a57835d", "name": "Malta", "names": ["Malta", "Melita"], "type": "island", "sites": [["Malta", 14.4117, 35.9335, 100]], "verses": ["ACT 28:1"]},
+  {"id": "a55027d", "name": "Miletus", "names": ["Miletus", "Miletum"], "type": "settlement", "sites": [["Miletus", 27.2756, 37.5311, 100]], "verses": ["ACT 20:15", "ACT 20:17", "2TI 4:20"]},
+  {"id": "aa4b3e2", "name": "Myra", "names": ["Myra"], "type": "settlement", "sites": [["Myra", 29.9853, 36.2592, 100]], "verses": ["ACT 27:5"]},
+  {"id": "a6a7150", "name": "Neapolis", "names": ["Neapolis"], "type": "settlement", "sites": [["Kavala", 24.415, 40.935, 100]], "verses": ["ACT 16:11"]},
+  {"id": "a314765", "name": "Paphos", "names": ["Paphos"], "type": "settlement", "sites": [["New Paphos", 32.4042, 34.7557, 100]], "verses": ["ACT 13:6", "ACT 13:13"]},
+  {"id": "ade301b", "name": "Patara", "names": ["Patara"], "type": "settlement", "sites": [["Patara", 29.3142, 36.2603, 100]], "verses": ["ACT 21:1"]},
+  {"id": "aff04b8", "name": "Perga", "names": ["Perga"], "type": "settlement", "sites": [["Perga", 30.8537, 36.9604, 100]], "verses": ["ACT 13:13", "ACT 13:14", "ACT 14:25"]},
+  {"id": "a49e1d0", "name": "Philippi", "names": ["Philippi"], "type": "settlement", "sites": [["Philippi", 24.2846, 41.0121, 100]], "verses": ["ACT 16:12", "ACT 20:6", "PHP 1:1", "1TH 2:2"]},
+  {"id": "abc2af0", "name": "Ptolemais", "names": ["Ptolemais"], "type": "settlement", "sites": [["Acre", 35.0692, 32.9214, 100]], "verses": ["ACT 21:7"]},
+  {"id": "a4488e9", "name": "Puteoli", "names": ["Puteoli"], "type": "settlement", "sites": [["Pozzuoli", 14.1206, 40.8261, 100]], "verses": ["ACT 28:13"]},
+  {"id": "a63bb26", "name": "Rhegium", "names": ["Rhegium"], "type": "settlement", "sites": [["Reggio Calabria", 15.6441, 38.1088, 100]], "verses": ["ACT 28:13"]},
+  {"id": "afc8e7a", "name": "Rome", "names": ["Rome", "Romans"], "type": "settlement", "sites": [["Rome", 12.4852, 41.8922, 100]], "verses": ["ACT 2:10", "ACT 18:2", "ACT 19:21", "ACT 19:40", "ACT 23:11", "ACT 25:25", "ACT 25:27", "ACT 28:14", "ACT 28:15", "ACT 28:16", "ACT 28:30", "ROM 1:7", "ROM 1:15", "ROM 15:24", "2TI 1:17"]},
+  {"id": "afa863b", "name": "Salamis", "names": ["Salamis"], "type": "settlement", "sites": [["Salamis", 33.9019, 35.1849, 100]], "verses": ["ACT 13:5"]},
+  {"id": "a6d306d", "name": "Seleucia", "names": ["Seleucia"], "type": "settlement", "sites": [["Seleucia Pieria", 35.922, 36.124, 100]], "verses": ["ACT 13:4"]},
+  {"id": "a1e3697", "name": "Syracuse", "names": ["Syracuse"], "type": "settlement", "sites": [["Syracuse", 15.2931, 37.0639, 100]], "verses": ["ACT 28:12"]},
+  {"id": "a91c509", "name": "Troas", "names": ["Troas"], "type": "settlement", "sites": [["Alexandria Troas", 26.1586, 39.7519, 100]], "verses": ["ACT 16:8", "ACT 16:11", "ACT 20:5", "ACT 20:6", "2CO 2:12", "2TI 4:13"]}
  ],
  "books": [
   {"id": "GEN", "name": "Genesis", "words": [754, 610, 667, 617, 497, 512, 499, 516, 607, 430, 616, 476, 429, 582, 430, 392, 600, 830, 1017, 477, 708, 547, 442, 1663, 625, 826, 1139, 555, 766, 954, 1321, 725, 461, 678, 589, 758, 866, 759, 563, 499, 1287, 937, 888, 795, 684, 653, 870, 608, 688, 631]},

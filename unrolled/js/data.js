@@ -8,6 +8,7 @@ export async function load() {
   for (const d of D.days) { d.chapters = range(d.frm, d.to); d.minutes = minutes(d.chapters); }
 }
 let more; export const atlas = () => more ||= get('data/places.json').then(add).catch(e => { more = null; throw e; }); // the places the plan does not use, for the map only
+let now; export const modern = () => now ||= get('data/modern.json').catch(e => { now = null; throw e; }); // today's borders, only when asked for
 export const range = (a, b) => D.order.slice(D.at.get(a), D.at.get(b) + 1);
 export const minutes = list => Math.round(list.reduce((n, c) => n + D.words.get(c), 0) / 238); // average silent reading speed
 export const label = ref => { const [b, c, v] = ref.split('.'), n = b === 'PSA' ? 'Psalm' : D.name.get(b); return c ? `${n} ${c}${v ? ':' + v : ''}` : n; };

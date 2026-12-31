@@ -69,6 +69,21 @@ for k, r in routes.items():
         if s["place"] not in near: err(f"route {k}", f"unknown place {s['place']}")
         if s["label"] not in ("named", "proposed", "tradition"): err(f"route {k}", f"bad label {s['label']}")
         if s["label"] != "named" and not s.get("alt"): err(f"route {k}", f"{s['ref']} is disputed but gives no alternative")
+for t in study["tracks"]:
+    for r in t["routes"]:
+        if r not in routes: err("tracks", f"unknown route {r}")
+if {r for t in study["tracks"] for r in t["routes"]} != set(routes): err("tracks", "a route belongs to no track")
+now = load("modern.json")["at"]
+for i in near:
+    if i in now and now[i] not in study["modern"]: err("modern", f"no note for {now[i]}")
+for i in now:
+    if i not in places: err("modern", "out of date, run import_borders.py"); break
+for k, m in study["modern"].items():
+    if len(m["text"].split()) > 35: err("modern", f"{k} is too long, keep it to 35 words")
+for d in days:
+    x = d["region"]["box"]
+    if not (x[0] < x[2] and x[1] < x[3]): err(f"day {d['day']}", "region box is the wrong way round")
+    if not any(x[0] <= near[p]["sites"][0][1] <= x[2] and x[1] <= near[p]["sites"][0][2] <= x[3] for p in d["places"] if p in near): err(f"day {d['day']}", "no place falls inside its map region")
 news = [{**n, "day": d["day"]} for d in days for n in d.get("news", [])]
 if set(near) & set(rest): err("places", "the same place is in both files")
 if [d["day"] for d in days] != list(range(1, 31)): err("plan", "needs days 1 to 30 in order")

@@ -29,8 +29,12 @@
   <section class="view" id="view-today" aria-label="Today"><p class="wait">Opening the scroll</p></section>
   <section class="view" id="view-atlas" aria-label="Atlas" hidden>
     <div id="canvas"></div>
-    <div id="mapsearch"><input id="q" type="search" placeholder="Find a place" autocomplete="off" aria-label="Find a place"><ul id="hits" hidden></ul></div>
-    <div id="maptools"></div>
+    <div id="pins" role="group" aria-label="Places on the map"></div>
+    <div id="mapside">
+      <div id="mapsearch"><input id="q" type="search" placeholder="Find a place" autocomplete="off" aria-label="Find a place"><ul id="hits" hidden></ul></div>
+      <div id="legend"></div>
+    </div>
+    <button id="showall" class="btn" type="button" hidden></button>
     <div id="sheet" aria-live="polite" hidden></div>
   </section>
   <section class="view" id="view-codex" aria-label="Codex" hidden></section>
