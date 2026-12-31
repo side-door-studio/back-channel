@@ -1,4 +1,6 @@
-# Unrolled
+# Open Scroll
+
+The folder and `window.unrolled` keep the working name, Unrolled. Readers never see it.
 Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, no framework. It sits in the Back Channel repository only until it has its own.
 
 - Preview: `python3 -m http.server 8000`

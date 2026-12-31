@@ -1,4 +1,4 @@
-# Unrolled
+# Open Scroll
 A companion for reading the whole Bible in 30 days: a short introduction, the text, a map, one visual and three questions a day.
 
 **Try it on a computer:** in this folder run `python3 -m http.server 8000`, then open http://localhost:8000.

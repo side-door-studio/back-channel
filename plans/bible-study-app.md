@@ -1,5 +1,5 @@
-# Unrolled: build plan
-*Proposed name. "Unrolling it, He found the place where it was written" (Luke 4:17): a scroll opened from end to end, and a map that finds the place. A first search found several Bible apps with "scroll" in the name, but none called Unrolled.*
+# Open Scroll: build plan
+*Proposed name. "Unrolling it, He found the place where it was written" (Luke 4:17): a scroll opened from end to end, and a map that finds the place. A first search found several Bible apps with "scroll" in the name, but none called Open Scroll.*
 
 **Goal:** someone reading the Bible, even two hours of it a day, always knows where they are, when they are and why it matters, and remembers the shape of it a month later.
 
