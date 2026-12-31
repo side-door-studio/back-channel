@@ -1,5 +1,5 @@
 # Open Scroll: build plan
-*Proposed name. "Unrolling it, He found the place where it was written" (Luke 4:17): a scroll opened from end to end, and a map that finds the place. A first search found several Bible apps with "scroll" in the name, but none called Open Scroll.*
+*Name chosen by the owner on December 31, 2026. "Unrolling it, He found the place where it was written" (Luke 4:17): a scroll opened from end to end, and a map that finds the place. A first search found several Bible apps with "scroll" in the name, but none called Open Scroll.*
 
 **Goal:** someone reading the Bible, even two hours of it a day, always knows where they are, when they are and why it matters, and remembers the shape of it a month later.
 
@@ -80,6 +80,10 @@ Kings ribbon and Prophet finder are used on many days, so they are built once an
 
 ### Using someone else's plan fairly
 Use the reading order, credit Finochio, and link to the plan and his cheat sheet. Do not copy his daily notes: all context here is original. The owner is asking him about using the Shred name. Until he says yes, the app calls it "Whole Bible in 30 days" and credits him.
+
+## Before launch
+
+**Owner’s decision, December 31, 2026:** the design gets an overhaul before the app is published or made public. The direction is still to be discussed.
 
 ## Then and now: the link to Back Channel
 
