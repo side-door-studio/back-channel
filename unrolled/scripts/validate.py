@@ -73,6 +73,11 @@ news = [{**n, "day": d["day"]} for d in days for n in d.get("news", [])]
 if set(near) & set(rest): err("places", "the same place is in both files")
 if [d["day"] for d in days] != list(range(1, 31)): err("plan", "needs days 1 to 30 in order")
 if any(not isinstance(v["id"], int) for v in study["versions"]): err("versions", "each needs a Bible.com number")
+prose = " ".join(walk({"d": days, "v": visuals, "r": routes})); names = [m for t in study["terms"] for m in t["match"]]
+if len(set(names)) != len(names): err("terms", "two definitions share a word")
+for t in study["terms"]:
+    if not any(re.search(r"\b" + re.escape(m) + r"\b", prose, re.I) for m in t["match"]): err("terms", f"{t['term']} is never used")
+    if len(t["text"].split()) > 32: err("terms", f"{t['term']} is too long, keep it to 32 words")
 waiting = [n for n in news if not n["approved"]]
 for n in news:
     ref("then-now", n["ref"]); d = days[n["day"] - 1]
