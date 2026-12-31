@@ -1,9 +1,9 @@
-# Open Scroll: build plan
-*Name chosen by the owner on December 31, 2026. "Unrolling it, He found the place where it was written" (Luke 4:17): a scroll opened from end to end, and a map that finds the place. A first search found several Bible apps with "scroll" in the name, but none called Open Scroll.*
+# The Red Letter Codex: build plan
+*Name chosen by the owner on December 31, 2026. It was called Open Scroll before that.*
 
 **Goal:** someone reading the Bible, even two hours of it a day, always knows where they are, when they are and why it matters, and remembers the shape of it a month later.
 
-Status: proposed Dec 30, 2026. Nothing is built. **Readers start January 1, 2027**, so day 30 is January 30. It is for the owner and friends, by shared link. This file lives in the Back Channel project for now and becomes `ROADMAP.md` in the new app's own repository.
+Status: proposed Dec 30, 2026. Built so far: the app, days 1–7, the Atlas, Artifact & Lineage cards, and Scholar XP with Share Progress. **Readers start January 1, 2027**, so day 30 is January 30. It is for the owner and friends, by shared link.
 
 ## Rules that keep it useful
 1. **The reading comes first.** Context explains the text and never competes with it. In the first plan, everything outside the reading fits in **five minutes a day**.

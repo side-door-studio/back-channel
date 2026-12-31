@@ -1,5 +1,5 @@
 {
- "plan": {"title": "Whole Bible in 30 days", "credit": "Reading order from Nathan Finochio’s 30 Day Shred. The background and questions here are our own.", "link": "https://www.bible.com/reading-plans/13745-30-day-shred"},
+ "plan": {"title": "Whole Bible in 30 days", "credit": "Reading order: Nathan Finochio’s 30 Day Shred. Commentary, maps and questions: The Red Letter Codex.", "link": "https://www.bible.com/reading-plans/13745-30-day-shred", "site": ""},
  "versions": [
   {"id": 111, "short": "NIV", "name": "New International Version"},
   {"id": 59, "short": "ESV", "name": "English Standard Version"},
@@ -11,245 +11,252 @@
  ],
  "days": [
   {
-   "day": 1, "region": {"name": "Fertile Crescent", "box": [34.9, 30.8, 46.4, 37.2]},
+   "day": 1,
+   "region": {"name": "Fertile Crescent", "box": [34.9, 30.8, 46.4, 37.2]},
    "frm": "GEN.1",
    "to": "GEN.42",
-   "where": "The very beginning, then one family. By tonight they are in Egypt.",
-   "idea": "God makes a good world, people break it, and God starts to mend it through one family.",
-   "watch": ["Who gets chosen. It is often not the oldest child.", "The promise to Abraham: land, descendants, and blessing for every nation.", "How often the family nearly loses that promise."],
-   "visual": "family",
+   "where": "From the first day of creation to a famine that empties Canaan.",
+   "idea": "By chapter 3 the world has broken. By chapter 12 the whole story rests on one family from Ur.",
+   "watch": ["Younger sons keep overtaking older ones. In a world built on the firstborn, that is a shock.", "Abraham is promised three things: land, descendants, and blessing for every nation.", "Famine, rivalry and childlessness threaten that promise in every generation."],
    "places": ["a6cf75c", "a6d9af3", "adf74d4", "a64f355", "a85151a", "a075d61", "af301ca"],
    "route": "abraham",
    "segments": [
-    {"frm": "GEN.1", "to": "GEN.2", "title": "Creation and Eden", "place": "Eden, location unknown", "when": "In the beginning", "line": "God makes the world and calls it good, then places people in a garden.", "core": ["GEN.1", "GEN.2"]},
-    {"frm": "GEN.3", "to": "GEN.5", "title": "The break", "place": "East of Eden", "when": "Not dated", "line": "Adam and Eve disobey and leave the garden. Cain kills Abel. A long family line follows.", "core": ["GEN.3", "GEN.4"]},
-    {"frm": "GEN.6", "to": "GEN.9", "title": "The flood", "place": "Mountains of Ararat", "when": "Not dated", "line": "Violence fills the earth. God saves Noah’s household and promises never to flood it again.", "core": ["GEN.6", "GEN.7", "GEN.8", "GEN.9"]},
-    {"frm": "GEN.10", "to": "GEN.11", "title": "Nations and Babel", "place": "Shinar, in today’s Iraq", "when": "Not dated", "line": "People spread out, build a tower, and are scattered. The list narrows to Abram.", "core": ["GEN.11"]},
-    {"frm": "GEN.12", "to": "GEN.14", "title": "Abram sets out", "place": "Haran to Canaan", "when": "Often placed about 2000–1700 BC, debated", "line": "God promises Abram land, descendants and blessing. He goes.", "core": ["GEN.12"]},
-    {"frm": "GEN.15", "to": "GEN.17", "title": "The covenant", "place": "Hebron", "when": "Same period", "line": "God binds Himself to the promise. Ishmael is born to Hagar. Abram becomes Abraham.", "core": ["GEN.15", "GEN.17"]},
-    {"frm": "GEN.18", "to": "GEN.20", "title": "Sodom and Gerar", "place": "Near the Dead Sea", "when": "Same period", "line": "Abraham pleads for Sodom. The city falls and Lot escapes.", "core": ["GEN.18"]},
-    {"frm": "GEN.21", "to": "GEN.23", "title": "Isaac", "place": "Beersheba, Moriah, Hebron", "when": "Same period", "line": "The promised son is born and nearly given up. Sarah dies and is buried at Hebron.", "core": ["GEN.21", "GEN.22"]},
-    {"frm": "GEN.24", "to": "GEN.26", "title": "Rebekah, then twins", "place": "Haran region and the Negev", "when": "Same period", "line": "Isaac marries Rebekah. Esau trades his birthright to Jacob for a meal.", "core": ["GEN.25"]},
-    {"frm": "GEN.27", "to": "GEN.31", "title": "Jacob runs", "place": "Bethel, then Haran", "when": "Same period", "line": "Jacob takes Esau’s blessing and flees. He marries Leah and Rachel, and his family grows.", "core": ["GEN.27", "GEN.28", "GEN.29"]},
-    {"frm": "GEN.32", "to": "GEN.36", "title": "Jacob becomes Israel", "place": "Penuel, Shechem, Bethel", "when": "Same period", "line": "Jacob wrestles through the night, gets a new name, and makes peace with Esau.", "core": ["GEN.32", "GEN.33"]},
-    {"frm": "GEN.37", "to": "GEN.38", "title": "Joseph is sold", "place": "Dothan, then Egypt", "when": "Same period", "line": "Jealous brothers sell Joseph. Judah wrongs Tamar and has to admit it.", "core": ["GEN.37"]},
-    {"frm": "GEN.39", "to": "GEN.42", "title": "Prison to palace", "place": "Egypt", "when": "Same period", "line": "Joseph is jailed, explains Pharaoh’s dreams, and runs Egypt’s food supply. His brothers come to buy grain.", "core": ["GEN.39", "GEN.41", "GEN.42"]}
+    {"frm": "GEN.1", "to": "GEN.2", "title": "Creation and Eden", "place": "Eden, location unknown", "when": "In the beginning", "line": "Six days of work, one of rest, and a garden with a single rule.", "core": ["GEN.1", "GEN.2"]},
+    {"frm": "GEN.3", "to": "GEN.5", "title": "The break", "place": "East of Eden", "when": "Not dated", "line": "The rule is broken. Exile follows, then the first murder.", "core": ["GEN.3", "GEN.4"]},
+    {"frm": "GEN.6", "to": "GEN.9", "title": "The flood", "place": "Mountains of Ararat", "when": "Not dated", "line": "Violence fills the earth. One household rides out the water.", "core": ["GEN.6", "GEN.7", "GEN.8", "GEN.9"]},
+    {"frm": "GEN.10", "to": "GEN.11", "title": "Nations and Babel", "place": "Shinar, in today’s Iraq", "when": "Not dated", "line": "A tower rises on the plain of Shinar, and its builders scatter.", "core": ["GEN.11"]},
+    {"frm": "GEN.12", "to": "GEN.14", "title": "Abram sets out", "place": "Haran to Canaan", "when": "Often placed about 2000–1700 BC, debated", "line": "Abram leaves Haran at seventy-five on the strength of a promise.", "core": ["GEN.12"]},
+    {"frm": "GEN.15", "to": "GEN.17", "title": "The covenant", "place": "Hebron", "when": "Same period", "line": "The promise becomes a covenant. Hagar bears Ishmael, and Abram becomes Abraham.", "core": ["GEN.15", "GEN.17"]},
+    {"frm": "GEN.18", "to": "GEN.20", "title": "Sodom and Gerar", "place": "Near the Dead Sea", "when": "Same period", "line": "Abraham bargains for Sodom. The city burns, and Lot gets out.", "core": ["GEN.18"]},
+    {"frm": "GEN.21", "to": "GEN.23", "title": "Isaac", "place": "Beersheba, Moriah, Hebron", "when": "Same period", "line": "The promised son arrives, and is almost lost on Mount Moriah. Sarah is buried at Hebron.", "core": ["GEN.21", "GEN.22"]},
+    {"frm": "GEN.24", "to": "GEN.26", "title": "Rebekah, then twins", "place": "Haran region and the Negev", "when": "Same period", "line": "Esau sells his birthright for a bowl of stew.", "core": ["GEN.25"]},
+    {"frm": "GEN.27", "to": "GEN.31", "title": "Jacob runs", "place": "Bethel, then Haran", "when": "Same period", "line": "Jacob steals the blessing, runs to Haran, and is cheated in turn.", "core": ["GEN.27", "GEN.28", "GEN.29"]},
+    {"frm": "GEN.32", "to": "GEN.36", "title": "Jacob becomes Israel", "place": "Penuel, Shechem, Bethel", "when": "Same period", "line": "A night of wrestling leaves Jacob with a limp and a new name: Israel.", "core": ["GEN.32", "GEN.33"]},
+    {"frm": "GEN.37", "to": "GEN.38", "title": "Joseph is sold", "place": "Dothan, then Egypt", "when": "Same period", "line": "Joseph’s brothers sell him for twenty pieces of silver. Judah is exposed by Tamar.", "core": ["GEN.37"]},
+    {"frm": "GEN.39", "to": "GEN.42", "title": "Prison to palace", "place": "Egypt", "when": "Same period", "line": "A prisoner reads Pharaoh’s dreams and ends up running Egypt’s grain.", "core": ["GEN.39", "GEN.41", "GEN.42"]}
    ],
-   "hard": "Genesis 19, 34 and 38 include sexual violence and exploitation. The text reports these things. It does not approve of them.",
+   "hard": "Genesis 19, 34 and 38 record sexual violence and exploitation in blunt terms.",
    "notes": [
-    {"title": "Which Ur did Abraham come from?", "text": "Most scholars favor the great city in southern Iraq. An older tradition says Urfa in Turkey, which is much closer to Haran.", "src": ["Between Urfa and Ur (TheTorah.com)", "https://www.thetorah.com/article/in-search-of-abrahams-birthplace-between-urfa-and-ur"]}
+    {"title": "Which Ur?", "text": "Most scholars point to the great city in southern Iraq. A rival tradition names Urfa in Turkey, far closer to Haran. Genesis says Ur of the Chaldeans, yet the Chaldeans enter written records only centuries after Abraham’s traditional date, so the label may be a later one.", "src": ["Between Urfa and Ur (TheTorah.com)", "https://www.thetorah.com/article/in-search-of-abrahams-birthplace-between-urfa-and-ur"]}
    ],
    "quiz": [
-    {"q": "Which three things does God promise Abraham?", "choices": ["Land, descendants and blessing", "Gold, long life and a crown", "A temple, a law and a king"], "answer": 0, "why": "The rest of the Bible keeps returning to this promise.", "ref": "GEN.12.1-3"},
-    {"q": "What new name does Jacob get after wrestling through the night?", "choices": ["Judah", "Israel", "Edom"], "answer": 1, "why": "The whole nation will carry this name.", "ref": "GEN.32.28"},
-    {"q": "Where does today’s reading leave Joseph?", "choices": ["Home in Canaan", "In a prison cell", "In charge of Egypt’s grain"], "answer": 2, "why": "His brothers bow to him and do not know who he is.", "ref": "GEN.42.6"}
+    {"q": "Which three things does God promise Abraham?", "choices": ["Land, descendants and blessing", "Gold, long life and a crown", "A temple, a law and a king"], "answer": 0, "why": "Land, descendants, and blessing for all peoples. The rest of the Bible keeps returning to these lines.", "ref": "GEN.12.1-3"},
+    {"q": "What new name does Jacob get after wrestling through the night?", "choices": ["Judah", "Israel", "Edom"], "answer": 1, "why": "An entire nation will carry the name.", "ref": "GEN.32.28"},
+    {"q": "Where does today’s reading leave Joseph?", "choices": ["Home in Canaan", "In a prison cell", "In charge of Egypt’s grain"], "answer": 2, "why": "The brothers bow to him and have no idea who he is.", "ref": "GEN.42.6"}
    ],
-   "carry": "The family of the promise is hungry, divided, and on its way to Egypt.",
+   "carry": "The heirs of the promise are hungry, divided, and buying grain from a brother they sold.",
    "news": [
-    {"place": "a6cf75c", "checked": "2026-12-31", "approved": false, "ref": "GEN.11.31", "then": "Abraham’s family leaves Ur of the Chaldeans and heads for Canaan.", "now": "Most scholars place Ur in southern Iraq. In 2026 Iraq began a major repair of the great ziggurat there, which was already standing in the traditional time of Abraham. Weather is wearing it away.", "think": "What would it take for you to leave a city like that?", "src": ["GreekReporter", "https://greekreporter.com/2026/05/11/iraq-restore-ancient-ziggurat-ur/"]}
-   ]
+    {"place": "a6cf75c", "checked": "2026-12-31", "approved": false, "ref": "GEN.11.31", "then": "Terah’s family leaves Ur of the Chaldeans for Canaan, and stops at Haran.", "now": "Ur’s great ziggurat still stands in southern Iraq, worn down by weather. In 2026 Iraq began a major repair.", "think": "Ur was a wealthy city. What would make a family walk away from it?", "src": ["GreekReporter", "https://greekreporter.com/2026/05/11/iraq-restore-ancient-ziggurat-ur/"]}
+   ],
+   "cards": ["lineage", "noah", "ziggurat", "family"]
   },
   {
-   "day": 2, "region": {"name": "Egypt and Sinai", "box": [30.9, 28.0, 35.4, 31.4]},
+   "day": 2,
+   "region": {"name": "Egypt and Sinai", "box": [30.9, 28.0, 35.4, 31.4]},
    "frm": "GEN.43",
    "to": "EXO.29",
-   "where": "From a family in Egypt to a nation at the foot of a mountain.",
-   "idea": "God hears an enslaved people, brings them out, and asks them to live as His own.",
-   "watch": ["The question behind the plagues: who is really Lord?", "Rescue comes first. The commandments come after it.", "How quickly thankful people start to complain."],
-   "visual": "plagues",
+   "where": "Seventy people enter Egypt. A nation walks out.",
+   "idea": "An empire’s labor force becomes a people under a covenant.",
+   "watch": ["The plagues put one question to Egypt: who is Lord here?", "Rescue comes before the law. The order matters.", "Three days after the sea, the complaints begin."],
    "places": ["a60f092", "a079b21", "acc6d8e", "a22663b", "ad3970d", "a05ebb7", "abfba2a"],
    "segments": [
-    {"frm": "GEN.43", "to": "GEN.45", "title": "Joseph reveals himself", "place": "Egypt", "when": "After the famine begins", "line": "Joseph tests his brothers, then weeps and forgives them.", "core": ["GEN.45"]},
-    {"frm": "GEN.46", "to": "GEN.50", "title": "The family settles", "place": "Goshen, in the Nile Delta", "when": "Same period", "line": "Jacob’s household moves to Egypt. Jacob blesses his sons. Jacob and Joseph die.", "core": ["GEN.46", "GEN.49", "GEN.50"]},
-    {"frm": "EXO.1", "to": "EXO.2", "title": "Slavery, and Moses", "place": "Egypt, then Midian", "when": "Long after Joseph", "line": "A new Pharaoh enslaves Israel. Moses is saved as a baby, kills a man, and runs.", "core": ["EXO.1", "EXO.2"]},
-    {"frm": "EXO.3", "to": "EXO.6", "title": "The burning bush", "place": "Horeb, then Egypt", "when": "1400s or 1200s BC, debated", "line": "God gives His name and sends Moses back. Pharaoh makes the work harder.", "core": ["EXO.3", "EXO.4", "EXO.5"]},
-    {"frm": "EXO.7", "to": "EXO.11", "title": "The plagues", "place": "Egypt", "when": "Same period", "line": "Nine blows fall. Pharaoh keeps bending, then hardening. A tenth is announced.", "core": ["EXO.7", "EXO.8", "EXO.9", "EXO.10", "EXO.11"]},
-    {"frm": "EXO.12", "to": "EXO.13", "title": "Passover", "place": "Rameses to Succoth", "when": "Same period", "line": "The tenth plague comes. Israel eats in haste and leaves.", "core": ["EXO.12"]},
-    {"frm": "EXO.14", "to": "EXO.15", "title": "Through the sea", "place": "The crossing point is debated", "when": "Same period", "line": "The sea opens, then closes on the army. Israel sings.", "core": ["EXO.14", "EXO.15"]},
-    {"frm": "EXO.16", "to": "EXO.18", "title": "Bread, water and a battle", "place": "Wilderness, Rephidim", "when": "First weeks out", "line": "Manna falls, water comes from rock, Amalek attacks. Jethro teaches Moses to share the load.", "core": ["EXO.16"]},
-    {"frm": "EXO.19", "to": "EXO.20", "title": "Sinai", "place": "Mount Sinai, several candidates", "when": "Third month out", "line": "God comes down in fire and gives the Ten Commandments.", "core": ["EXO.19", "EXO.20"]},
-    {"frm": "EXO.21", "to": "EXO.24", "title": "Laws and a covenant meal", "place": "Mount Sinai", "when": "Same weeks", "line": "Rules for daily life follow. The people agree, and the covenant is sealed.", "core": ["EXO.24"]},
-    {"frm": "EXO.25", "to": "EXO.29", "title": "Plans for a tent", "place": "Mount Sinai", "when": "Same weeks", "line": "Instructions for a portable dwelling, so God can live among them.", "core": ["EXO.25"]}
+    {"frm": "GEN.43", "to": "GEN.45", "title": "Joseph reveals himself", "place": "Egypt", "when": "After the famine begins", "line": "Joseph drops the act, weeps, and forgives his brothers.", "core": ["GEN.45"]},
+    {"frm": "GEN.46", "to": "GEN.50", "title": "The family settles", "place": "Goshen, in the Nile Delta", "when": "Same period", "line": "Jacob’s household settles in Goshen. Jacob and Joseph both die in Egypt.", "core": ["GEN.46", "GEN.49", "GEN.50"]},
+    {"frm": "EXO.1", "to": "EXO.2", "title": "Slavery, and Moses", "place": "Egypt, then Midian", "when": "Long after Joseph", "line": "A new Pharaoh turns guests into slaves. Moses kills an Egyptian and runs to Midian.", "core": ["EXO.1", "EXO.2"]},
+    {"frm": "EXO.3", "to": "EXO.6", "title": "The burning bush", "place": "Horeb, then Egypt", "when": "1400s or 1200s BC, debated", "line": "A bush burns without burning up. Moses goes back, and the workload doubles.", "core": ["EXO.3", "EXO.4", "EXO.5"]},
+    {"frm": "EXO.7", "to": "EXO.11", "title": "The plagues", "place": "Egypt", "when": "Same period", "line": "Nine disasters break over Egypt. Pharaoh bends, then hardens.", "core": ["EXO.7", "EXO.8", "EXO.9", "EXO.10", "EXO.11"]},
+    {"frm": "EXO.12", "to": "EXO.13", "title": "Passover", "place": "Rameses to Succoth", "when": "Same period", "line": "The tenth takes the firstborn. Israel eats standing up and leaves by night.", "core": ["EXO.12"]},
+    {"frm": "EXO.14", "to": "EXO.15", "title": "Through the sea", "place": "The crossing point is debated", "when": "Same period", "line": "The sea opens for Israel and closes on the chariots.", "core": ["EXO.14", "EXO.15"]},
+    {"frm": "EXO.16", "to": "EXO.18", "title": "Bread, water and a battle", "place": "Wilderness, Rephidim", "when": "First weeks out", "line": "Manna, water from rock, and an attack by Amalek. Jethro teaches Moses to delegate.", "core": ["EXO.16"]},
+    {"frm": "EXO.19", "to": "EXO.20", "title": "Sinai", "place": "Mount Sinai, several candidates", "when": "Third month out", "line": "Smoke, fire and ten commandments.", "core": ["EXO.19", "EXO.20"]},
+    {"frm": "EXO.21", "to": "EXO.24", "title": "Laws and a covenant meal", "place": "Mount Sinai", "when": "Same weeks", "line": "Laws for daily life, then a covenant sealed in blood.", "core": ["EXO.24"]},
+    {"frm": "EXO.25", "to": "EXO.29", "title": "Plans for a tent", "place": "Mount Sinai", "when": "Same weeks", "line": "Blueprints for a tent fit for God, down to the lampstand.", "core": ["EXO.25"]}
    ],
-   "hard": "Exodus 21 regulates slavery instead of ending it. Readers have wrestled with these laws for centuries.",
+   "hard": "Exodus 21 regulates slavery rather than abolishing it. Readers have argued over these laws for centuries.",
    "notes": [
-    {"title": "When was the Exodus?", "text": "Counting back from 1 Kings 6:1 gives the 1400s BC. The store city name Rameses fits the 1200s better. Others think the account grew from smaller events, or doubt it as history. An Egyptian stone from the late 1200s BC is the earliest widely accepted mention of Israel outside the Bible.", "src": ["The Exodus: Fact or Fiction? (Biblical Archaeology Society)", "https://www.biblicalarchaeology.org/daily/biblical-topics/exodus/exodus-fact-or-fiction/"]}
+    {"title": "When was the Exodus?", "text": "1 Kings 6:1 points to the 1400s BC. The city name Rameses fits the 1200s better. Other historians see a smaller event behind the story, or none. The first widely accepted mention of Israel outside the Bible is Egyptian, from the late 1200s BC.", "src": ["The Exodus: Fact or Fiction? (Biblical Archaeology Society)", "https://www.biblicalarchaeology.org/daily/biblical-topics/exodus/exodus-fact-or-fiction/"]}
    ],
    "quiz": [
-    {"q": "Joseph tells his brothers, “what you intended against me for evil…” What did God intend?", "choices": ["Punishment", "Good, to preserve many lives", "A test for Pharaoh"], "answer": 1, "why": "This line sums up the whole Joseph story.", "ref": "GEN.50.20"},
-    {"q": "Which comes first in Exodus?", "choices": ["The commandments, then the rescue", "The rescue, then the commandments", "Both on the same day"], "answer": 1, "why": "The law is given to people who are already free.", "ref": "EXO.20.2"},
-    {"q": "What finally makes Pharaoh send Israel away?", "choices": ["The locusts", "The darkness", "The death of the firstborn"], "answer": 2, "why": "He calls for Moses that same night.", "ref": "EXO.12.31"}
+    {"q": "Joseph tells his brothers, “what you intended against me for evil…” What did God intend?", "choices": ["Punishment", "Good, to preserve many lives", "A test for Pharaoh"], "answer": 1, "why": "Joseph’s verdict on his own life, in one line.", "ref": "GEN.50.20"},
+    {"q": "Which comes first in Exodus?", "choices": ["The commandments, then the rescue", "The rescue, then the commandments", "Both on the same day"], "answer": 1, "why": "The first commandment opens by recalling the rescue.", "ref": "EXO.20.2"},
+    {"q": "What finally makes Pharaoh send Israel away?", "choices": ["The locusts", "The darkness", "The death of the firstborn"], "answer": 2, "why": "He summons Moses that same night.", "ref": "EXO.12.31"}
    ],
-   "carry": "They are free, they are at Sinai, and they have promised to obey."
+   "carry": "Israel is free, camped at Sinai, and bound by an oath.",
+   "cards": ["plagues", "stele"]
   },
   {
-   "day": 3, "region": {"name": "Mount Sinai", "box": [33.2, 28.0, 34.8, 29.2]},
+   "day": 3,
+   "region": {"name": "Mount Sinai", "box": [33.2, 28.0, 34.8, 29.2]},
    "frm": "EXO.30",
    "to": "LEV.27",
-   "where": "Israel camps at Sinai for the whole of today’s reading.",
-   "idea": "A holy God moves in with an unholy people, and Leviticus explains how that can work.",
-   "watch": ["Nearly everything serves one question: how can God live here?", "The golden calf, and what Moses says to God about it.", "“Be holy” covers wages, harvests and neighbors, not only worship."],
-   "visual": "tabernacle",
-   "extra": ["offerings"],
+   "where": "Israel does not move. All of today takes place at the foot of Sinai.",
+   "idea": "A holy God moves into the middle of the camp. Leviticus is the manual for surviving it.",
+   "watch": ["One problem drives nearly every rule: how can God live here?", "Moses argues with God over the golden calf, and God relents.", "Holiness reaches wages, harvests and neighbors as well as worship."],
    "places": ["abfba2a"],
    "segments": [
     {"frm": "EXO.30", "to": "EXO.31", "title": "Last instructions", "place": "Mount Sinai", "when": "First year out", "line": "Incense, washing, craftsmen and the Sabbath.", "core": []},
-    {"frm": "EXO.32", "to": "EXO.34", "title": "The golden calf", "place": "Mount Sinai", "when": "First year out", "line": "While Moses is away the people make an idol. He pleads, and God renews the covenant.", "core": ["EXO.32", "EXO.33", "EXO.34"]},
-    {"frm": "EXO.35", "to": "EXO.40", "title": "The tent goes up", "place": "Mount Sinai", "when": "Finished on the first day of year two", "line": "The people give freely and build. God’s glory fills the tent.", "core": ["EXO.35", "EXO.40"]},
-    {"frm": "LEV.1", "to": "LEV.7", "title": "Five offerings", "place": "Mount Sinai", "when": "Start of year two", "line": "How to give thanks, make things right, and share a meal with God.", "core": ["LEV.1"]},
-    {"frm": "LEV.8", "to": "LEV.10", "title": "The first priests", "place": "Mount Sinai", "when": "Start of year two", "line": "Aaron and his sons begin. Two of them die after offering unauthorized fire.", "core": ["LEV.9", "LEV.10"]},
-    {"frm": "LEV.11", "to": "LEV.15", "title": "Clean and unclean", "place": "Mount Sinai", "when": "Start of year two", "line": "Food, birth, skin disease and the body. Being unclean is a condition, not always a sin.", "core": []},
-    {"frm": "LEV.16", "to": "LEV.16", "title": "The Day of Atonement", "place": "Mount Sinai", "when": "Once every year", "line": "One day a year, one man enters the innermost room for everyone.", "core": ["LEV.16"]},
-    {"frm": "LEV.17", "to": "LEV.22", "title": "Living as holy people", "place": "Mount Sinai", "when": "Start of year two", "line": "Sex, justice, worship and priests. “Love your neighbor as yourself” is here.", "core": ["LEV.19"]},
-    {"frm": "LEV.23", "to": "LEV.25", "title": "Holy time", "place": "Mount Sinai", "when": "Start of year two", "line": "Feasts through the year, rest for the land, and the Jubilee every fiftieth year.", "core": ["LEV.23", "LEV.25"]},
-    {"frm": "LEV.26", "to": "LEV.27", "title": "Two roads", "place": "Mount Sinai", "when": "Start of year two", "line": "Blessing if they keep the covenant, exile if they abandon it.", "core": ["LEV.26"]}
+    {"frm": "EXO.32", "to": "EXO.34", "title": "The golden calf", "place": "Mount Sinai", "when": "First year out", "line": "Moses is gone forty days, and the people cast an idol. The covenant breaks and is renewed.", "core": ["EXO.32", "EXO.33", "EXO.34"]},
+    {"frm": "EXO.35", "to": "EXO.40", "title": "The tent goes up", "place": "Mount Sinai", "when": "Finished on the first day of year two", "line": "The people give until Moses tells them to stop. Then the glory fills the tent.", "core": ["EXO.35", "EXO.40"]},
+    {"frm": "LEV.1", "to": "LEV.7", "title": "Five offerings", "place": "Mount Sinai", "when": "Start of year two", "line": "Five offerings, from burnt to guilt, each with its own purpose.", "core": ["LEV.1"]},
+    {"frm": "LEV.8", "to": "LEV.10", "title": "The first priests", "place": "Mount Sinai", "when": "Start of year two", "line": "Aaron takes office. Two of his sons die on the job.", "core": ["LEV.9", "LEV.10"]},
+    {"frm": "LEV.11", "to": "LEV.15", "title": "Clean and unclean", "place": "Mount Sinai", "when": "Start of year two", "line": "Food, birth, skin disease, the body. Unclean is a condition, seldom a crime.", "core": []},
+    {"frm": "LEV.16", "to": "LEV.16", "title": "The Day of Atonement", "place": "Mount Sinai", "when": "Once every year", "line": "Once a year, one man goes behind the veil.", "core": ["LEV.16"]},
+    {"frm": "LEV.17", "to": "LEV.22", "title": "Living as holy people", "place": "Mount Sinai", "when": "Start of year two", "line": "Sex, justice, worship, and “Love your neighbor as yourself.”", "core": ["LEV.19"]},
+    {"frm": "LEV.23", "to": "LEV.25", "title": "Holy time", "place": "Mount Sinai", "when": "Start of year two", "line": "A calendar of feasts, and a Jubilee every fiftieth year.", "core": ["LEV.23", "LEV.25"]},
+    {"frm": "LEV.26", "to": "LEV.27", "title": "Two roads", "place": "Mount Sinai", "when": "Start of year two", "line": "Loyalty brings harvests. Betrayal ends in exile.", "core": ["LEV.26"]}
    ],
-   "hard": "Much of Leviticus was written for priests at work. If it blurs, use the floor plan and keep moving.",
+   "hard": "Leviticus was a working manual for priests. When it blurs, go back to the floor plan and keep moving.",
    "notes": [
-    {"title": "Where is Mount Sinai?", "text": "The data behind our map lists more than a dozen candidates. The traditional one is Jebel Musa in southern Sinai, but no site has been proven. Turn on alleged locations on the map to compare.", "src": null}
+    {"title": "Which mountain is Sinai?", "text": "More than a dozen peaks have been proposed. Jebel Musa has the longest tradition, and monks have lived below it since late Roman times. No candidate has produced proof. Switch on the other proposed sites in the Atlas to compare them.", "src": null}
    ],
    "quiz": [
-    {"q": "Who could enter the Most Holy Place, and when?", "choices": ["Any priest, daily", "The high priest, once a year", "Moses, every Sabbath"], "answer": 1, "why": "The Day of Atonement, in Leviticus 16.", "ref": "LEV.16.34"},
-    {"q": "What happened every fiftieth year?", "choices": ["A new high priest was chosen", "A census was taken", "Jubilee: people returned to their land and families"], "answer": 2, "why": "Debt was not meant to trap a family forever.", "ref": "LEV.25.10"},
-    {"q": "Which famous line comes from Leviticus?", "choices": ["Love your neighbor as yourself", "The LORD is my shepherd", "Choose life"], "answer": 0, "why": "Jesus quotes it later.", "ref": "LEV.19.18"}
+    {"q": "Who could enter the Most Holy Place, and when?", "choices": ["Any priest, daily", "The high priest, once a year", "Moses, every Sabbath"], "answer": 1, "why": "The Day of Atonement, still kept as Yom Kippur.", "ref": "LEV.16.34"},
+    {"q": "What happened every fiftieth year?", "choices": ["A new high priest was chosen", "A census was taken", "Jubilee: people returned to their land and families"], "answer": 2, "why": "Land went home and debt slaves went free.", "ref": "LEV.25.10"},
+    {"q": "Which famous line comes from Leviticus?", "choices": ["Love your neighbor as yourself", "The LORD is my shepherd", "Choose life"], "answer": 0, "why": "Jesus later ranks it second among all the commandments.", "ref": "LEV.19.18"}
    ],
-   "carry": "God’s tent now stands in the middle of the camp. Next, the camp moves.",
+   "carry": "The tent stands at the center of the camp. Next, the camp moves.",
    "news": [
-    {"place": "abfba2a", "checked": "2026-12-31", "approved": false, "ref": "EXO.34.29", "then": "Moses comes down Mount Sinai carrying the covenant, written on stone.", "now": "A monastery has stood below the traditional Mount Sinai since the 500s. Its monks and Egypt’s government are in a dispute over who owns the land. Egypt asked for an answer by the end of December 2026.", "think": "What makes a place holy, and who should look after it?", "src": ["To Vima", "https://www.tovima.com/politics/egypt-sets-new-deadline-for-mount-sinai-monastery-deal/"]}
-   ]
+    {"place": "abfba2a", "checked": "2026-12-31", "approved": false, "ref": "EXO.34.29", "then": "Moses comes down Mount Sinai carrying the covenant, cut in stone.", "now": "Saint Catherine’s Monastery has stood below the traditional peak since the 500s. Its monks and Egypt’s government are now in dispute over who owns the land, and Egypt set a deadline of late December 2026.", "think": "Who should own a place that three religions revere?", "src": ["To Vima", "https://www.tovima.com/politics/egypt-sets-new-deadline-for-mount-sinai-monastery-deal/"]}
+   ],
+   "cards": ["tabernacle", "chest", "offerings"]
   },
   {
-   "day": 4, "region": {"name": "Sinai to Moab", "box": [33.7, 28.3, 36.0, 31.6]},
+   "day": 4,
+   "region": {"name": "Sinai to Moab", "box": [33.7, 28.3, 36.0, 31.6]},
    "frm": "NUM.1",
    "to": "NUM.31",
-   "where": "A trip that could have taken weeks turns into forty years.",
-   "idea": "Israel gets to the edge of the promise and is too afraid to go in.",
-   "watch": ["The complaints pile up: food, water, leaders.", "One generation leaves Egypt. The next one gets to enter the land.", "Even Moses is told he will not enter."],
-   "visual": "forty",
+   "where": "A journey of weeks takes forty years.",
+   "idea": "Israel reaches the border of Canaan, loses its nerve, and spends a generation in the desert.",
+   "watch": ["Complaints build: food, water, then the leaders themselves.", "One generation leaves Egypt. A different one will enter Canaan.", "Even Moses is barred from the land."],
    "places": ["abfba2a", "a1b6474", "aa6b19b", "ac2cef0", "ad8027f", "a2735ff", "aa0b1d6"],
    "segments": [
-    {"frm": "NUM.1", "to": "NUM.4", "title": "Counting the camp", "place": "Mount Sinai", "when": "Year 2, month 2", "line": "A census, and a camp with God’s tent at its center.", "core": []},
-    {"frm": "NUM.5", "to": "NUM.8", "title": "Purity and blessing", "place": "Mount Sinai", "when": "Year 2", "line": "Vows, gifts from each tribe, and a famous blessing: “May the LORD bless you and keep you.”", "core": ["NUM.6"]},
-    {"frm": "NUM.9", "to": "NUM.10", "title": "Setting out", "place": "Leaving Sinai", "when": "Year 2, month 2, day 20", "line": "The cloud lifts and the camp follows.", "core": ["NUM.10"]},
-    {"frm": "NUM.11", "to": "NUM.12", "title": "Complaints", "place": "Toward Hazeroth", "when": "Year 2", "line": "The people crave Egypt’s food. Miriam and Aaron challenge Moses.", "core": ["NUM.11", "NUM.12"]},
-    {"frm": "NUM.13", "to": "NUM.14", "title": "The twelve spies", "place": "Kadesh, in Paran", "when": "Year 2", "line": "Ten spies say it cannot be done. Israel refuses to go, and gets forty years.", "core": ["NUM.13", "NUM.14"]},
-    {"frm": "NUM.15", "to": "NUM.19", "title": "Rebellion and priests", "place": "The wilderness", "when": "The long middle years", "line": "Korah leads a revolt and the earth opens. Aaron’s staff buds.", "core": ["NUM.16", "NUM.17"]},
-    {"frm": "NUM.20", "to": "NUM.21", "title": "On the move again", "place": "Kadesh, Mount Hor, around Edom", "when": "Year 40", "line": "Miriam and Aaron die. Moses strikes the rock. Edom shuts its road. Two kings are defeated.", "core": ["NUM.20", "NUM.21"]},
-    {"frm": "NUM.22", "to": "NUM.25", "title": "Balaam", "place": "Plains of Moab", "when": "Year 40", "line": "A hired prophet can only bless Israel. Then Israel falls into idolatry anyway.", "core": ["NUM.22", "NUM.24", "NUM.25"]},
-    {"frm": "NUM.26", "to": "NUM.27", "title": "A new generation", "place": "Plains of Moab", "when": "Year 40", "line": "A second census. Five sisters win the right to inherit. Joshua is named the next leader.", "core": ["NUM.27"]},
-    {"frm": "NUM.28", "to": "NUM.31", "title": "Calendar, vows and a war", "place": "Plains of Moab", "when": "Year 40", "line": "Offerings for each season, rules for vows, and a harsh war on Midian.", "core": []}
+    {"frm": "NUM.1", "to": "NUM.4", "title": "Counting the camp", "place": "Mount Sinai", "when": "Year 2, month 2", "line": "A census of fighting men, and a camp laid out around the tent.", "core": []},
+    {"frm": "NUM.5", "to": "NUM.8", "title": "Purity and blessing", "place": "Mount Sinai", "when": "Year 2", "line": "Vows, tribal gifts, and a blessing still spoken today: “May the LORD bless you and keep you.”", "core": ["NUM.6"]},
+    {"frm": "NUM.9", "to": "NUM.10", "title": "Setting out", "place": "Leaving Sinai", "when": "Year 2, month 2, day 20", "line": "The cloud lifts. The camp marches.", "core": ["NUM.10"]},
+    {"frm": "NUM.11", "to": "NUM.12", "title": "Complaints", "place": "Toward Hazeroth", "when": "Year 2", "line": "The people miss Egypt’s fish and onions. Miriam and Aaron turn on Moses.", "core": ["NUM.11", "NUM.12"]},
+    {"frm": "NUM.13", "to": "NUM.14", "title": "The twelve spies", "place": "Kadesh, in Paran", "when": "Year 2", "line": "Twelve scouts go in. Ten say it cannot be done, and Israel believes them.", "core": ["NUM.13", "NUM.14"]},
+    {"frm": "NUM.15", "to": "NUM.19", "title": "Rebellion and priests", "place": "The wilderness", "when": "The long middle years", "line": "Korah leads a revolt, and the ground swallows it.", "core": ["NUM.16", "NUM.17"]},
+    {"frm": "NUM.20", "to": "NUM.21", "title": "On the move again", "place": "Kadesh, Mount Hor, around Edom", "when": "Year 40", "line": "Miriam and Aaron die. Moses strikes the rock, and Edom closes its road.", "core": ["NUM.20", "NUM.21"]},
+    {"frm": "NUM.22", "to": "NUM.25", "title": "Balaam", "place": "Plains of Moab", "when": "Year 40", "line": "A king hires Balaam to curse Israel. Only blessings come out.", "core": ["NUM.22", "NUM.24", "NUM.25"]},
+    {"frm": "NUM.26", "to": "NUM.27", "title": "A new generation", "place": "Plains of Moab", "when": "Year 40", "line": "A second census. Five sisters win the right to inherit.", "core": ["NUM.27"]},
+    {"frm": "NUM.28", "to": "NUM.31", "title": "Calendar, vows and a war", "place": "Plains of Moab", "when": "Year 40", "line": "Offerings, vows, and a brutal war on Midian.", "core": []}
    ],
-   "hard": "Numbers 31 describes the killing of captives, including women and boys. It is one of the hardest chapters in the Bible, and readers across traditions struggle with it.",
+   "hard": "Numbers 31 records the killing of captives, women and boys among them. It remains one of the most disputed chapters in the Bible.",
    "notes": [],
    "quiz": [
-    {"q": "Why did Israel wander for forty years?", "choices": ["They were lost", "They refused to enter the land", "Edom chased them"], "answer": 1, "why": "One year for each day the spies explored.", "ref": "NUM.14.34"},
-    {"q": "Who were the two spies who said, “Go”?", "choices": ["Joshua and Caleb", "Moses and Aaron", "Korah and Dathan"], "answer": 0, "why": "They are the only two of their generation who live to enter.", "ref": "NUM.14.30"},
-    {"q": "What could Balaam not do?", "choices": ["Speak to a king", "Ride a donkey", "Curse Israel"], "answer": 2, "why": "Every time he tried, a blessing came out.", "ref": "NUM.23.8"}
+    {"q": "Why did Israel wander for forty years?", "choices": ["They were lost", "They refused to enter the land", "Edom chased them"], "answer": 1, "why": "One year for every day the scouts were gone.", "ref": "NUM.14.34"},
+    {"q": "Who were the two spies who said, “Go”?", "choices": ["Joshua and Caleb", "Moses and Aaron", "Korah and Dathan"], "answer": 0, "why": "Of their whole generation, only these two live to enter.", "ref": "NUM.14.30"},
+    {"q": "What could Balaam not do?", "choices": ["Speak to a king", "Ride a donkey", "Curse Israel"], "answer": 2, "why": "He tries from several hilltops, with the same result.", "ref": "NUM.23.8"}
    ],
-   "carry": "The new generation is camped across the river from Jericho.",
+   "carry": "A new generation camps across the river from Jericho.",
    "news": [
-    {"place": "a2735ff", "checked": "2026-12-31", "approved": false, "ref": "NUM.20.19", "then": "Israel asks to cross Edom and offers to pay for any water it drinks. Edom refuses.", "now": "Edom was in what is now southern Jordan, one of the driest countries on earth. In November 2026 Jordan broke ground on a pipeline to carry desalinated sea water from Aqaba, on the Red Sea, north to Amman.", "think": "How does the story change when you remember how scarce water is there?", "src": ["Smart Water Magazine", "https://smartwatermagazine.com/news/newsroom/jordan-breaks-ground-on-us6-7bn-aqaba-amman-desalination-and-conveyance-project"]}
-   ]
+    {"place": "a2735ff", "checked": "2026-12-31", "approved": false, "ref": "NUM.20.19", "then": "Israel asks to cross Edom and offers to pay for its water. Edom refuses.", "now": "Edom lay in what is now southern Jordan, among the driest countries on earth. In November 2026 Jordan broke ground on a pipeline to carry desalinated Red Sea water from Aqaba to Amman.", "think": "In a dry country, what was Israel really asking for?", "src": ["Smart Water Magazine", "https://smartwatermagazine.com/news/newsroom/jordan-breaks-ground-on-us6-7bn-aqaba-amman-desalination-and-conveyance-project"]}
+   ],
+   "cards": ["camp", "forty"]
   },
   {
-   "day": 5, "region": {"name": "Moab and the Jordan Valley", "box": [34.9, 31.0, 36.4, 32.8]},
+   "day": 5,
+   "region": {"name": "Moab and the Jordan Valley", "box": [34.9, 31.0, 36.4, 32.8]},
    "frm": "NUM.32",
    "to": "DEU.32",
-   "where": "Israel waits beside the Jordan. Moses has weeks to live.",
-   "idea": "Moses retells the story so that people who were not there will make it their own.",
-   "watch": ["“Remember.” Count how often Moses says it.", "Love for God is a command, and so is care for the poor and the foreigner.", "The choice at the end: life or death."],
-   "visual": "deuteronomy",
+   "where": "The plains of Moab, with Jericho in sight. Moses has weeks to live.",
+   "idea": "Moses retells the whole story to people too young to remember it.",
+   "watch": ["“Remember” is the drumbeat of the book.", "Loving God is commanded, and so is protecting the poor and the foreigner.", "It all narrows to a single choice: life or death."],
    "places": ["aa0b1d6", "abf2fc1", "aaa6f7a", "aefaa2d", "aa5cc66", "a30e967", "a231f80"],
    "segments": [
-    {"frm": "NUM.32", "to": "NUM.34", "title": "Settling the east", "place": "Plains of Moab", "when": "Year 40", "line": "Two and a half tribes ask for land east of the river. Moses lists every stop since Egypt.", "core": ["NUM.32"]},
-    {"frm": "NUM.35", "to": "NUM.36", "title": "Safe cities", "place": "Plains of Moab", "when": "Year 40", "line": "Cities of refuge, so an accidental death does not start a feud.", "core": []},
-    {"frm": "DEU.1", "to": "DEU.4", "title": "How we got here", "place": "Plains of Moab", "when": "Year 40, month 11", "line": "Moses goes over the journey and its failures.", "core": ["DEU.1", "DEU.4"]},
-    {"frm": "DEU.5", "to": "DEU.11", "title": "Love the LORD", "place": "Plains of Moab", "when": "Same weeks", "line": "The Ten Commandments again, then “Hear, O Israel.” Do not forget Him when life is good.", "core": ["DEU.5", "DEU.6", "DEU.8"]},
-    {"frm": "DEU.12", "to": "DEU.18", "title": "A nation under God", "place": "Plains of Moab", "when": "Same weeks", "line": "One place of worship, canceled debts, limits on kings, and a promised prophet.", "core": ["DEU.15", "DEU.17", "DEU.18"]},
-    {"frm": "DEU.19", "to": "DEU.26", "title": "Everyday justice", "place": "Plains of Moab", "when": "Same weeks", "line": "Courts, war, families, wages and gleaning. The weakest keep coming up.", "core": ["DEU.24", "DEU.26"]},
-    {"frm": "DEU.27", "to": "DEU.28", "title": "Blessings and curses", "place": "Plains of Moab", "when": "Same weeks", "line": "Two mountains, two outcomes. The curses are long, and end in exile.", "core": ["DEU.28"]},
-    {"frm": "DEU.29", "to": "DEU.31", "title": "Choose life", "place": "Plains of Moab", "when": "Same weeks", "line": "Moses calls for a decision and hands over to Joshua.", "core": ["DEU.30", "DEU.31"]},
-    {"frm": "DEU.32", "to": "DEU.32", "title": "The Song of Moses", "place": "Plains of Moab", "when": "Same day", "line": "A song that warns them, written to be memorized.", "core": ["DEU.32"]}
+    {"frm": "NUM.32", "to": "NUM.34", "title": "Settling the east", "place": "Plains of Moab", "when": "Year 40", "line": "Two and a half tribes prefer the pasture east of the river.", "core": ["NUM.32"]},
+    {"frm": "NUM.35", "to": "NUM.36", "title": "Safe cities", "place": "Plains of Moab", "when": "Year 40", "line": "Cities of refuge, so an accident does not become a blood feud.", "core": []},
+    {"frm": "DEU.1", "to": "DEU.4", "title": "How we got here", "place": "Plains of Moab", "when": "Year 40, month 11", "line": "Moses reviews forty years of wrong turns.", "core": ["DEU.1", "DEU.4"]},
+    {"frm": "DEU.5", "to": "DEU.11", "title": "Love the LORD", "place": "Plains of Moab", "when": "Same weeks", "line": "The commandments again, then “Hear, O Israel.” Prosperity is the danger.", "core": ["DEU.5", "DEU.6", "DEU.8"]},
+    {"frm": "DEU.12", "to": "DEU.18", "title": "A nation under God", "place": "Plains of Moab", "when": "Same weeks", "line": "One sanctuary, canceled debts, and kings kept on a short leash.", "core": ["DEU.15", "DEU.17", "DEU.18"]},
+    {"frm": "DEU.19", "to": "DEU.26", "title": "Everyday justice", "place": "Plains of Moab", "when": "Same weeks", "line": "Courts, wages and gleaning. The weakest come first.", "core": ["DEU.24", "DEU.26"]},
+    {"frm": "DEU.27", "to": "DEU.28", "title": "Blessings and curses", "place": "Plains of Moab", "when": "Same weeks", "line": "Two mountains, two futures. The curses run long and end in exile.", "core": ["DEU.28"]},
+    {"frm": "DEU.29", "to": "DEU.31", "title": "Choose life", "place": "Plains of Moab", "when": "Same weeks", "line": "Moses demands a decision and names Joshua.", "core": ["DEU.30", "DEU.31"]},
+    {"frm": "DEU.32", "to": "DEU.32", "title": "The Song of Moses", "place": "Plains of Moab", "when": "Same day", "line": "A warning set to music, so nobody can forget it.", "core": ["DEU.32"]}
    ],
-   "hard": "Deuteronomy 20–22 has laws on war, captives and marriage that are painful to read today.",
+   "hard": "Deuteronomy 20–22 contains laws on war, captives and marriage that are hard reading today.",
    "notes": [],
    "quiz": [
-    {"q": "What follows “Hear, O Israel”?", "choices": ["The LORD our God, the LORD is One", "The LORD is a warrior", "You shall have a king"], "answer": 0, "why": "Jews call this the Shema and still pray it daily.", "ref": "DEU.6.4"},
-    {"q": "What was to happen to debts every seven years?", "choices": ["They doubled", "They were canceled", "They went to the priests"], "answer": 1, "why": "Moses adds: do not turn stingy as the seventh year gets close.", "ref": "DEU.15.1"},
+    {"q": "What follows “Hear, O Israel”?", "choices": ["The LORD our God, the LORD is One", "The LORD is a warrior", "You shall have a king"], "answer": 0, "why": "Jews call this prayer the Shema and still recite it daily.", "ref": "DEU.6.4"},
+    {"q": "What was to happen to debts every seven years?", "choices": ["They doubled", "They were canceled", "They went to the priests"], "answer": 1, "why": "Moses adds a warning: do not turn stingy as the seventh year gets close.", "ref": "DEU.15.1"},
     {"q": "At the end, what does Moses urge them to choose?", "choices": ["A leader", "A city", "Life"], "answer": 2, "why": "“Therefore choose life, so that you and your descendants may live.”", "ref": "DEU.30.19"}
    ],
-   "carry": "Moses has said everything he can. Tomorrow he climbs a mountain."
+   "carry": "Moses has finished speaking. Tomorrow he climbs a mountain and does not come down.",
+   "cards": ["treaty", "deuteronomy"]
   },
   {
-   "day": 6, "region": {"name": "The hills of Canaan", "box": [35.0, 31.65, 35.8, 33.1]},
+   "day": 6,
+   "region": {"name": "The hills of Canaan", "box": [35.0, 31.65, 35.8, 33.1]},
    "frm": "DEU.33",
    "to": "JDG.9",
-   "where": "Over the Jordan at last, then the first signs of trouble.",
-   "idea": "God keeps the promise of land, and Israel quickly forgets who gave it.",
-   "watch": ["Rahab and the Gibeonites: outsiders who end up inside.", "The lists of towns. For these families, this was the promise coming true.", "The pattern that starts in Judges 2."],
-   "visual": "tribes",
+   "where": "Across the Jordan at last, and into generations of trouble.",
+   "idea": "Israel takes the land, then forgets who gave it.",
+   "watch": ["Rahab and the Gibeonites: outsiders who talk their way in.", "The long town lists are title deeds. Each family is reading its own.", "Judges 2 sets a cycle that runs for the rest of the book."],
    "places": ["aefaa2d", "a231f80", "ab94aea", "a7e13e1", "a6f33c5", "aa4680a", "adf74d4"],
    "segments": [
-    {"frm": "DEU.33", "to": "DEU.34", "title": "Moses dies", "place": "Mount Nebo", "when": "End of year 40", "line": "Moses blesses the tribes, sees the land, and dies outside it.", "core": ["DEU.34"]},
-    {"frm": "JOS.1", "to": "JOS.2", "title": "Joshua and Rahab", "place": "Across from Jericho", "when": "1400s or 1200s BC, debated", "line": "“Be strong and courageous.” A woman in Jericho hides two spies.", "core": ["JOS.1", "JOS.2"]},
-    {"frm": "JOS.3", "to": "JOS.5", "title": "Crossing the Jordan", "place": "Jordan River, Gilgal", "when": "Spring", "line": "The river stops for the ark. Twelve stones mark the spot.", "core": ["JOS.3", "JOS.4"]},
-    {"frm": "JOS.6", "to": "JOS.8", "title": "Jericho and Ai", "place": "Jericho, Ai, Mount Ebal", "when": "Same year", "line": "Jericho’s wall falls. A hidden theft costs them the first battle at Ai.", "core": ["JOS.6", "JOS.7"]},
-    {"frm": "JOS.9", "to": "JOS.12", "title": "South, then north", "place": "Gibeon to Hazor", "when": "Several years", "line": "Gibeon tricks its way into a treaty. Two groups of kings are defeated.", "core": ["JOS.9", "JOS.10"]},
-    {"frm": "JOS.13", "to": "JOS.21", "title": "Dividing the land", "place": "Gilgal, then Shiloh", "when": "Later years", "line": "Borders and towns for each tribe. Levi gets forty-eight cities instead of a territory.", "core": ["JOS.14", "JOS.20"]},
-    {"frm": "JOS.22", "to": "JOS.24", "title": "“Choose for yourselves”", "place": "Shechem", "when": "Joshua’s old age", "line": "A near civil war is avoided. Joshua asks for a decision and dies.", "core": ["JOS.24"]},
-    {"frm": "JDG.1", "to": "JDG.2", "title": "Unfinished", "place": "Across the land", "when": "After Joshua", "line": "Many Canaanites remain. A new generation does not know the LORD.", "core": ["JDG.2"]},
-    {"frm": "JDG.3", "to": "JDG.5", "title": "Othniel, Ehud, Deborah", "place": "Jericho area, Mount Tabor", "when": "Time of the judges", "line": "Three rescues. Deborah leads, and Jael ends the war.", "core": ["JDG.4"]},
-    {"frm": "JDG.6", "to": "JDG.9", "title": "Gideon and his son", "place": "Jezreel Valley, Shechem", "when": "Time of the judges", "line": "Gideon wins with 300 men, then stumbles. His son Abimelech grabs power and is killed.", "core": ["JDG.6", "JDG.7", "JDG.9"]}
+    {"frm": "DEU.33", "to": "DEU.34", "title": "Moses dies", "place": "Mount Nebo", "when": "End of year 40", "line": "Moses sees the whole country from Mount Nebo and dies outside it.", "core": ["DEU.34"]},
+    {"frm": "JOS.1", "to": "JOS.2", "title": "Joshua and Rahab", "place": "Across from Jericho", "when": "1400s or 1200s BC, debated", "line": "“Be strong and courageous.” Rahab hides two spies on her roof.", "core": ["JOS.1", "JOS.2"]},
+    {"frm": "JOS.3", "to": "JOS.5", "title": "Crossing the Jordan", "place": "Jordan River, Gilgal", "when": "Spring", "line": "The river stops, and twelve stones mark the crossing.", "core": ["JOS.3", "JOS.4"]},
+    {"frm": "JOS.6", "to": "JOS.8", "title": "Jericho and Ai", "place": "Jericho, Ai, Mount Ebal", "when": "Same year", "line": "Jericho’s wall falls. A theft costs Israel the first fight at Ai.", "core": ["JOS.6", "JOS.7"]},
+    {"frm": "JOS.9", "to": "JOS.12", "title": "South, then north", "place": "Gibeon to Hazor", "when": "Several years", "line": "Gibeon bluffs its way into a treaty. Two coalitions of kings collapse.", "core": ["JOS.9", "JOS.10"]},
+    {"frm": "JOS.13", "to": "JOS.21", "title": "Dividing the land", "place": "Gilgal, then Shiloh", "when": "Later years", "line": "Borders and towns, tribe by tribe. Levi gets cities and no territory.", "core": ["JOS.14", "JOS.20"]},
+    {"frm": "JOS.22", "to": "JOS.24", "title": "“Choose for yourselves”", "place": "Shechem", "when": "Joshua’s old age", "line": "Joshua makes Israel swear to its choice at Shechem, then dies.", "core": ["JOS.24"]},
+    {"frm": "JDG.1", "to": "JDG.2", "title": "Unfinished", "place": "Across the land", "when": "After Joshua", "line": "Many Canaanites stay put. A new generation grows up without the story.", "core": ["JDG.2"]},
+    {"frm": "JDG.3", "to": "JDG.5", "title": "Othniel, Ehud, Deborah", "place": "Jericho area, Mount Tabor", "when": "Time of the judges", "line": "Three rescues. Deborah commands, and Jael finishes the war with a tent peg.", "core": ["JDG.4"]},
+    {"frm": "JDG.6", "to": "JDG.9", "title": "Gideon and his son", "place": "Jezreel Valley, Shechem", "when": "Time of the judges", "line": "Gideon wins with 300 men, then stumbles. His son seizes a crown and is felled by a millstone.", "core": ["JDG.6", "JDG.7", "JDG.9"]}
    ],
-   "hard": "Joshua reports whole cities being killed at God’s command. Some read this literally, some as the exaggerated war language of the time. No reading makes it easy.",
+   "hard": "Joshua reports whole cities put to death at God’s command. Some read it literally. Others see the inflated war language common to royal inscriptions of the time.",
    "notes": [
-    {"title": "What does archaeology say about Jericho?", "text": "The site was violently destroyed, but most archaeologists date that to about 1550 BC, before Joshua on either dating. A minority argue for about 1400 BC.", "src": ["Fall of Jericho (National Geographic)", "https://www.nationalgeographic.com/history/article/fall-of-jericho-oldest-city-bible-archeology"]}
+    {"title": "Did Jericho’s walls fall?", "text": "The city was violently destroyed, but most archaeologists date that to about 1550 BC, before Joshua on either common dating. A minority argue for about 1400 BC.", "src": ["Fall of Jericho (National Geographic)", "https://www.nationalgeographic.com/history/article/fall-of-jericho-oldest-city-bible-archeology"]}
    ],
    "quiz": [
-    {"q": "Who hid the Israelite spies in Jericho?", "choices": ["Deborah", "Rahab", "Jael"], "answer": 1, "why": "Watch for her name again in the family line of Jesus.", "ref": "JOS.2.1"},
-    {"q": "Which tribe received cities instead of a territory?", "choices": ["Dan", "Judah", "Levi"], "answer": 2, "why": "Their work was serving God among all the tribes.", "ref": "JOS.21.41"},
-    {"q": "What is the pattern in Judges?", "choices": ["Turn away, suffer, cry out, be rescued, repeat", "Win, build, rest, repeat", "Crown a king, lose a war, repeat"], "answer": 0, "why": "Tomorrow it gets worse each time round.", "ref": "JDG.2.18-19"}
+    {"q": "Who hid the Israelite spies in Jericho?", "choices": ["Deborah", "Rahab", "Jael"], "answer": 1, "why": "Her name turns up again in Matthew’s family tree of Jesus.", "ref": "JOS.2.1"},
+    {"q": "Which tribe received cities instead of a territory?", "choices": ["Dan", "Judah", "Levi"], "answer": 2, "why": "The Levites served among all the tribes, spread over forty-eight towns.", "ref": "JOS.21.41"},
+    {"q": "What is the pattern in Judges?", "choices": ["Turn away, suffer, cry out, be rescued, repeat", "Win, build, rest, repeat", "Crown a king, lose a war, repeat"], "answer": 0, "why": "Each turn of the wheel ends lower than the last.", "ref": "JDG.2.18-19"}
    ],
-   "carry": "Everyone has land. Almost no one remembers why."
+   "carry": "Every tribe has land. Hardly anyone remembers why.",
+   "cards": ["tribes", "jericho"]
   },
   {
-   "day": 7, "region": {"name": "Judah and the Philistine coast", "box": [34.55, 31.55, 35.45, 32.15]},
+   "day": 7,
+   "region": {"name": "Judah and the Philistine coast", "box": [34.55, 31.55, 35.45, 32.15]},
    "frm": "JDG.10",
    "to": "1SA.22",
-   "where": "The judges fall apart, and Israel asks for a king.",
-   "idea": "Without faithful leaders the nation unravels, and God looks for a different kind of king.",
-   "watch": ["“There was no king in Israel.” Where does that line appear?", "Ruth: quiet loyalty in a violent time.", "How Saul loses the throne long before he leaves it."],
-   "visual": "judges",
+   "where": "The judges fail, and Israel demands a king.",
+   "idea": "A nation without steady leaders comes apart, then crowns the wrong man.",
+   "watch": ["“There was no king in Israel.” The line returns like a verdict.", "Ruth: one quiet act of loyalty in a violent century.", "Saul loses the throne long before he leaves it."],
    "places": ["aa4680a", "a30c937", "a3b5b53", "a9bba61", "a112427", "ac24f5f", "ab183f8"],
    "route": "ark",
    "segments": [
-    {"frm": "JDG.10", "to": "JDG.12", "title": "Jephthah", "place": "Gilead", "when": "Time of the judges", "line": "A rejected son wins a war and makes a terrible vow.", "core": ["JDG.11"]},
-    {"frm": "JDG.13", "to": "JDG.16", "title": "Samson", "place": "Zorah and Gaza", "when": "Time of the judges", "line": "Great strength, poor judgment. He brings down the Philistines and himself.", "core": ["JDG.13", "JDG.16"]},
-    {"frm": "JDG.17", "to": "JDG.21", "title": "Everyone for himself", "place": "Ephraim, Dan, Gibeah", "when": "Time of the judges", "line": "Idols, a brutal crime, and a war that almost wipes out Benjamin.", "core": ["JDG.17", "JDG.21"]},
-    {"frm": "RUT.1", "to": "RUT.4", "title": "Ruth", "place": "Moab, then Bethlehem", "when": "Time of the judges", "line": "A foreign widow stays with her mother-in-law and becomes David’s great-grandmother.", "core": ["RUT.1", "RUT.2", "RUT.3", "RUT.4"]},
-    {"frm": "1SA.1", "to": "1SA.3", "title": "Hannah and Samuel", "place": "Shiloh", "when": "About 1100 BC", "line": "A prayed-for son grows up at the tent and hears God call his name.", "core": ["1SA.1", "1SA.3"]},
-    {"frm": "1SA.4", "to": "1SA.7", "title": "The ark is captured", "place": "Ebenezer to Kiriath-jearim", "when": "About 1050 BC, debated", "line": "Israel carries the ark to war, sure it will bring victory, and loses it. It comes home on a cart.", "core": ["1SA.4", "1SA.5", "1SA.6"]},
-    {"frm": "1SA.8", "to": "1SA.12", "title": "“Give us a king”", "place": "Ramah, Gilgal", "when": "Late 1000s BC", "line": "Samuel warns them. They insist. Saul is chosen.", "core": ["1SA.8", "1SA.9", "1SA.10"]},
-    {"frm": "1SA.13", "to": "1SA.15", "title": "Saul rejected", "place": "Gilgal and beyond", "when": "Late 1000s BC", "line": "Saul grows impatient, then disobeys and explains it away.", "core": ["1SA.15"]},
-    {"frm": "1SA.16", "to": "1SA.17", "title": "David", "place": "Bethlehem, Valley of Elah", "when": "Late 1000s BC", "line": "The youngest son is anointed, then faces Goliath.", "core": ["1SA.16", "1SA.17"]},
-    {"frm": "1SA.18", "to": "1SA.22", "title": "On the run", "place": "Gibeah, Nob, Adullam", "when": "Late 1000s BC", "line": "Jonathan becomes David’s friend. Saul becomes his enemy.", "core": ["1SA.18", "1SA.20", "1SA.22"]}
+    {"frm": "JDG.10", "to": "JDG.12", "title": "Jephthah", "place": "Gilead", "when": "Time of the judges", "line": "An outcast wins a war and pays for it with a reckless vow.", "core": ["JDG.11"]},
+    {"frm": "JDG.13", "to": "JDG.16", "title": "Samson", "place": "Zorah and Gaza", "when": "Time of the judges", "line": "Enormous strength, terrible judgment. Samson takes the Philistines down with him.", "core": ["JDG.13", "JDG.16"]},
+    {"frm": "JDG.17", "to": "JDG.21", "title": "Everyone for himself", "place": "Ephraim, Dan, Gibeah", "when": "Time of the judges", "line": "Homemade idols, a savage crime, and a war that nearly erases Benjamin.", "core": ["JDG.17", "JDG.21"]},
+    {"frm": "RUT.1", "to": "RUT.4", "title": "Ruth", "place": "Moab, then Bethlehem", "when": "Time of the judges", "line": "A widow from Moab follows her mother-in-law home and becomes David’s great-grandmother.", "core": ["RUT.1", "RUT.2", "RUT.3", "RUT.4"]},
+    {"frm": "1SA.1", "to": "1SA.3", "title": "Hannah and Samuel", "place": "Shiloh", "when": "About 1100 BC", "line": "Hannah’s son grows up in the sanctuary at Shiloh and hears his name in the night.", "core": ["1SA.1", "1SA.3"]},
+    {"frm": "1SA.4", "to": "1SA.7", "title": "The ark is captured", "place": "Ebenezer to Kiriath-jearim", "when": "About 1050 BC, debated", "line": "Israel carries the ark into battle as a weapon and loses it. It comes home on an oxcart.", "core": ["1SA.4", "1SA.5", "1SA.6"]},
+    {"frm": "1SA.8", "to": "1SA.12", "title": "“Give us a king”", "place": "Ramah, Gilgal", "when": "Late 1000s BC", "line": "Samuel lists what a king will cost. The people want one anyway.", "core": ["1SA.8", "1SA.9", "1SA.10"]},
+    {"frm": "1SA.13", "to": "1SA.15", "title": "Saul rejected", "place": "Gilgal and beyond", "when": "Late 1000s BC", "line": "Saul disobeys, then explains. Samuel is finished with him.", "core": ["1SA.15"]},
+    {"frm": "1SA.16", "to": "1SA.17", "title": "David", "place": "Bethlehem, Valley of Elah", "when": "Late 1000s BC", "line": "The youngest of eight brothers is anointed, then drops Goliath with a stone.", "core": ["1SA.16", "1SA.17"]},
+    {"frm": "1SA.18", "to": "1SA.22", "title": "On the run", "place": "Gibeah, Nob, Adullam", "when": "Late 1000s BC", "line": "Jonathan becomes David’s ally. Jonathan’s father hunts him.", "core": ["1SA.18", "1SA.20", "1SA.22"]}
    ],
-   "hard": "Judges 11 and 19–21 include a daughter’s death, gang rape and mass killing. They show how far things had fallen. Skip chapter 19 if you need to.",
+   "hard": "Judges 11 and 19–21 include a daughter’s death, a gang rape and mass killing. Chapter 19 is the worst of it.",
    "notes": [
-    {"title": "What happened to Shiloh?", "text": "The Bible never describes its fall here, though Jeremiah later points to its ruins. Digs found signs of burning, but who did it, and when, is argued over.", "src": ["Did the Philistines destroy Shiloh? (Biblical Archaeology Society)", "https://library.biblicalarchaeology.org/article/did-the-philistines-destroy-the-israelite-sanctuary-at-shiloh-the-archaeological-evidence/"]}
+    {"title": "What happened to Shiloh?", "text": "Samuel never describes its fall. Centuries later Jeremiah points to its ruins as a warning. Excavators found a burned layer, but who set the fire, and when, is still argued.", "src": ["Did the Philistines destroy Shiloh? (Biblical Archaeology Society)", "https://library.biblicalarchaeology.org/article/did-the-philistines-destroy-the-israelite-sanctuary-at-shiloh-the-archaeological-evidence/"]}
    ],
    "quiz": [
-    {"q": "How does the book of Judges end?", "choices": ["With a coronation", "Everyone did what was right in his own eyes", "With the ark coming home"], "answer": 1, "why": "There is no king, and the last line says so.", "ref": "JDG.21.25"},
-    {"q": "Where did the ark finally rest after the Philistines sent it back?", "choices": ["Shiloh", "Jerusalem", "Kiriath-jearim"], "answer": 2, "why": "It stays there twenty years, and later David brings it out.", "ref": "1SA.7.1-2"},
-    {"q": "What does God tell Samuel He looks at?", "choices": ["The heart", "Height", "Family"], "answer": 0, "why": "Samuel had been impressed by the oldest brother.", "ref": "1SA.16.7"}
+    {"q": "How does the book of Judges end?", "choices": ["With a coronation", "Everyone did what was right in his own eyes", "With the ark coming home"], "answer": 1, "why": "No king, and no restraint. The book stops on that line.", "ref": "JDG.21.25"},
+    {"q": "Where did the ark finally rest after the Philistines sent it back?", "choices": ["Shiloh", "Jerusalem", "Kiriath-jearim"], "answer": 2, "why": "It stays twenty years, until David comes for it.", "ref": "1SA.7.1-2"},
+    {"q": "What does God tell Samuel He looks at?", "choices": ["The heart", "Height", "Family"], "answer": 0, "why": "Samuel had already picked the tall one.", "ref": "1SA.16.7"}
    ],
-   "carry": "David has been anointed king. He is also hiding in a cave.",
+   "carry": "David is anointed king, and hiding in a cave.",
    "news": [
-    {"place": "a112427", "checked": "2026-12-31", "approved": false, "ref": "1SA.16.4", "then": "Samuel goes to Bethlehem, and the town’s elders tremble when he arrives. He anoints David, the youngest son.", "now": "Bethlehem is in the West Bank. Crowds gathered there for Christmas Eve 2026, while the town was still struggling to recover from years of war and lost tourism.", "think": "Why might a small town fear a powerful visitor?", "src": ["PBS NewsHour", "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"]}
-   ]
+    {"place": "a112427", "checked": "2026-12-31", "approved": false, "ref": "1SA.16.4", "then": "Samuel arrives in Bethlehem, and the elders come out trembling. He anoints the youngest son of Jesse.", "now": "Bethlehem lies in the West Bank. Crowds returned for Christmas Eve 2026, while the town was still recovering from war and lost tourism.", "think": "What did a small town have to fear from Samuel?", "src": ["PBS NewsHour", "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"]}
+   ],
+   "cards": ["goliath", "ruth", "judges"]
   },
   {
-   "day": 8, "region": {"name": "Judah", "box": [34.6, 31.25, 36.1, 32.2]},
+   "day": 8,
+   "region": {"name": "Judah", "box": [34.6, 31.25, 36.1, 32.2]},
    "frm": "1SA.23",
    "to": "1KI.1",
    "places": ["a15257a", "a85151a", "ae686c9", "a6046fa", "a18873f", "ad9df93", "a053f15"],
@@ -260,7 +267,8 @@
    ]
   },
   {
-   "day": 9, "region": {"name": "Israel and Judah", "box": [34.6, 30.6, 36.5, 33.6]},
+   "day": 9,
+   "region": {"name": "Israel and Judah", "box": [34.6, 30.6, 36.5, 33.6]},
    "frm": "1KI.2",
    "to": "2KI.8",
    "places": ["a15257a", "a041bb3", "a159fa4", "af301ca", "aa0b1d6", "a64f355", "a2735ff"],
@@ -270,7 +278,8 @@
    ]
   },
   {
-   "day": 10, "region": {"name": "Israel, Judah and Assyria", "box": [34.8, 31.2, 45.0, 36.8]},
+   "day": 10,
+   "region": {"name": "Israel, Judah and Assyria", "box": [34.8, 31.2, 45.0, 36.8]},
    "frm": "2KI.9",
    "to": "1CH.20",
    "places": ["a15257a", "a3d1321", "a041bb3", "a217d18", "a159fa4", "a6046fa", "af301ca"],
@@ -280,7 +289,8 @@
    ]
   },
   {
-   "day": 11, "region": {"name": "Judah and its neighbors", "box": [34.8, 30.6, 36.4, 33.6]},
+   "day": 11,
+   "region": {"name": "Judah and its neighbors", "box": [34.8, 30.6, 36.4, 33.6]},
    "frm": "1CH.21",
    "to": "2CH.33",
    "places": ["a15257a", "a84f426", "a3d1321", "af301ca", "a159fa4", "a2735ff", "a2fe63c"],
@@ -290,7 +300,8 @@
    ]
   },
   {
-   "day": 12, "region": {"name": "Babylon and Persia", "box": [43.5, 31.0, 49.0, 35.3]},
+   "day": 12,
+   "region": {"name": "Babylon and Persia", "box": [43.5, 31.0, 49.0, 35.3]},
    "frm": "2CH.34",
    "to": "JOB.5",
    "places": ["a15257a", "ab9696f", "a033b84", "a217d18", "a88310a", "a8394b8", "addc3e7"],
@@ -303,7 +314,8 @@
    ]
   },
   {
-   "day": 13, "region": {"name": "Jerusalem and the Jordan", "box": [34.9, 31.4, 35.9, 32.1]},
+   "day": 13,
+   "region": {"name": "Jerusalem and the Jordan", "box": [34.9, 31.4, 35.9, 32.1]},
    "frm": "JOB.6",
    "to": "PSA.18",
    "places": ["af20c46", "ac6b210", "a104820", "ab45bd3", "ae686c9", "a81ab85", "acd48d6"],
@@ -313,7 +325,8 @@
    ]
   },
   {
-   "day": 14, "region": {"name": "Jerusalem to Lebanon", "box": [34.8, 31.2, 36.2, 33.8]},
+   "day": 14,
+   "region": {"name": "Jerusalem to Lebanon", "box": [34.8, 31.2, 36.2, 33.8]},
    "frm": "PSA.19",
    "to": "PSA.78",
    "places": ["af20c46", "af301ca", "abd9596", "a730058", "a2735ff", "a15257a", "aa7a40a"],
@@ -322,7 +335,8 @@
    ]
   },
   {
-   "day": 15, "region": {"name": "Jerusalem and Edom", "box": [34.7, 30.5, 36.0, 32.9]},
+   "day": 15,
+   "region": {"name": "Jerusalem and Edom", "box": [34.7, 30.5, 36.0, 32.9]},
    "frm": "PSA.79",
    "to": "PSA.147",
    "places": ["a15257a", "af20c46", "af301ca", "a3d18b2", "a581f0c", "a217d18", "a2735ff"],
@@ -331,7 +345,8 @@
    ]
   },
   {
-   "day": 16, "region": {"name": "Jerusalem", "box": [34.95, 31.55, 35.5, 32.0]},
+   "day": 16,
+   "region": {"name": "Jerusalem", "box": [34.95, 31.55, 35.5, 32.0]},
    "frm": "PSA.148",
    "to": "ECC.12",
    "places": ["a15257a", "af301ca", "af20c46"],
@@ -342,7 +357,8 @@
    ]
   },
   {
-   "day": 17, "region": {"name": "Judah and its neighbors", "box": [34.8, 31.0, 36.0, 33.7]},
+   "day": 17,
+   "region": {"name": "Judah and its neighbors", "box": [34.8, 31.0, 36.0, 33.7]},
    "frm": "SNG.1",
    "to": "ISA.34",
    "places": ["a15257a", "af301ca", "a3d1321", "af20c46", "aa0b1d6", "a217d18", "a730058"],
@@ -352,7 +368,8 @@
    ]
   },
   {
-   "day": 18, "region": {"name": "Judah to Babylon", "box": [34.8, 31.0, 46.3, 36.7]},
+   "day": 18,
+   "region": {"name": "Judah to Babylon", "box": [34.8, 31.0, 46.3, 36.7]},
    "frm": "ISA.35",
    "to": "JER.3",
    "places": ["a15257a", "a3d1321", "af20c46", "af301ca", "a217d18", "a32a4f8", "a730058"],
@@ -362,7 +379,8 @@
    ]
   },
   {
-   "day": 19, "region": {"name": "Jerusalem", "box": [35.05, 31.65, 35.45, 31.9]},
+   "day": 19,
+   "region": {"name": "Jerusalem", "box": [35.05, 31.65, 35.45, 31.9]},
    "frm": "JER.4",
    "to": "JER.36",
    "places": ["a15257a", "a217d18", "af301ca", "a32a4f8", "af20c46", "ad81b79", "ab34789"],
@@ -371,7 +389,8 @@
    ]
   },
   {
-   "day": 20, "region": {"name": "Judah to Babylon", "box": [34.8, 30.8, 46.3, 34.5]},
+   "day": 20,
+   "region": {"name": "Judah to Babylon", "box": [34.8, 30.8, 46.3, 34.5]},
    "frm": "JER.37",
    "to": "EZK.12",
    "places": ["a217d18", "a15257a", "af301ca", "aa0b1d6", "a32a4f8", "af20c46", "a2735ff"],
@@ -382,7 +401,8 @@
    ]
   },
   {
-   "day": 21, "region": {"name": "Judah and its neighbors", "box": [34.8, 31.0, 36.2, 33.5]},
+   "day": 21,
+   "region": {"name": "Judah and its neighbors", "box": [34.8, 31.0, 36.2, 33.5]},
    "frm": "EZK.13",
    "to": "EZK.47",
    "places": ["af301ca", "a15257a", "a217d18", "a160272", "a041bb3", "a0aa664", "a6046fa"],
@@ -391,7 +411,8 @@
    ]
   },
   {
-   "day": 22, "region": {"name": "Judah to Babylon", "box": [34.8, 31.0, 46.3, 36.7]},
+   "day": 22,
+   "region": {"name": "Judah to Babylon", "box": [34.8, 31.0, 46.3, 36.7]},
    "frm": "EZK.48",
    "to": "AMO.9",
    "places": ["af301ca", "a15257a", "a217d18", "a041bb3", "a1c0469", "a3d1321", "a32a4f8"],
@@ -404,7 +425,8 @@
    ]
   },
   {
-   "day": 23, "region": {"name": "Jerusalem to Nineveh", "box": [34.8, 31.0, 43.6, 36.8]},
+   "day": 23,
+   "region": {"name": "Jerusalem to Nineveh", "box": [34.8, 31.0, 43.6, 36.8]},
    "frm": "OBA.1",
    "to": "MAL.4",
    "places": ["a15257a", "a70fd5d", "af20c46", "af301ca", "a3d1321", "a2735ff", "abd9596"],
@@ -421,7 +443,8 @@
    ]
   },
   {
-   "day": 24, "region": {"name": "Galilee and Judea", "box": [34.9, 31.6, 35.9, 33.1]},
+   "day": 24,
+   "region": {"name": "Galilee and Judea", "box": [34.9, 31.6, 35.9, 33.1]},
    "frm": "MAT.1",
    "to": "MRK.5",
    "places": ["a9cf1e8", "a15257a", "a149f13", "ae686c9", "af5884f", "a112427", "af2161c"],
@@ -431,7 +454,8 @@
    ]
   },
   {
-   "day": 25, "region": {"name": "Galilee and the coast", "box": [34.9, 31.6, 35.9, 33.7]},
+   "day": 25,
+   "region": {"name": "Galilee and the coast", "box": [34.9, 31.6, 35.9, 33.7]},
    "frm": "MRK.6",
    "to": "LUK.15",
    "places": ["a15257a", "a9cf1e8", "a149f13", "af5884f", "af2161c", "a98e4d7", "a160272"],
@@ -441,7 +465,8 @@
    ]
   },
   {
-   "day": 26, "region": {"name": "Jerusalem", "box": [35.12, 31.68, 35.38, 31.86]},
+   "day": 26,
+   "region": {"name": "Jerusalem", "box": [35.12, 31.68, 35.38, 31.86]},
    "frm": "LUK.16",
    "to": "ACT.2",
    "places": ["a15257a", "a9cf1e8", "a149f13", "af5884f", "a4f35bc", "af2161c", "ac2c4c5"],
@@ -452,7 +477,8 @@
    ]
   },
   {
-   "day": 27, "region": {"name": "Jerusalem to Ephesus", "box": [27.0, 31.6, 36.6, 38.4]},
+   "day": 27,
+   "region": {"name": "Jerusalem to Ephesus", "box": [27.0, 31.6, 36.6, 38.4]},
    "frm": "ACT.3",
    "to": "ROM.8",
    "places": ["a15257a", "a58735e", "ae41ab4", "a69c1d4", "af301ca", "a197f19", "a5feb15"],
@@ -462,7 +488,8 @@
    ]
   },
   {
-   "day": 28, "region": {"name": "Greece and Asia Minor", "box": [22.0, 37.2, 29.0, 41.3]},
+   "day": 28,
+   "region": {"name": "Greece and Asia Minor", "box": [22.0, 37.2, 29.0, 41.3]},
    "frm": "ROM.9",
    "to": "EPH.6",
    "places": ["a15257a", "a69e1b8", "aef4242", "a6f437a", "a197f19", "a5feb15", "a149f13"],
@@ -475,7 +502,8 @@
    ]
   },
   {
-   "day": 29, "region": {"name": "Greece and Asia Minor", "box": [22.0, 37.2, 29.4, 41.3]},
+   "day": 29,
+   "region": {"name": "Greece and Asia Minor", "box": [22.0, 37.2, 29.4, 41.3]},
    "frm": "PHP.1",
    "to": "1PE.2",
    "places": ["af301ca", "ab60a74", "a69e1b8", "a83fb1e", "a9acaaf", "afa9d8e", "a5feb15"],
@@ -494,7 +522,8 @@
    ]
   },
   {
-   "day": 30, "region": {"name": "Asia Minor", "box": [26.8, 37.6, 29.3, 39.2]},
+   "day": 30,
+   "region": {"name": "Asia Minor", "box": [26.8, 37.6, 29.3, 39.2]},
    "frm": "1PE.3",
    "to": "REV.22",
    "places": ["a3f0756", "a15257a", "a0aa664", "aab4a5f", "a94b661", "a197f19", "af301ca"],
@@ -570,14 +599,296 @@
   {"term": "Bethlehem", "kind": "Place", "match": ["Bethlehem"], "text": "A town just south of Jerusalem. It is the home of David and of Ruth’s new family."}
  ],
  "visuals": {
-  "family": {"type": "family", "title": "The family of the promise", "lines": [["Adam", "ten generations to Noah", "GEN.5"], ["Noah", "ten more, through Shem, to Abraham", "GEN.11"], ["Abraham", "with Hagar: Ishmael. With Sarah: Isaac", "GEN.21"], ["Isaac", "with Rebekah: Esau and Jacob", "GEN.25"], ["Jacob, called Israel", "twelve sons and a daughter, Dinah", "GEN.35"]], "groups": [["Leah", ["Reuben", "Simeon", "Levi", "Judah", "Issachar", "Zebulun"]], ["Rachel", ["Joseph", "Benjamin"]], ["Bilhah", ["Dan", "Naphtali"]], ["Zilpah", ["Gad", "Asher"]]], "mark": ["Judah", "Joseph"], "note": "Watch Joseph today. Watch Judah for the rest of the Bible: David comes from his line."},
-  "plagues": {"type": "table", "title": "Ten plagues, and who starts to notice", "cols": ["Plague", "What changes", "Where"], "rows": [["1. Blood", "The magicians copy it", "EXO.7.22"], ["2. Frogs", "Pharaoh asks for prayer", "EXO.8.8"], ["3. Gnats", "The magicians give up: “the finger of God”", "EXO.8.19"], ["4. Flies", "Goshen, where Israel lives, is spared", "EXO.8.22"], ["5. Livestock", "Israel’s animals live", "EXO.9.4"], ["6. Boils", "The magicians cannot even stand", "EXO.9.11"], ["7. Hail", "Some officials listen. Pharaoh: “I have sinned”", "EXO.9.27"], ["8. Locusts", "His own officials beg him to give in", "EXO.10.7"], ["9. Darkness", "He offers to let the people go, but not their herds", "EXO.10.24"], ["10. Firstborn", "He sends them out in the night", "EXO.12.31"]]},
-  "tabernacle": {"type": "plan", "title": "God’s tent, seen from above", "note": "The entrance faces east. The closer you go to the ark, the fewer people may enter. The courtyard is 100 by 50 cubits, roughly 45 by 23 meters.", "items": [["altar", "Bronze altar", "Everyone’s offerings are burned here, just inside the gate.", "EXO.27.1"], ["basin", "Basin", "Priests wash before they serve.", "EXO.30.18"], ["table", "Table of bread", "Twelve loaves, set out fresh each Sabbath.", "LEV.24.5"], ["lamp", "Lampstand", "Pure gold, kept burning.", "EXO.25.31"], ["incense", "Incense altar", "Just in front of the veil.", "EXO.30.6"], ["ark", "The ark", "A gold-covered chest behind the veil. One man enters, once a year.", "EXO.25.10"]]},
-  "offerings": {"type": "table", "title": "Five offerings", "cols": ["Offering", "What it is for", "Where"], "rows": [["Burnt", "Wholly given to God", "LEV.1.3"], ["Grain", "A gift from daily food", "LEV.2.1"], ["Peace", "A shared meal of thanks", "LEV.3.1"], ["Sin", "Cleansing after an unintended wrong", "LEV.4.2"], ["Guilt", "Repaying what was damaged, plus a fifth", "LEV.5.16"]]},
-  "forty": {"type": "timeline", "title": "Forty years, mostly silent", "items": [["Year 1, month 3", "Israel reaches Sinai", "EXO.19.1", 0], ["Year 2, month 1", "The tabernacle is set up", "EXO.40.17", 3], ["Year 2, month 2", "They leave Sinai", "NUM.10.11", 6], ["Year 2", "The spies return and Israel refuses", "NUM.14.34", 9], ["About 38 years", "Very little is recorded", "", 50], ["Year 40, month 5", "Aaron dies on Mount Hor", "NUM.33.38", 91], ["Year 40, month 11", "Moses begins his last speeches", "DEU.1.3", 97]], "note": "Miriam dies in chapter 20. No year is given there, but it is usually read as year 40 too."},
-  "deuteronomy": {"type": "table", "title": "Deuteronomy on one page", "cols": ["Part", "In a line", "Where"], "rows": [["Look back", "What happened, and what went wrong", "DEU.1"], ["The heart of it", "Love God with everything you have", "DEU.6.5"], ["The laws", "Worship, leaders, justice, the poor", "DEU.12"], ["The outcome", "Blessing or curse", "DEU.28"], ["The choice", "“Choose life”", "DEU.30.19"], ["The song", "So they remember", "DEU.32"], ["The end", "Moses dies (tomorrow)", "DEU.34"]]},
-  "tribes": {"type": "tribes", "title": "Who settled where", "west": ["Asher", "Naphtali", "Zebulun", "Issachar", "Manasseh, west half", "Ephraim", "Dan, then moved north", "Benjamin", "Judah", "Simeon, inside Judah"], "east": ["Manasseh, east half", "Gad", "Reuben"], "note": "A rough sketch, north at the top. Levi has forty-eight cities spread among the others. Joseph’s share went to his two sons, Ephraim and Manasseh."},
-  "judges": {"type": "bars", "title": "Years of trouble, years of rest", "cols": ["Trouble", "Rest"], "rows": [["Othniel", 8, 40, "JDG.3.8"], ["Ehud", 18, 80, "JDG.3.14"], ["Deborah", 20, 40, "JDG.4.3"], ["Gideon", 7, 40, "JDG.6.1"], ["Jephthah", 18, 0, "JDG.10.8"], ["Samson", 40, 0, "JDG.13.1"]], "note": "After Gideon, Judges never again says the land had rest. The six and twenty years Jephthah and Samson led are not called rest."}
+  "family": {
+   "type": "family",
+   "kind": "Lineage",
+   "title": "The house of Jacob",
+   "hook": "Three generations, four mothers, twelve sons.",
+   "lines": [["Abraham", "with Hagar: Ishmael. With Sarah: Isaac", "GEN.21"], ["Isaac", "with Rebekah: Esau and Jacob", "GEN.25"], ["Jacob, called Israel", "twelve sons and a daughter, Dinah", "GEN.35"]],
+   "groups": [["Leah", ["Reuben", "Simeon", "Levi", "Judah", "Issachar", "Zebulun"]], ["Rachel", ["Joseph", "Benjamin"]], ["Bilhah", ["Dan", "Naphtali"]], ["Zilpah", ["Gad", "Asher"]]],
+   "mark": ["Judah", "Joseph"],
+   "note": "Joseph dominates today. Judah matters longer: David’s line runs through him."
+  },
+  "plagues": {
+   "type": "table",
+   "kind": "Chronicle",
+   "title": "Ten plagues",
+   "hook": "Track who cracks first. It is not Pharaoh.",
+   "cols": ["Plague", "What changes", "Where"],
+   "rows": [
+    ["1. Blood", "The magicians copy it", "EXO.7.22"],
+    ["2. Frogs", "Pharaoh asks for prayer", "EXO.8.8"],
+    ["3. Gnats", "The magicians give up: “the finger of God”", "EXO.8.19"],
+    ["4. Flies", "Goshen, where Israel lives, is spared", "EXO.8.22"],
+    ["5. Livestock", "Israel’s animals live", "EXO.9.4"],
+    ["6. Boils", "The magicians cannot even stand", "EXO.9.11"],
+    ["7. Hail", "Some officials listen. Pharaoh: “I have sinned”", "EXO.9.27"],
+    ["8. Locusts", "His own officials beg him to give in", "EXO.10.7"],
+    ["9. Darkness", "He offers to let the people go, but not their herds", "EXO.10.24"],
+    ["10. Firstborn", "He sends them out in the night", "EXO.12.31"]
+   ]
+  },
+  "tabernacle": {
+   "type": "parts",
+   "kind": "Floor plan",
+   "title": "The tabernacle",
+   "hook": "Six objects, three zones, one way in.",
+   "draw": "tent",
+   "note": "The entrance faces east. Each step toward the ark admits fewer people. The courtyard measured 100 by 50 cubits, roughly 45 by 23 meters (150 by 75 feet).",
+   "items": [
+    ["altar", "Bronze altar", "Everyone’s offerings are burned here, just inside the gate.", "EXO.27.1"],
+    ["basin", "Basin", "Priests wash before they serve.", "EXO.30.18"],
+    ["table", "Table of bread", "Twelve loaves, set out fresh each Sabbath.", "LEV.24.5"],
+    ["lamp", "Lampstand", "Pure gold, kept burning.", "EXO.25.31"],
+    ["incense", "Incense altar", "Just in front of the veil.", "EXO.30.6"],
+    ["ark", "The ark", "A gold-covered chest behind the veil. One man enters, once a year.", "EXO.25.10"]
+   ]
+  },
+  "offerings": {
+   "type": "table",
+   "kind": "Reference",
+   "title": "Five offerings",
+   "hook": "What each sacrifice was for.",
+   "cols": ["Offering", "What it is for", "Where"],
+   "rows": [
+    ["Burnt", "Wholly given to God", "LEV.1.3"],
+    ["Grain", "A gift from daily food", "LEV.2.1"],
+    ["Peace", "A shared meal of thanks", "LEV.3.1"],
+    ["Sin", "Cleansing after an unintended wrong", "LEV.4.2"],
+    ["Guilt", "Repaying what was damaged, plus a fifth", "LEV.5.16"]
+   ]
+  },
+  "forty": {
+   "type": "timeline",
+   "kind": "Timeline",
+   "title": "Forty years in the desert",
+   "hook": "Thirty-eight years pass almost without a word.",
+   "items": [
+    ["Year 1, month 3", "Israel reaches Sinai", "EXO.19.1", 0],
+    ["Year 2, month 1", "The tabernacle is set up", "EXO.40.17", 3],
+    ["Year 2, month 2", "They leave Sinai", "NUM.10.11", 6],
+    ["Year 2", "The spies return and Israel refuses", "NUM.14.34", 9],
+    ["About 38 years", "Hardly a word is recorded", "", 50],
+    ["Year 40, month 5", "Aaron dies on Mount Hor", "NUM.33.38", 91],
+    ["Year 40, month 11", "Moses begins his last speeches", "DEU.1.3", 97]
+   ],
+   "note": "Miriam dies in chapter 20. No year is given there, but it is usually read as year 40 too."
+  },
+  "deuteronomy": {
+   "type": "table",
+   "kind": "Reference",
+   "title": "Deuteronomy on one page",
+   "hook": "Moses’ last speeches on one page.",
+   "cols": ["Part", "In a line", "Where"],
+   "rows": [
+    ["Look back", "What happened, and what went wrong", "DEU.1"],
+    ["The heart of it", "Love God with everything you have", "DEU.6.5"],
+    ["The laws", "Worship, leaders, justice, the poor", "DEU.12"],
+    ["The outcome", "Blessing or curse", "DEU.28"],
+    ["The choice", "“Choose life”", "DEU.30.19"],
+    ["The song", "So they remember", "DEU.32"],
+    ["The end", "Moses dies (tomorrow)", "DEU.34"]
+   ]
+  },
+  "tribes": {
+   "type": "tribes",
+   "kind": "Map",
+   "title": "Who settled where",
+   "hook": "Twelve tribes, one river.",
+   "west": ["Asher", "Naphtali", "Zebulun", "Issachar", "Manasseh, west half", "Ephraim", "Dan, then moved north", "Benjamin", "Judah", "Simeon, inside Judah"],
+   "east": ["Manasseh, east half", "Gad", "Reuben"],
+   "note": "North is at the top. Levi’s forty-eight towns are scattered among the rest. Joseph’s share went to his sons, Ephraim and Manasseh."
+  },
+  "judges": {
+   "type": "bars",
+   "kind": "Chronicle",
+   "title": "Trouble and rest under the judges",
+   "hook": "How long each peace lasted.",
+   "cols": ["Trouble", "Rest"],
+   "rows": [
+    ["Othniel", 8, 40, "JDG.3.8"],
+    ["Ehud", 18, 80, "JDG.3.14"],
+    ["Deborah", 20, 40, "JDG.4.3"],
+    ["Gideon", 7, 40, "JDG.6.1"],
+    ["Jephthah", 18, 0, "JDG.10.8"],
+    ["Samson", 40, 0, "JDG.13.1"]
+   ],
+   "note": "After Gideon, Judges never says the land had rest again. Jephthah leads six years and Samson twenty, and neither term is called peace."
+  },
+  "lineage": {
+   "type": "lineage",
+   "kind": "Lineage",
+   "title": "Adam to Abraham",
+   "hook": "Twenty names, and life spans that collapse after the flood.",
+   "split": ["Before the flood", "After the flood"],
+   "people": [
+    ["Adam", 930, "GEN.5.5", "The first name on the list. His name is also the Hebrew word for human."],
+    ["Seth", 912, "GEN.5.8", "Born after Abel’s murder."],
+    ["Enosh", 905, "GEN.5.11", "In his time people begin to call on the name of the LORD."],
+    ["Kenan", 910, "GEN.5.14", ""],
+    ["Mahalalel", 895, "GEN.5.17", ""],
+    ["Jared", 962, "GEN.5.20", ""],
+    ["Enoch", 365, "GEN.5.24", "The shortest life before the flood. Genesis does not say he died, only that God took him."],
+    ["Methuselah", 969, "GEN.5.27", "The longest life in the Bible. By these numbers he dies in the year of the flood."],
+    ["Lamech", 777, "GEN.5.31", ""],
+    ["Noah", 950, "GEN.9.29", "Six hundred years old when the water comes."],
+    ["Shem", 600, "GEN.11.10-11", "Boards the ark with his father."],
+    ["Arphaxad", 438, "GEN.11.12-13", "Born two years after the flood."],
+    ["Shelah", 433, "GEN.11.14-15", ""],
+    ["Eber", 464, "GEN.11.16-17", "His name may lie behind the word Hebrew."],
+    ["Peleg", 239, "GEN.11.18-19", "His name means division. Life spans halve from here."],
+    ["Reu", 239, "GEN.11.20-21", ""],
+    ["Serug", 230, "GEN.11.22-23", ""],
+    ["Nahor", 148, "GEN.11.24-25", "Abraham’s grandfather. One of Abraham’s brothers has the same name."],
+    ["Terah", 205, "GEN.11.32", "Leads the family out of Ur and dies in Haran."],
+    ["Abraham", 175, "GEN.25.7", "A hundred years old when Isaac is born."]
+   ],
+   "start": "Noah",
+   "note": "Ages follow the Hebrew text. The old Greek and Samaritan versions give different numbers. A Sumerian king list from ancient Iraq shows the same shape: enormous reigns before a flood, shorter ones after."
+  },
+  "noah": {
+   "type": "compare",
+   "kind": "Scale",
+   "title": "Noah’s ark, to scale",
+   "hook": "Longer than a football field, with no sail or rudder mentioned.",
+   "axis": "long",
+   "items": [
+    ["Noah’s ark", 137, "300 cubits, about 137 m (450 ft)", "ark"],
+    ["Football field", 110, "110 m (360 ft) with end zones", "field"],
+    ["Khufu’s royal ship", 43, "43 m (142 ft), Egypt, about 2500 BC", "ship"],
+    ["Titanic", 269, "269 m (883 ft), launched 1911", "ship"]
+   ],
+   "note": "Genesis 6:15 gives 300 by 50 by 30 cubits, with three decks. An older Babylonian flood tablet describes a round boat about 70 m across.",
+   "src": ["PBS NewsHour on the Babylonian tablet", "https://www.pbs.org/newshour/world/new-evidence-suggests-noahs-ark-may-have-been-round"]
+  },
+  "ziggurat": {
+   "type": "parts",
+   "kind": "Artifact",
+   "title": "The ziggurat of Ur",
+   "hook": "A brick mountain for the moon god, in Abraham’s traditional hometown.",
+   "draw": "ziggurat",
+   "start": "stairs",
+   "items": [
+    ["temple", "Shrine", "A temple to the moon god Nanna stood on top. Nothing of it survives."],
+    ["upper", "Upper terraces", "Lost long ago. Drawings of them are educated guesses, and so is the original height of 20 to 30 m (70 to 100 ft)."],
+    ["stairs", "Three stairways", "Three long flights climb the front and meet at a single gate."],
+    ["base", "First terrace", "About 64 by 45 m (210 by 150 ft), a mudbrick core faced with baked brick. Its front was rebuilt in the 1980s."]
+   ],
+   "note": "King Ur-Nammu began it around 2100 BC. Many scholars think towers like this lie behind the story of Babel in Genesis 11.",
+   "src": ["Ziggurat of Ur (Lumen Learning)", "https://courses.lumenlearning.com/suny-arthistory1/chapter/ziggurat-of-ur/"]
+  },
+  "stele": {
+   "type": "parts",
+   "kind": "Artifact",
+   "title": "The first mention of Israel",
+   "hook": "A pharaoh boasts that Israel is finished. The date: about 1208 BC.",
+   "draw": "stele",
+   "start": "israel",
+   "items": [
+    ["scene", "Carved scene", "Pharaoh Merneptah stands before the god Amun, shown twice."],
+    ["text", "Victory hymn", "Most of the text celebrates a win over the Libyans."],
+    ["israel", "The Israel line", "Near the end comes a short list of defeated enemies in Canaan. Israel is among them, written as a people and not as a city or land."]
+   ],
+   "note": "Flinders Petrie found the slab at Thebes in 1896. It now belongs to the Egyptian Museum in Cairo.",
+   "src": ["Merneptah Stele (Biblical Archaeology Society)", "https://library.biblicalarchaeology.org/?p=121817"]
+  },
+  "chest": {
+   "type": "parts",
+   "kind": "Artifact",
+   "title": "The ark of the covenant",
+   "hook": "About the size of a large trunk, and nobody could touch it.",
+   "draw": "chest",
+   "start": "cover",
+   "items": [
+    ["cherubim", "Cherubim", "Two winged figures of hammered gold face each other over the lid.", "EXO.25.20"],
+    ["cover", "Mercy seat", "A solid gold lid. God promises to speak from above it.", "EXO.25.22"],
+    ["box", "Chest", "Acacia wood plated in gold: about 114 cm long, 69 cm wide and 69 cm high (45 by 27 by 27 in). The stone tablets go inside.", "EXO.25.10"],
+    ["poles", "Poles", "Fixed in place for good, so the ark could be moved without a hand on it.", "EXO.25.15"]
+   ],
+   "note": "Exodus never describes the cherubim closely. Carved guardians elsewhere in the ancient world often combine a human head, a lion’s body and wings."
+  },
+  "camp": {
+   "type": "parts",
+   "kind": "Floor plan",
+   "title": "The camp in marching order",
+   "hook": "Every tribe has a side. The tent holds the middle.",
+   "draw": "camp",
+   "start": "tent",
+   "items": [
+    ["east", "East", "Judah, Issachar and Zebulun. They march first.", "NUM.2.3"],
+    ["south", "South", "Reuben, Simeon and Gad.", "NUM.2.10"],
+    ["west", "West", "Ephraim, Manasseh and Benjamin.", "NUM.2.18"],
+    ["north", "North", "Dan, Asher and Naphtali. They bring up the rear.", "NUM.2.25"],
+    ["levi", "Levites", "A buffer around the tent: priests to the east, and the clans of Kohath, Gershon and Merari on the other sides.", "NUM.3.38"],
+    ["tent", "Tabernacle", "At the center, with its entrance to the east.", "NUM.2.17"]
+   ],
+   "note": "Egyptian reliefs of the battle of Kadesh show Ramesses II camped the same way: a rectangle, entered from the east, with the royal tent at its heart.",
+   "src": ["The Divine Warrior in His Tent (Biblical Archaeology Society)", "https://library.biblicalarchaeology.org/article/the-divine-warrior-in-his-tent/"]
+  },
+  "treaty": {
+   "type": "table",
+   "kind": "Reference",
+   "title": "A treaty in disguise",
+   "hook": "Deuteronomy follows the outline of an ancient treaty.",
+   "cols": ["Treaty clause", "What Moses does", "Where"],
+   "rows": [
+    ["Who is speaking", "Names the parties and the place", "DEU.1.1"],
+    ["Shared history", "Recalls what God has done for Israel", "DEU.1.6"],
+    ["Terms", "Sets out the laws", "DEU.5.6"],
+    ["Public reading", "Orders it read aloud every seven years", "DEU.31.10"],
+    ["Witnesses", "Calls on heaven and earth", "DEU.30.19"],
+    ["Blessings and curses", "Spells out both outcomes", "DEU.28.1"]
+   ],
+   "note": "Great kings used this outline to bind smaller ones. Scholars compare Deuteronomy with Hittite treaties of the 1300s and 1200s BC and with Assyrian ones of the 600s BC, and disagree over which is closer.",
+   "src": ["Ancient Treaty Structures and Deuteronomy (ESV Global Study Bible)", "https://www.esv.org/resources/esv-global-study-bible/chart-05-01"]
+  },
+  "jericho": {
+   "type": "compare",
+   "kind": "Scale",
+   "title": "The tower under Jericho",
+   "hook": "Already older to Joshua than Joshua is to us.",
+   "axis": "tall",
+   "items": [
+    ["A person", 1.7, "1.7 m (5 ft 7 in)", "man"],
+    ["Tower of Jericho", 8.5, "8.5 m (28 ft), about 8000 BC", "tower"]
+   ],
+   "note": "Kathleen Kenyon’s team dug it out in the 1950s: solid stone, with 22 steps inside. Nobody is sure what it was for. By Joshua’s day it had been buried for thousands of years.",
+   "src": ["Tower of Jericho (Wikipedia)", "https://en.wikipedia.org/wiki/Tower_of_Jericho"]
+  },
+  "goliath": {
+   "type": "compare",
+   "kind": "Scale",
+   "title": "How tall was Goliath?",
+   "hook": "The oldest manuscripts cut him down by three feet.",
+   "axis": "tall",
+   "items": [
+    ["Typical man", 1.65, "About 1.65 m (5 ft 5 in)", "man"],
+    ["Goliath, Dead Sea Scrolls", 2.06, "Four cubits and a span: 2.06 m (6 ft 9 in)", "man"],
+    ["Goliath, later Hebrew text", 2.97, "Six cubits and a span: 2.97 m (9 ft 9 in)", "man"]
+   ],
+   "note": "The Dead Sea Scrolls and most old Greek copies say four cubits. The standard Hebrew text, which most Bibles follow, says six. Either way he towers over the line.",
+   "src": ["How Tall Was Goliath? (Crossway)", "https://www.crossway.org/articles/how-tall-was-goliath-a-textual-dilemma/"]
+  },
+  "ruth": {
+   "type": "lineage",
+   "kind": "Lineage",
+   "title": "Perez to David",
+   "hook": "Ten names turn a love story into a royal pedigree.",
+   "people": [
+    ["Perez", 0, "RUT.4.18", "Judah’s son by Tamar, from Genesis 38."],
+    ["Hezron", 0, "RUT.4.18", ""],
+    ["Ram", 0, "RUT.4.19", ""],
+    ["Amminadab", 0, "RUT.4.19", "Aaron’s father-in-law."],
+    ["Nahshon", 0, "RUT.4.20", "Leads the tribe of Judah in the desert."],
+    ["Salmon", 0, "RUT.4.20", "Matthew’s Gospel names Rahab as his wife."],
+    ["Boaz", 0, "RUT.4.21", "Marries Ruth, a widow from Moab."],
+    ["Obed", 0, "RUT.4.21", "Ruth’s son."],
+    ["Jesse", 0, "RUT.4.22", "Of Bethlehem, father of eight sons."],
+    ["David", 0, "RUT.4.22", "The youngest son, and the next king."]
+   ],
+   "start": "Boaz",
+   "note": "Ten names may skip some generations. Ancient family lists often did."
+  }
  },
  "tracks": [
   {"id": "abraham", "title": "Abraham’s Route", "color": "#F0D98C", "routes": ["abraham"]},
@@ -613,31 +924,31 @@
  "routes": {
   "abraham": {
    "title": "Abraham’s journey",
-   "intro": "From a city in the east to a burial cave in Hebron. The stops are named in Genesis. The roads between them are our best guess.",
+   "intro": "From a city on the Euphrates to a burial cave in Hebron. Genesis names the stops. The roads between them are inferred.",
    "stops": [
-    {"place": "a6cf75c", "ref": "GEN.11.31", "label": "proposed", "text": "His father Terah leaves Ur with the family.", "alt": "Urfa, in Turkey, is the other main candidate."},
-    {"place": "a6d9af3", "ref": "GEN.11.31", "label": "named", "text": "They stop here and settle. Later God tells Abram to go."},
-    {"place": "adf74d4", "ref": "GEN.12.6", "label": "named", "text": "First stop in Canaan. God promises him this land."},
+    {"place": "a6cf75c", "ref": "GEN.11.31", "label": "proposed", "text": "Terah takes his family out of Ur.", "alt": "Urfa, in Turkey, is the other main candidate."},
+    {"place": "a6d9af3", "ref": "GEN.11.31", "label": "named", "text": "They stop here, and Terah dies. Abram goes on without him."},
+    {"place": "adf74d4", "ref": "GEN.12.6", "label": "named", "text": "His first stop in Canaan. God promises him the land."},
     {"place": "a64f355", "ref": "GEN.12.8", "label": "named", "text": "He camps between Bethel and Ai and builds an altar."},
-    {"place": "af301ca", "ref": "GEN.12.10", "label": "named", "text": "A famine drives him south. The exact place is not given."},
+    {"place": "af301ca", "ref": "GEN.12.10", "label": "named", "text": "Famine drives him to Egypt, where he passes Sarai off as his sister."},
     {"place": "a85151a", "ref": "GEN.13.18", "label": "named", "text": "Back in Canaan, he settles by the oaks of Mamre."},
-    {"place": "a3f5814", "ref": "GEN.20.1", "label": "proposed", "text": "He stays among a foreign king’s people.", "alt": "The site of Gerar is likely, not certain."},
-    {"place": "a075d61", "ref": "GEN.21.33", "label": "named", "text": "He makes a treaty over a well and plants a tree.", "alt": "The town is well known. Which nearby site held Abraham’s well is less clear."},
-    {"place": "adaf385", "ref": "GEN.22.2", "label": "tradition", "text": "He is asked to offer Isaac, and is stopped.", "alt": "2 Chronicles 3:1 puts Mount Moriah in Jerusalem. Samaritan tradition says Mount Gerizim."},
-    {"place": "a85151a", "ref": "GEN.23.19", "label": "named", "text": "He buys a cave to bury Sarah. It is the first piece of the land he owns."}
+    {"place": "a3f5814", "ref": "GEN.20.1", "label": "proposed", "text": "He tries the sister story again, on a different king.", "alt": "The site of Gerar is likely, not certain."},
+    {"place": "a075d61", "ref": "GEN.21.33", "label": "named", "text": "A treaty over a well, and a tree to mark it.", "alt": "The town is well known. Which nearby site held Abraham’s well is less clear."},
+    {"place": "adaf385", "ref": "GEN.22.2", "label": "tradition", "text": "He is told to offer Isaac, and stopped at the last moment.", "alt": "2 Chronicles 3:1 puts Mount Moriah in Jerusalem. Samaritan tradition says Mount Gerizim."},
+    {"place": "a85151a", "ref": "GEN.23.19", "label": "named", "text": "He buys a cave to bury Sarah: the first land in Canaan he owns."}
    ],
    "part": "Abraham"
   },
   "ark": {
    "title": "The ark is captured",
-   "intro": "Part two: seven months in enemy hands, from 1 Samuel 4–7.",
+   "intro": "Seven months in Philistine hands, from 1 Samuel 4–7.",
    "stops": [
-    {"place": "aa4680a", "ref": "1SA.4.4", "label": "named", "text": "The ark is carried out of the tent to the battlefield."},
-    {"place": "abfdefc", "ref": "1SA.4.1", "label": "proposed", "text": "Israel is defeated and the ark is taken.", "alt": "This site is likely, but not certain."},
-    {"place": "a30c937", "ref": "1SA.5.1", "label": "named", "text": "It is set beside the idol Dagon, which falls on its face."},
-    {"place": "a18873f", "ref": "1SA.5.8", "label": "named", "text": "Moved here, and the people fall ill."},
-    {"place": "a3fc47a", "ref": "1SA.5.10", "label": "named", "text": "Ekron does not want it either."},
-    {"place": "a3b5b53", "ref": "1SA.6.12", "label": "named", "text": "Two cows pull it home on a new cart."},
+    {"place": "aa4680a", "ref": "1SA.4.4", "label": "named", "text": "Taken from the sanctuary and carried to the front."},
+    {"place": "abfdefc", "ref": "1SA.4.1", "label": "proposed", "text": "Israel is routed, and the ark is captured.", "alt": "This site is likely, but not certain."},
+    {"place": "a30c937", "ref": "1SA.5.1", "label": "named", "text": "Set beside the god Dagon, whose statue falls on its face."},
+    {"place": "a18873f", "ref": "1SA.5.8", "label": "named", "text": "Moved here, and an illness follows it."},
+    {"place": "a3fc47a", "ref": "1SA.5.10", "label": "named", "text": "Ekron panics at the sight of it."},
+    {"place": "a3b5b53", "ref": "1SA.6.12", "label": "named", "text": "Two cows haul it home on a new cart."},
     {"place": "a9bba61", "ref": "1SA.7.1", "label": "named", "text": "It stays in Abinadab’s house for twenty years."}
    ],
    "part": "Captured"
@@ -645,10 +956,10 @@
   "ark-out": {
    "title": "From Sinai to Shiloh",
    "part": "Sinai to Shiloh",
-   "intro": "Part one: the ark is built in the desert and carried into Canaan.",
+   "intro": "Built in the desert, carried over the Jordan, set down at Shiloh.",
    "stops": [
-    {"place": "abfba2a", "ref": "EXO.37.1", "label": "proposed", "text": "Bezalel builds the ark here, at Israel’s camp by the mountain.", "alt": "The mountain’s location is debated. Jebel Musa is the traditional site."},
-    {"place": "ac2cef0", "ref": "NUM.14.44", "label": "named", "text": "Israel attacks without God’s blessing. The ark stays in camp, and they lose."},
+    {"place": "abfba2a", "ref": "EXO.37.1", "label": "proposed", "text": "Bezalel builds it here, at the foot of the mountain.", "alt": "The mountain’s location is debated. Jebel Musa is the traditional site."},
+    {"place": "ac2cef0", "ref": "NUM.14.44", "label": "named", "text": "Israel attacks without it, and loses."},
     {"place": "ae686c9", "ref": "JOS.3.17", "label": "named", "text": "The priests stand in the riverbed with the ark while Israel crosses."},
     {"place": "a231f80", "ref": "JOS.6.6", "label": "named", "text": "The ark is carried around the city for seven days."},
     {"place": "aa5cc66", "ref": "JOS.8.33", "label": "named", "text": "Israel stands on both sides of the ark to hear the law read."},
@@ -659,7 +970,7 @@
   "ark-home": {
    "title": "To Jerusalem",
    "part": "To Jerusalem",
-   "intro": "Part three: David brings the ark to Jerusalem, and then it drops out of the story.",
+   "intro": "David brings it to Jerusalem. After that, silence.",
    "stops": [
     {"place": "a9bba61", "ref": "2SA.6.3", "label": "named", "text": "David sets out to fetch the ark. Uzzah touches it and dies on the way."},
     {"place": "a84f426", "ref": "2SA.6.12", "label": "named", "text": "After three months in the house of Obed-edom, it enters the city as David dances."},

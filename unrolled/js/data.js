@@ -12,5 +12,5 @@ let now; export const modern = () => now ||= get('data/modern.json').catch(e => 
 export const range = (a, b) => D.order.slice(D.at.get(a), D.at.get(b) + 1);
 export const minutes = list => Math.round(list.reduce((n, c) => n + D.words.get(c), 0) / 238); // average silent reading speed
 export const label = ref => { const [b, c, v] = ref.split('.'), n = b === 'PSA' ? 'Psalm' : D.name.get(b); return c ? `${n} ${c}${v ? ':' + v : ''}` : n; };
-const SHORT = { GEN: 'Gen', LEV: 'Lev', NUM: 'Num', RUT: 'Ruth' }; export const short = (a, b) => { const [x, y] = [a.split('.'), b.split('.')]; return `${SHORT[x[0]] || D.name.get(x[0]).replace(/([A-Za-z]{4})[a-z]+$/, '$1')} ${x[1]}${a === b ? '' : '–' + y[1]}`; };
+const SHORT = { GEN: 'Gen', LEV: 'Lev', NUM: 'Num', RUT: 'Ruth', '1SA': '1 Sam', '2SA': '2 Sam' }; export const short = (a, b) => { const [x, y] = [a.split('.'), b.split('.')]; return `${SHORT[x[0]] || D.name.get(x[0]).replace(/([A-Za-z]{4})[a-z]+$/, '$1')} ${x[1]}${a === b ? '' : '–' + y[1]}`; };
 export const span = (a, b) => { const [x, y] = [a.split('.'), b.split('.')]; return a === b ? label(a) : x[0] === y[0] ? `${label(a)}–${y[1]}` : `${label(a)} to ${label(b)}`; };

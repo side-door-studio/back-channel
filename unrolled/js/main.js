@@ -3,6 +3,7 @@ import { h, $ } from './util.js';
 import { load, D, atlas } from './data.js';
 import { initVersions, updateLinks } from './bible.js';
 import { initTerms, hide } from './terms.js';
+import { initXp } from './xp.js';
 import { dayView, current } from './views/today.js';
 import { codexView } from './views/codex.js';
 import { openAtlas, initAtlas } from './views/atlas.js';
@@ -15,7 +16,7 @@ function show(name, hash) { // the only place that switches views, so they all b
   if (name === 'today') lastDay = hash; $('#shell [data-view=today]').href = '#' + (name === 'today' ? 'today' : lastDay); // back to the day you were on, then to the current one
   scrollTo(0, spot[name] || 0);
 }
-const app = window.openScroll = {
+const app = window.redLetter = {
   today: current, links: updateLinks,
   day(n, to) { shown = n; spot.today = 0; view('today').replaceChildren(...dayView(n, app).flat(9).filter(Boolean)); show('today', n === current() ? 'today' : 'day-' + n); if (to) $('#after').scrollIntoView(); },
   codex() { view('codex').replaceChildren(...codexView(app).flat(9).filter(Boolean)); show('codex', 'codex'); },
@@ -28,7 +29,7 @@ function follow() {
 }
 async function boot() {
   addEventListener('touchstart', () => { }, { passive: true }); // lets iPhones show the pressed state
-  await load(); initVersions(); initTerms(); initAtlas(); follow(); addEventListener('hashchange', follow);
+  await load(); initVersions(); initTerms(); initAtlas(); initXp(); follow(); addEventListener('hashchange', follow);
   $('#shell').addEventListener('click', e => { const l = e.target.closest('a'); if (l && !e.metaKey && !e.ctrlKey) { e.preventDefault(); history.pushState(null, '', l.hash); follow(); } }); // the browser would jump to the top before we could remember the spot
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && !/claude/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => { });
   setTimeout(() => atlas().catch(() => { }), 1500);

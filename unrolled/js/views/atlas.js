@@ -2,7 +2,7 @@
 import { h, $, calm, toast } from '../util.js';
 import { D, atlas, label, modern as loadModern } from '../data.js';
 import { bibleLink } from '../bible.js';
-import { prefs, savePrefs } from '../store.js';
+import { prefs, savePrefs, did } from '../store.js';
 import { startPins, setPins, refreshPins } from '../pins.js';
 import { rich } from '../terms.js';
 const SURE = ['Disputed', 'Probable', 'Widely agreed'], sure = p => p.sites[0][3] >= 80 ? 2 : p.sites[0][3] >= 50 ? 1 : 0;
@@ -70,7 +70,7 @@ function today(p) { // the modern note, only while that switch is on
   return h('section', { class: 'nowcard' }, h('span', { class: 'kind' }, area ? 'The pin is in today’s' : sure(p) ? 'Where this is today' : 'The leading site is in today’s'), h('b', {}, c), m.capital && h('span', { class: 'small' }, `Capital: ${m.capital}`), h('p', {}, m.text), area && h('p', { class: 'small' }, 'Ancient regions do not match today’s borders.'));
 }
 function show(id, still) {
-  const p = place(id); if (!p) return; chosen = id;
+  const p = place(id); if (!p) return; chosen = id; did('pins', id);
   const inDay = p.at.filter(v => theDay().chapters.includes(v.split('.', 2).join('.'))), list = inDay.length ? inDay : p.at, k = sure(p), verse = v => bibleLink(v, null, ''), n = Math.min(list.length, 60);
   const more = h('div', { class: 'chips' }, list.slice(0, 4).map(verse), n > 4 && h('button', { type: 'button', onclick: e => { e.target.remove(); more.append(...list.slice(4, 60).map(verse)); } }, `${n - 4} more`));
   sheet(head(p.name, close), h('p', {}, h('span', { class: 'sure s' + k }, SURE[k]), ` ${p.type}, ${p.verses.length} ${p.verses.length === 1 ? 'verse' : 'verses'}`), today(p),
@@ -81,11 +81,11 @@ function show(id, still) {
 const pick = id => { const i = route ? D.routes[route.id].stops.findIndex(x => x.place === id) : -1; if (i >= 0) play(route.id, i); else show(id); };
 function showDay(jump) { track = 'day'; route = chosen = null; $('#sheet').hidden = true; if (!wide()) open = false; draw(); const [w, s, e, n] = theDay().region.box; fit([[w, s], [e, n]], 9.5, wide() ? 4.8 : 4.2, jump); }
 function play(id, i = -1, still) {
-  const r = D.routes[id], t = D.tracks.find(t => t.routes.includes(id)); track = t.id; route = { id, i }; chosen = null; const ps = stops(), st = r.stops[i];
+  const r = D.routes[id], t = D.tracks.find(t => t.routes.includes(id)); track = t.id; route = { id, i }; chosen = null; const ps = stops(), st = r.stops[i]; if (st) did('pins', st.place);
   const btn = (text, k, main) => h('button', { class: 'btn' + (main ? ' main' : ''), type: 'button', onclick: () => play(id, k) }, text);
   sheet(head(st ? ps[i].name : r.title, hide),
     st ? [h('p', {}, h('span', { class: 'sure' + (st.label === 'named' ? ' s2' : '') }, WHY[st.label]), ` Stop ${i + 1} of ${ps.length}`), h('p', {}, rich(st.text), ' ', bibleLink(st.ref)), st.alt && h('p', { class: 'small' }, rich(st.alt)), today(ps[i]), h('div', { class: 'row' }, i > 0 && btn('Back', i - 1), i < ps.length - 1 ? btn('Next stop', i + 1, true) : btn('See it all', -1, true), h('button', { class: 'btn', type: 'button', onclick: () => show(ps[i].id) }, 'About this place'))]
-      : [t.routes.length > 1 && h('div', { class: 'chips' }, t.routes.map(x => h('button', { type: 'button', class: x === id ? 'on' : '', 'aria-pressed': String(x === id), onclick: () => play(x) }, D.routes[x].part))), h('p', {}, rich(r.intro)), h('p', { class: 'small' }, 'Dashed lines join the stops. They are not the exact way they went.'), h('div', { class: 'row' }, btn('Follow the route', 0, true))]);
+      : [t.routes.length > 1 && h('div', { class: 'chips' }, t.routes.map(x => h('button', { type: 'button', class: x === id ? 'on' : '', 'aria-pressed': String(x === id), onclick: () => play(x) }, D.routes[x].part))), h('p', {}, rich(r.intro)), h('p', { class: 'small' }, 'Dashed lines join the stops in order. The exact roads and sea lanes are unknown.'), h('div', { class: 'row' }, btn('Follow the route', 0, true))]);
   draw(); if (!still) fit(st ? [at(ps[i]), ...(i ? [at(ps[i - 1])] : [])] : ps.map(at), i === 0 ? 7 : 8);
 }
 function legend() {

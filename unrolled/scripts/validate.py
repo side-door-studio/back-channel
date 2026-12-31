@@ -39,8 +39,10 @@ for d in days:
     for p in d["places"]:
         if p not in near: err(w, f"place {p} is missing from studyData.json")
         elif not any(v.replace(" ", ".").split(":")[0] in chapters for v in places[p]["verses"]): err(w, f"{places[p]['name']} is not named in this reading")
-    for v in [*([d["visual"]] if "visual" in d else []), *d.get("extra", [])]:
-        if v not in visuals: err(w, f"unknown visual {v}")
+    for v in d.get("cards", []):
+        if v not in visuals: err(w, f"unknown card {v}")
+    scan = " ".join([d.get("where", ""), d.get("idea", ""), *d.get("watch", []), d.get("hard", ""), d.get("carry", ""), *[f"{x['title']} {x.get('line') or ''}" for x in d["segments"]], *[f"{n['then']} {n['now']} {n['think']}" for n in d.get("news", [])]])
+    if len(scan.split()) > 440: err(w, f"{len(scan.split())} words to scan, the limit is 440 (two minutes)")
     seg = [c for s in d["segments"] for c in order[at[s["frm"]]:at[s["to"]] + 1]]
     if seg != chapters: err(w, "the outline does not cover the reading exactly once, in order")
     for s in d["segments"]:
@@ -93,7 +95,13 @@ if len(set(names)) != len(names): err("terms", "two definitions share a word")
 for t in study["terms"]:
     if not any(re.search(r"\b" + re.escape(m) + r"\b", prose, re.I) for m in t["match"]): err("terms", f"{t['term']} is never used")
     if len(t["text"].split()) > 32: err("terms", f"{t['term']} is too long, keep it to 32 words")
+kinds = set(re.findall(r"^  (\w+)(?:\(v\)|: )", open(ROOT / "js/visuals.js").read(), re.M))
+for k, v in visuals.items():
+    if v["type"] not in kinds: err("cards", f"{k} has an unknown type")
+    if len(v.get("hook", "").split()) not in range(2, 16): err("cards", f"{k} needs a one-line hook")
 waiting = [n for n in news if not n["approved"]]
+for t in walk({"d": days, "v": visuals, "r": routes, "m": study["modern"], "t": study["terms"]}):
+    if re.search(r"not a prophecy|not approved|being written|this app|as an AI", t, re.I): err("tone", f"talks about itself: {t[:70]}")
 for n in news:
     ref("then-now", n["ref"]); d = days[n["day"] - 1]
     if n["place"] not in d.get("places", []): err("then-now", f"day {n['day']} news is not at one of that day's places")

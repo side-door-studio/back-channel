@@ -5,7 +5,7 @@ let find, by; const KIND = { Place: 'Place', Person: 'Person', People: 'People',
 const setup = () => { by = new Map(D.terms.flatMap(t => t.match.map(m => [m.toLowerCase(), t]))); find = new RegExp(`(?<![\\p{L}\\d]|[12] )(${[...by.keys()].map(k => D.terms.flatMap(t => t.match).find(m => m.toLowerCase() === k)).sort((a, b) => b.length - a.length).map(either).join('|')})(?!\\p{L})`, 'gu'); };
 export function rich(text, seen = new Set()) { // only the first use in each card is marked, so the page stays calm
   if (!text) return ''; if (!find) setup(); const out = []; let at = 0;
-  for (const m of text.matchAll(find)) { const t = by.get(m[0].toLowerCase()); if (seen.has(t)) continue; seen.add(t); out.push(text.slice(at, m.index), word(t, m[0])); at = m.index + m[0].length; }
+  for (const m of text.matchAll(find)) { const t = by.get(m[0].toLowerCase()); if (seen.has(t)) continue; seen.add(t); out.push(text.slice(at, m.index), word(t, m[0])); at = m.index + m[0].length; if (/[.,:;?!’”)]/.test(text[at])) out.push('\u2060'); } // keeps a full stop on the same line as its word
   out.push(text.slice(at)); return out;
 }
 let open = null, timer;
