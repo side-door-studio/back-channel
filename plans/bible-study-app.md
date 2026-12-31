@@ -82,6 +82,8 @@ Kings ribbon and Prophet finder are used on many days, so they are built once an
 Use the reading order, credit Finochio, and link to the plan and his cheat sheet. Do not copy his daily notes: all context here is original. The owner is asking him about using the Shred name. Until he says yes, the app calls it "Whole Bible in 30 days" and credits him.
 
 ## Then and now: the link to Back Channel
+
+**Owner’s decision, December 31, 2026:** the news must come from the same place as the reading. A shared theme is not enough. This replaces anything below that says otherwise.
 **Goal:** connect what we are reading with what we are living through.
 
 An optional card after the recall questions, outside the five-minute limit. It has one line on the place then, one on the place now, one question to think about, and a link to the Back Channel story or country.

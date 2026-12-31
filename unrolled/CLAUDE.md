@@ -24,7 +24,7 @@ Static site: HTML, CSS, ES modules and JSON. No build step, no package manager, 
 - Quotations in “curly quotes” must match the Berean Standard Bible exactly. The validator checks them against that day's reading.
 - Present the main views fairly where Christians or scholars disagree. Historical claims need a source in `notes`.
 - Say how we know: named in the text, proposed, or tradition. Anything not named needs its alternative.
-- Then and now cards never suggest prophecy, never equate modern nations with ancient ones, never take sides. Only the owner sets `approved` to true.
+- News cards (`then-now.json`) must be about the same place as the reading, not just a similar theme. If Back Channel has no story from that place, use another reliable source. They never suggest prophecy, never equate modern nations with ancient ones, never take sides. Only the owner sets `approved` to true.
 - Do not copy Nathan Finochio's notes. Use the name "Whole Bible in 30 days" until he agrees to "Shred".
 - To add a day, fill in the same fields as days 1–7. A day without them still shows its reading and map.
 - No personal details, home folder paths or keys in any file. Build DOM with `h()`, never `innerHTML`.

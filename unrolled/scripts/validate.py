@@ -67,7 +67,10 @@ for k, r in routes.items():
         if s["label"] != "named" and not s.get("alt"): err(f"route {k}", f"{s['ref']} is disputed but gives no alternative")
 waiting = [n for n in news if not n["approved"]]
 for n in news:
-    ref("then-now", n["ref"])
+    ref("then-now", n["ref"]); d = plan["days"][n["day"] - 1]
+    if n["place"] not in d.get("places", []): err("then-now", f"day {n['day']} news is not at one of that day's places")
+    if not at[d["frm"]] <= at[n["ref"].rsplit(".", 1)[0]] <= at[d["to"]]: err("then-now", f"day {n['day']} verse is outside the reading")
+    if not n["src"][1].startswith("https://"): err("then-now", f"day {n['day']} needs a source")
     if re.search(r"prophe|fulfil|end times|sign of", " ".join(walk({k: v for k, v in n.items() if k != "kind"})), re.I): err("then-now", f"day {n['day']} reads like prophecy")
 for p in [*ROOT.glob("*.*"), *(ROOT / "js").glob("*.js"), *(ROOT / "scripts").glob("*.py")]:
     if re.search(r"/(home|Users)/\w|sb_secret_|service_role|[\w.]+@(gmail|icloud|yahoo)", p.read_text(encoding="utf-8")) and p.name != "validate.py": err(p.name, "contains a private path, address or key")
