@@ -10,6 +10,8 @@ Run `python3 scripts/news.py start`. It prints today's date, the window, stories
 ## 2. Check what changed
 - For each current story, search for confirmed developments since its last update. Change it only if something real happened. Then rewrite the parts that changed, set `date` to the day of the newest development, and add `update` with today's date and what is new.
 - Leave a story exactly as it is when nothing changed.
+- In any conflict story, report deaths and damage on every side that credible sources report, and say who gave each figure and whether it was independently verified. Never mention one side's losses and leave out the other's.
+- Check the date of every denial or reaction. If it came before the claim, say so; never present an old statement as a reply to a new claim.
 - Search the four topics and five regions for major new stories. Add at most four, and only ones that would matter to a reader next week.
 - Retire the stories `start` listed unless they have a newer development. Never go below six stories; keep the most important older ones only by finding their newest confirmed development.
 - Check any `data/calendar.json` item dated today or yesterday.
