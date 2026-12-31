@@ -1,7 +1,7 @@
 {
  "id": "riyadh-houthi",
- "title": "Debris from a Houthi missile kills two in Riyadh",
- "date": "2026-12-26",
+ "title": "Houthis and Saudi Arabia trade strikes as Red Sea ports are told to evacuate",
+ "date": "2026-12-30",
  "thread": "yemen-red-sea",
  "category": "defense",
  "region": "Middle East & South/Central Asia",
@@ -14,7 +14,7 @@
   "iran"
  ],
  "catchUp": {
-  "what": "The Houthis are an armed group that controls much of Yemen, including its capital. They fired a missile at the Saudi capital, and falling pieces killed two people after it was shot down.",
+  "what": "The Houthis are an armed group that controls much of Yemen, including its capital. They have been firing missiles and drones at Saudi Arabia and now say ships and workers should leave its Red Sea ports.",
   "who": "The Houthis want Saudi strikes on Yemen to stop and want to be treated as its rulers. Saudi Arabia wants the attacks to end and backs Yemen's recognized government. Iran supports the Houthis.",
   "why": "Yemen's people have lived through more than ten years of war. The fighting is also next to the Red Sea, a main route for goods moving between Asia and Europe."
  },
@@ -22,9 +22,9 @@
   "alliances",
   "shipping"
  ],
- "summary": "Saudi civil defense says debris from an intercepted missile killed two women and injured 24 people. The Houthis said they were retaliating for Saudi strikes on power plants in Yemen. Yemen's government separately accused the Houthis of a deadly drone strike on a school sheltering displaced people in Taiz.",
+ "summary": "Yemen's Houthi-run health ministry said a Saudi strike on the port city of Mocha killed 37 people. On Dec 29 the Houthis said they had attacked energy sites and an airport in Saudi Arabia, and they told Saudi Red Sea ports to evacuate. A tanker was hit by an unknown projectile at the Jazan refinery, with the crew safe. On Dec 26, debris from a Houthi missile killed two women in Riyadh, the Saudi capital.",
  "whyItMatters": "The 2022 truce has collapsed, and attacks are reaching both capitals. The fighting also threatens Red Sea ports and shipping.",
- "disputed": "Each side blames the other for civilian deaths in Yemen, and several of those claims have not been verified.",
+ "disputed": "The Mocha death toll has not been independently verified. An official in Yemen's Saudi-backed government said the target was armed Houthis in a closed military zone and denied that civilians were targeted. Saudi authorities did not immediately confirm the four attacks the Houthis claimed.",
  "terms": [
   "Proxy",
   "Axis of Resistance",
@@ -32,12 +32,16 @@
  ],
  "sources": [
   {
-   "name": "AFP via France 24",
-   "url": "https://www.france24.com/en/live-news/20261226-houthi-missile-debris-kills-2-in-saudi-capital"
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
   },
   {
-   "name": "The National",
-   "url": "https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh"
+   "name": "Reuters via bdnews24",
+   "url": "https://bdnews24.com/world/middle-east/3eyy5nqohk"
+  },
+  {
+   "name": "AFP via France 24",
+   "url": "https://www.france24.com/en/live-news/20261226-houthi-missile-debris-kills-2-in-saudi-capital"
   },
   {
    "name": "Arab News",
@@ -137,5 +141,9 @@
   ],
   "answer": 0,
   "explain": "Attacks on both sides of the border resumed after it collapsed."
+ },
+ "update": {
+  "date": "2026-12-31",
+  "text": "Houthi health officials said a Saudi strike on Mocha killed 37 people. The Houthis claimed four new attacks and told all Saudi Red Sea ports to evacuate."
  }
 }

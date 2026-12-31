@@ -1,8 +1,25 @@
 [
  {
+  "id": "unifil-mandate-ends",
+  "title": "UN peacekeeping mandate in Lebanon ends after 48 years",
+  "date": "2026-12-31",
+  "thread": "lebanon-israel",
+  "category": "defense",
+  "region": "Middle East & South/Central Asia",
+  "countries": [
+   "lebanon",
+   "israel",
+   "france",
+   "united-states"
+  ],
+  "file": "2026/unifil-mandate-ends.json",
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31"
+ },
+ {
   "id": "us-strikes-cuba",
-  "title": "US strikes military sites at the Port of Havana",
-  "date": "2026-12-28",
+  "title": "US and Cuba disagree on whether talks are under way after Havana strikes",
+  "date": "2026-12-30",
   "thread": "us-cuba",
   "category": "defense",
   "region": "Americas",
@@ -15,7 +32,74 @@
   ],
   "file": "2026/us-strikes-cuba.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-28"
+  "lastSeen": "2026-12-31"
+ },
+ {
+  "id": "sudan-ethiopia",
+  "title": "Border fighting raises fears of war between Sudan and Ethiopia",
+  "date": "2026-12-30",
+  "thread": "sudan-war",
+  "category": "defense",
+  "region": "Africa",
+  "countries": [
+   "sudan",
+   "ethiopia",
+   "egypt",
+   "eritrea"
+  ],
+  "file": "2026/sudan-ethiopia.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-31"
+ },
+ {
+  "id": "russia-ukraine-new-year-truce",
+  "title": "Russia and Ukraine swap prisoners and begin a New Year truce",
+  "date": "2026-12-30",
+  "thread": "russia-ukraine",
+  "category": "defense",
+  "region": "Europe",
+  "countries": [
+   "ukraine",
+   "russia",
+   "united-states"
+  ],
+  "file": "2026/russia-ukraine-new-year-truce.json",
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2026-12-31"
+ },
+ {
+  "id": "riyadh-houthi",
+  "title": "Houthis and Saudi Arabia trade strikes as Red Sea ports are told to evacuate",
+  "date": "2026-12-30",
+  "thread": "yemen-red-sea",
+  "category": "defense",
+  "region": "Middle East & South/Central Asia",
+  "countries": [
+   "saudi-arabia",
+   "yemen",
+   "iran"
+  ],
+  "file": "2026/riyadh-houthi.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-31"
+ },
+ {
+  "id": "hormuz-traffic",
+  "title": "Iran says mines hit tankers near Hormuz; the claims are unconfirmed",
+  "date": "2026-12-30",
+  "thread": "iran-hormuz",
+  "category": "trade",
+  "region": "Middle East & South/Central Asia",
+  "countries": [
+   "iran",
+   "united-states",
+   "oman",
+   "united-arab-emirates",
+   "qatar"
+  ],
+  "file": "2026/hormuz-traffic.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "fico-putin-gas",
@@ -32,7 +116,23 @@
   ],
   "file": "2026/fico-putin-gas.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-28"
+  "lastSeen": "2026-12-31"
+ },
+ {
+  "id": "canada-auto-tariff",
+  "title": "Canada waits on a Jan 1 threat of 50% US tariffs on cars",
+  "date": "2026-12-28",
+  "thread": "north-america-trade",
+  "category": "trade",
+  "region": "Americas",
+  "countries": [
+   "canada",
+   "united-states",
+   "mexico"
+  ],
+  "file": "2026/canada-auto-tariff.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "serbia-election",
@@ -48,25 +148,7 @@
   ],
   "file": "2026/serbia-election.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-28"
- },
- {
-  "id": "hormuz-traffic",
-  "title": "Hormuz traffic runs at about a quarter of normal",
-  "date": "2026-12-27",
-  "thread": "iran-hormuz",
-  "category": "trade",
-  "region": "Middle East & South/Central Asia",
-  "countries": [
-   "iran",
-   "united-states",
-   "oman",
-   "united-arab-emirates",
-   "qatar"
-  ],
-  "file": "2026/hormuz-traffic.json",
-  "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-28"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "chip-law-taiwan",
@@ -84,40 +166,7 @@
   ],
   "file": "2026/chip-law-taiwan.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-28"
- },
- {
-  "id": "sudan-ethiopia",
-  "title": "Sudan calls cross-border attacks a \"declaration of war\" by Ethiopia",
-  "date": "2026-12-26",
-  "thread": "sudan-war",
-  "category": "defense",
-  "region": "Africa",
-  "countries": [
-   "sudan",
-   "ethiopia",
-   "egypt",
-   "eritrea"
-  ],
-  "file": "2026/sudan-ethiopia.json",
-  "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-28"
- },
- {
-  "id": "riyadh-houthi",
-  "title": "Debris from a Houthi missile kills two in Riyadh",
-  "date": "2026-12-26",
-  "thread": "yemen-red-sea",
-  "category": "defense",
-  "region": "Middle East & South/Central Asia",
-  "countries": [
-   "saudi-arabia",
-   "yemen",
-   "iran"
-  ],
-  "file": "2026/riyadh-houthi.json",
-  "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-28"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "us-china-truce",
@@ -133,7 +182,7 @@
   ],
   "file": "2026/us-china-truce.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-28"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "chad-boko-haram",
@@ -150,7 +199,7 @@
   ],
   "file": "2026/chad-boko-haram.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-28"
+  "lastSeen": "2026-12-31"
  },
  {
   "id": "pakistan-afghanistan",
@@ -165,22 +214,6 @@
    "india"
   ],
   "file": "2026/pakistan-afghanistan.json",
-  "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-28"
- },
- {
-  "id": "canada-auto-tariff",
-  "title": "Canada nears a Jan 1 deadline for 50% US tariffs on cars",
-  "date": "2026-12-22",
-  "thread": "north-america-trade",
-  "category": "trade",
-  "region": "Americas",
-  "countries": [
-   "canada",
-   "united-states",
-   "mexico"
-  ],
-  "file": "2026/canada-auto-tariff.json",
   "firstSeen": "2026-12-28",
   "lastSeen": "2026-12-28"
  }

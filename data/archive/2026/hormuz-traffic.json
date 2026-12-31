@@ -1,7 +1,7 @@
 {
  "id": "hormuz-traffic",
- "title": "Hormuz traffic runs at about a quarter of normal",
- "date": "2026-12-27",
+ "title": "Iran says mines hit tankers near Hormuz; the claims are unconfirmed",
+ "date": "2026-12-30",
  "thread": "iran-hormuz",
  "category": "trade",
  "region": "Middle East & South/Central Asia",
@@ -24,9 +24,9 @@
   "shipping",
   "oil-gas"
  ],
- "summary": "The Joint Maritime Information Centre says US forces helped 105 ships through the strait on Dec 24–26, or about 35 a day, compared with roughly 138 a day in 2025. About 310 ships were waiting nearby on Dec 27. Iran says the strait stays shut while the US blockade of its ports continues.",
+ "summary": "Iran's navy said four tankers caught fire after hitting mines east of the strait overnight on Dec 29–30, and its Revolutionary Guards claimed two more. The US called similar claims false last week. A British maritime agency separately reported that an unknown projectile hit an inbound tanker. Traffic was already far below normal: about 35 ships a day with US help on Dec 24–26, against roughly 138 a day in 2025.",
  "whyItMatters": "About a fifth of the world's oil and gas normally passes through the strait. Delays there affect fuel, fertilizer and shipping costs worldwide.",
- "disputed": "The count covers US-assisted transits, so total traffic may be higher. An Iranian claim that a tanker hit a mine is unverified.",
+ "disputed": "The US Treasury secretary said last week that Iran's Guards were lying about tankers hitting mines. The new claims have not been independently verified, and Iran did not name the ships. The traffic count covers US-assisted transits, so total traffic may be higher.",
  "terms": [
   "Chokepoint",
   "Petrodollar",
@@ -34,16 +34,16 @@
  ],
  "sources": [
   {
+   "name": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+  },
+  {
+   "name": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+  },
+  {
    "name": "Gulf News, citing JMIC",
    "url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725"
-  },
-  {
-   "name": "Gulf News daily summary",
-   "url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058"
-  },
-  {
-   "name": "Wikipedia background: 2026 Strait of Hormuz crisis",
-   "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
   }
  ],
  "roots": [
@@ -148,5 +148,9 @@
   ],
   "answer": 0,
   "explain": "That share is why a narrow strait can move prices everywhere."
+ },
+ "update": {
+  "date": "2026-12-31",
+  "text": "Iran says mines set more tankers on fire near the strait overnight on Dec 29–30. The claims are unconfirmed, and the US called similar ones false last week."
  }
 }

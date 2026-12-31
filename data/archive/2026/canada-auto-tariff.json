@@ -1,7 +1,7 @@
 {
  "id": "canada-auto-tariff",
- "title": "Canada nears a Jan 1 deadline for 50% US tariffs on cars",
- "date": "2026-12-22",
+ "title": "Canada waits on a Jan 1 threat of 50% US tariffs on cars",
+ "date": "2026-12-28",
  "thread": "north-america-trade",
  "category": "trade",
  "region": "Americas",
@@ -23,11 +23,15 @@
  ],
  "summary": "US tariffs on Canadian cars, trucks and parts are set to double from 25% to 50% on Jan 1 unless there is a deal. The US ambassador said the date could slip if talks progress. Prime Minister Mark Carney said the sides were \"almost there\" but that Canada would not accept a bad deal.",
  "whyItMatters": "Car parts cross the US–Canada border several times before a vehicle is finished, so a tariff at the border falls on factories in both countries.",
- "disputed": "As of late last week, no order putting the higher tariff into effect had been reported.",
+ "disputed": "As of Dec 28, President Trump had not issued an order raising the tariff, and it was not clear whether he would go ahead or delay.",
  "terms": [
   "USMCA"
  ],
  "sources": [
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+  },
   {
    "name": "WCAX",
    "url": "https://www.wcax.com/2026/12/18/trump-could-delay-50-tariffs-canadian-vehicles-us-ambassador-says/"
@@ -35,10 +39,6 @@
   {
    "name": "NetNewsLedger",
    "url": "https://www.netnewsledger.com/2026/12/21/u-s-ambassador-holds-out-possibility-of-delay-to-threatened-canadian-auto-tariffs/"
-  },
-  {
-   "name": "Quartz",
-   "url": "https://qz.com/us-canada-auto-tariff-talks-stall-deadline-122126"
   }
  ],
  "roots": [
@@ -131,5 +131,9 @@
   ],
   "answer": 0,
   "explain": "Supply chains have been integrated since the 1965 Auto Pact."
+ },
+ "update": {
+  "date": "2026-12-31",
+  "text": "With days left, no order putting the higher tariff into effect had been reported as of Dec 28."
  }
 }

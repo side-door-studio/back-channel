@@ -1,0 +1,139 @@
+{
+ "id": "russia-ukraine-new-year-truce",
+ "title": "Russia and Ukraine swap prisoners and begin a New Year truce",
+ "date": "2026-12-30",
+ "thread": "russia-ukraine",
+ "category": "defense",
+ "region": "Europe",
+ "lat": 50.45,
+ "lon": 30.52,
+ "lead": false,
+ "countries": [
+  "ukraine",
+  "russia",
+  "united-states"
+ ],
+ "catchUp": {
+  "what": "Russia launched a full invasion of Ukraine, its neighbor, in 2022. The two have now agreed to a short pause in fighting over New Year and are sending captured soldiers home.",
+  "who": "Ukraine wants its land and security back. Russia wants to keep territory it has taken and to limit Ukraine's ties to the West. The US is pushing both toward a peace deal.",
+  "why": "Families are getting relatives home. The war also affects energy and food prices and security across Europe, so any step toward or away from peace matters."
+ },
+ "primers": [
+  "alliances",
+  "power"
+ ],
+ "summary": "Russia and Ukraine exchanged 350 prisoners each on Dec 30, part of a US-backed swap of 700 per side over two days, and began a 48-hour truce. Hours before, President Volodymyr Zelenskyy said Russia fired about 350 drones and 55 missiles, cutting power to more than 420,000 households. Russian officials said a Ukrainian attack on the town of Lgov killed at least 10 people, including two police officers.",
+ "whyItMatters": "News reports describe it as the largest prisoner exchange of the war. It shows the two sides can carry out limited deals while the main questions for peace stay unsettled.",
+ "disputed": "The Lgov death toll comes from Russian officials. Each side accused the other of breaking the earlier Christmas truce.",
+ "terms": [
+  "Security guarantees",
+  "Sovereignty",
+  "Mediation",
+  "Frozen conflict"
+ ],
+ "sources": [
+  {
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+  },
+  {
+   "name": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+  }
+ ],
+ "roots": [
+  {
+   "when": "1991",
+   "title": "Ukraine becomes independent",
+   "text": "The Soviet Union broke up, and Ukraine and Russia became separate countries."
+  },
+  {
+   "when": "2014",
+   "title": "Crimea and the east",
+   "text": "Russia seized Crimea and backed armed separatists in eastern Ukraine."
+  },
+  {
+   "when": "2022",
+   "title": "Full-scale invasion",
+   "text": "Russia attacked across several fronts on Feb 24, starting the largest war in Europe in decades."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "talks",
+   "label": "Truces lead to new talks",
+   "assumption": "The truces mostly hold and both sides return to talks in Abu Dhabi.",
+   "domestic": {
+    "who": "Ukraine",
+    "text": "Repairs to power and heating could speed up, while debate over possible concessions could grow."
+   },
+   "regional": {
+    "who": "Europe",
+    "text": "Governments could begin planning how to monitor a longer ceasefire and who would pay."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Energy and grain markets could grow calmer, though sanctions could stay in place."
+   },
+   "waves": [
+    [
+     "ukraine",
+     "russia"
+    ],
+    [
+     "poland",
+     "germany",
+     "united-kingdom",
+     "france"
+    ],
+    [
+     "united-states",
+     "turkey"
+    ]
+   ]
+  },
+  {
+   "id": "resume",
+   "label": "Fighting resumes at full force",
+   "assumption": "The truces expire and talks produce no agreement.",
+   "domestic": {
+    "who": "Ukraine",
+    "text": "More strikes on power plants could leave households without heat in mid-winter."
+   },
+   "regional": {
+    "who": "Europe",
+    "text": "Governments could face pressure to send more air defenses and money."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Food and fuel shipments through the Black Sea could face higher risk and insurance costs."
+   },
+   "waves": [
+    [
+     "ukraine",
+     "russia"
+    ],
+    [
+     "poland",
+     "romania",
+     "germany"
+    ],
+    [
+     "united-states",
+     "china"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "How many prisoners did each side return on Dec 30?",
+  "choices": [
+   "350",
+   "35",
+   "3,400",
+   "700"
+  ],
+  "answer": 0,
+  "explain": "The two-day exchange is for 700 per side, with 350 each on the first day."
+ }
+}

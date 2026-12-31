@@ -1,0 +1,141 @@
+{
+ "id": "unifil-mandate-ends",
+ "title": "UN peacekeeping mandate in Lebanon ends after 48 years",
+ "date": "2026-12-31",
+ "thread": "lebanon-israel",
+ "category": "defense",
+ "region": "Middle East & South/Central Asia",
+ "lat": 33.12,
+ "lon": 35.14,
+ "lead": false,
+ "countries": [
+  "lebanon",
+  "israel",
+  "france",
+  "united-states"
+ ],
+ "catchUp": {
+  "what": "Since 1978, United Nations soldiers have been stationed in southern Lebanon, next to Israel, to watch the peace. Their mission ends on Dec 31, and they are due to leave during 2027.",
+  "who": "The US and Israel pushed to end the mission, saying it did not restrain Hezbollah, an armed Lebanese group. Hezbollah says it will keep its weapons while Israel occupies parts of the south. Lebanese officials fear a gap in security.",
+  "why": "People in southern Lebanon have lived through repeated wars. Fewer outside observers could mean less help and less independent reporting if fighting grows."
+ },
+ "primers": [
+  "alliances",
+  "power"
+ ],
+ "summary": "The mandate of the United Nations Interim Force in Lebanon (UNIFIL) ends on Dec 31. Its withdrawal is due to start on Jan 1 and run through 2027, with limited tasks such as helping Lebanon's army clear mines. The UN Security Council has until Mar 31, 2027 to decide what international support comes next. Secretary-General António Guterres said the force had saved countless lives.",
+ "whyItMatters": "Israel occupies parts of southern Lebanon and no replacement force has been agreed, so it is unclear who could monitor the border area after the peacekeepers leave.",
+ "disputed": "Supporters say the force helped limit violence. The US and Israel say it failed to rein in Hezbollah.",
+ "terms": [
+  "Buffer zone",
+  "Occupation",
+  "Proxy",
+  "Sovereignty"
+ ],
+ "sources": [
+  {
+   "name": "Times of Israel",
+   "url": "https://www.timesofisrael.com/un-peacekeepers-prepare-to-leave-south-lebanon-without-plan-for-what-comes-next/"
+  },
+  {
+   "name": "AFP via France 24",
+   "url": "https://www.france24.com/en/live-news/20261215-in-south-lebanon-un-peacekeepers-bear-last-witness-to-israeli-occupation"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends"
+  }
+ ],
+ "roots": [
+  {
+   "when": "1978",
+   "title": "The peacekeepers arrive",
+   "text": "After Israel invaded southern Lebanon, the UN Security Council created the force."
+  },
+  {
+   "when": "2006",
+   "title": "A bigger job",
+   "text": "After a war between Israel and Hezbollah, the mission was enlarged to watch over the end of fighting."
+  },
+  {
+   "when": "2025–26",
+   "title": "Winding down",
+   "text": "In August 2025 the Council set an end date. War between Israel and Hezbollah resumed in March 2026."
+  }
+ ],
+ "whatIf": [
+  {
+   "id": "successor",
+   "label": "A new mission takes shape",
+   "assumption": "The Security Council or a group of countries agrees on follow-on support by spring.",
+   "domestic": {
+    "who": "Lebanon",
+    "text": "The army could gain training and help as it takes on more of the south."
+   },
+   "regional": {
+    "who": "Israel and Lebanon",
+    "text": "A new monitor could give both sides a channel for handling incidents."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Countries that send troops could have a new, smaller commitment to plan and pay for."
+   },
+   "waves": [
+    [
+     "lebanon"
+    ],
+    [
+     "israel",
+     "syria"
+    ],
+    [
+     "france",
+     "united-states",
+     "italy"
+    ]
+   ]
+  },
+  {
+   "id": "gap",
+   "label": "The peacekeepers leave a gap",
+   "assumption": "No successor is agreed as troops withdraw.",
+   "domestic": {
+    "who": "Lebanon",
+    "text": "Villagers in the south could have less protection, and more families could move away."
+   },
+   "regional": {
+    "who": "Israel and Lebanon",
+    "text": "Incidents could be harder to check and could escalate faster."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Other UN missions could face questions about how long their own mandates could last."
+   },
+   "waves": [
+    [
+     "lebanon",
+     "israel"
+    ],
+    [
+     "syria",
+     "iran"
+    ],
+    [
+     "france",
+     "united-states"
+    ]
+   ]
+  }
+ ],
+ "quiz": {
+  "question": "What is due to start on Jan 1, 2027?",
+  "choices": [
+   "The peacekeepers' withdrawal",
+   "A national election in Lebanon",
+   "A new UN force",
+   "A peace treaty with Israel"
+  ],
+  "answer": 0,
+  "explain": "The mandate ends Dec 31, and the drawdown runs through 2027."
+ }
+}

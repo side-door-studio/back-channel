@@ -1,7 +1,7 @@
 {
  "id": "us-strikes-cuba",
- "title": "US strikes military sites at the Port of Havana",
- "date": "2026-12-28",
+ "title": "US and Cuba disagree on whether talks are under way after Havana strikes",
+ "date": "2026-12-30",
  "thread": "us-cuba",
  "category": "defense",
  "region": "Americas",
@@ -17,16 +17,16 @@
  ],
  "catchUp": {
   "what": "The US bombed military sites in Havana, Cuba's capital. The two countries have been at odds since Cuba's 1959 revolution, and the US has limited trade with Cuba for more than 60 years.",
-  "who": "The Trump administration says it wants to stop attack drones from being built close to the US. Cuba says it poses no threat and wants the attacks to stop. Some lawmakers want Congress to vote before any military action.",
+  "who": "The Trump administration says it wants to stop attack drones from being built close to the US. Cuba says it poses no threat and will not give in to pressure. Some lawmakers want the strikes to stop unless Congress agrees.",
   "why": "Cuba is 90 miles from Florida. A wider fight could affect travel, migration and Cuban families in both countries, and it raises the question of who in the US gets to decide on war."
  },
  "primers": [
   "sanctions",
   "power"
  ],
- "summary": "President Trump said US jets hit a military facility and naval shipyard in Havana that he says was building and testing attack drones. Cuba reported one person injured, called the attack \"completely unjustified,\" and cut its remaining diplomatic ties with Washington. The UN Security Council is due to meet on Tuesday, Dec 29.",
+ "summary": "US jets struck a military facility and naval shipyard in Havana on Dec 28, which President Trump says was building and testing attack drones. Cuba reported one person injured and cut diplomatic ties. The UN Security Council met on Dec 29 and took no action. Trump says talks with Cuba are \"extremely good\"; Cuba's deputy foreign minister said on Dec 30 the two sides are in contact but not negotiating.",
  "whyItMatters": "It is an open US attack on a neighbor 90 miles from Florida, launched while Congress was debating whether the president could act without its approval.",
- "disputed": "The drone-program claims come from US officials. Cuba denies posing a threat, and outside experts have questioned the evidence. Bomb counts are US figures.",
+ "disputed": "The drone claims come from US officials, and Cuba denies posing a threat. Two US officials told reporters that American intelligence judged Cuban-made drones could not reach the US mainland. The two governments describe their contacts differently.",
  "terms": [
   "Sovereignty",
   "Separation of powers",
@@ -36,15 +36,15 @@
  "sources": [
   {
    "name": "CBS News",
-   "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+  },
+  {
+   "name": "AP via KSAT",
+   "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
   },
   {
    "name": "PBS NewsHour",
    "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
-  },
-  {
-   "name": "Axios",
-   "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
   },
   {
    "name": "Al Jazeera",
@@ -83,7 +83,7 @@
    },
    "global": {
     "who": "Global",
-    "text": "The Security Council could debate the legality of the strike without agreeing on action, since the US holds a veto."
+    "text": "Debate at the United Nations could continue without agreed action, since the US holds a veto in the Security Council."
    },
    "waves": [
     [
@@ -149,5 +149,9 @@
   ],
   "answer": 0,
   "explain": "The Constitution splits war powers: Congress declares war, and the president commands the military. Where the line falls is a long-running dispute."
+ },
+ "update": {
+  "date": "2026-12-31",
+  "text": "The UN Security Council met and took no action. President Trump says talks with Cuba are going very well, while Cuba says no negotiation is under way."
  }
 }

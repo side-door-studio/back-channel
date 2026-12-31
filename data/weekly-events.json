@@ -1,16 +1,16 @@
 {
  "schemaVersion": 1,
- "weekOf": "2026-12-22",
- "generated": "2026-12-28",
+ "weekOf": "2026-12-24",
+ "generated": "2026-12-31",
  "window": {
-  "from": "2026-12-21",
-  "to": "2026-12-28"
+  "from": "2026-12-24",
+  "to": "2026-12-31"
  },
  "events": [
   {
    "id": "us-strikes-cuba",
-   "title": "US strikes military sites at the Port of Havana",
-   "date": "2026-12-28",
+   "title": "US and Cuba disagree on whether talks are under way after Havana strikes",
+   "date": "2026-12-30",
    "thread": "us-cuba",
    "category": "defense",
    "region": "Americas",
@@ -26,16 +26,16 @@
    ],
    "catchUp": {
     "what": "The US bombed military sites in Havana, Cuba's capital. The two countries have been at odds since Cuba's 1959 revolution, and the US has limited trade with Cuba for more than 60 years.",
-    "who": "The Trump administration says it wants to stop attack drones from being built close to the US. Cuba says it poses no threat and wants the attacks to stop. Some lawmakers want Congress to vote before any military action.",
+    "who": "The Trump administration says it wants to stop attack drones from being built close to the US. Cuba says it poses no threat and will not give in to pressure. Some lawmakers want the strikes to stop unless Congress agrees.",
     "why": "Cuba is 90 miles from Florida. A wider fight could affect travel, migration and Cuban families in both countries, and it raises the question of who in the US gets to decide on war."
    },
    "primers": [
     "sanctions",
     "power"
    ],
-   "summary": "President Trump said US jets hit a military facility and naval shipyard in Havana that he says was building and testing attack drones. Cuba reported one person injured, called the attack \"completely unjustified,\" and cut its remaining diplomatic ties with Washington. The UN Security Council is due to meet on Tuesday, Dec 29.",
+   "summary": "US jets struck a military facility and naval shipyard in Havana on Dec 28, which President Trump says was building and testing attack drones. Cuba reported one person injured and cut diplomatic ties. The UN Security Council met on Dec 29 and took no action. Trump says talks with Cuba are \"extremely good\"; Cuba's deputy foreign minister said on Dec 30 the two sides are in contact but not negotiating.",
    "whyItMatters": "It is an open US attack on a neighbor 90 miles from Florida, launched while Congress was debating whether the president could act without its approval.",
-   "disputed": "The drone-program claims come from US officials. Cuba denies posing a threat, and outside experts have questioned the evidence. Bomb counts are US figures.",
+   "disputed": "The drone claims come from US officials, and Cuba denies posing a threat. Two US officials told reporters that American intelligence judged Cuban-made drones could not reach the US mainland. The two governments describe their contacts differently.",
    "terms": [
     "Sovereignty",
     "Separation of powers",
@@ -45,15 +45,15 @@
    "sources": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "name": "AP via KSAT",
+     "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
     },
     {
      "name": "PBS NewsHour",
      "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
-    },
-    {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
     },
     {
      "name": "Al Jazeera",
@@ -92,7 +92,7 @@
      },
      "global": {
       "who": "Global",
-      "text": "The Security Council could debate the legality of the strike without agreeing on action, since the US holds a veto."
+      "text": "Debate at the United Nations could continue without agreed action, since the US holds a veto in the Security Council."
      },
      "waves": [
       [
@@ -158,6 +158,10 @@
     ],
     "answer": 0,
     "explain": "The Constitution splits war powers: Congress declares war, and the president commands the military. Where the line falls is a long-running dispute."
+   },
+   "update": {
+    "date": "2026-12-31",
+    "text": "The UN Security Council met and took no action. President Trump says talks with Cuba are going very well, while Cuba says no negotiation is under way."
    }
   },
   {
@@ -447,8 +451,8 @@
   },
   {
    "id": "canada-auto-tariff",
-   "title": "Canada nears a Jan 1 deadline for 50% US tariffs on cars",
-   "date": "2026-12-22",
+   "title": "Canada waits on a Jan 1 threat of 50% US tariffs on cars",
+   "date": "2026-12-28",
    "thread": "north-america-trade",
    "category": "trade",
    "region": "Americas",
@@ -470,11 +474,15 @@
    ],
    "summary": "US tariffs on Canadian cars, trucks and parts are set to double from 25% to 50% on Jan 1 unless there is a deal. The US ambassador said the date could slip if talks progress. Prime Minister Mark Carney said the sides were \"almost there\" but that Canada would not accept a bad deal.",
    "whyItMatters": "Car parts cross the US–Canada border several times before a vehicle is finished, so a tariff at the border falls on factories in both countries.",
-   "disputed": "As of late last week, no order putting the higher tariff into effect had been reported.",
+   "disputed": "As of Dec 28, President Trump had not issued an order raising the tariff, and it was not clear whether he would go ahead or delay.",
    "terms": [
     "USMCA"
    ],
    "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+    },
     {
      "name": "WCAX",
      "url": "https://www.wcax.com/2026/12/18/trump-could-delay-50-tariffs-canadian-vehicles-us-ambassador-says/"
@@ -482,10 +490,6 @@
     {
      "name": "NetNewsLedger",
      "url": "https://www.netnewsledger.com/2026/12/21/u-s-ambassador-holds-out-possibility-of-delay-to-threatened-canadian-auto-tariffs/"
-    },
-    {
-     "name": "Quartz",
-     "url": "https://qz.com/us-canada-auto-tariff-talks-stall-deadline-122126"
     }
    ],
    "roots": [
@@ -578,6 +582,10 @@
     ],
     "answer": 0,
     "explain": "Supply chains have been integrated since the 1965 Auto Pact."
+   },
+   "update": {
+    "date": "2026-12-31",
+    "text": "With days left, no order putting the higher tariff into effect had been reported as of Dec 28."
    }
   },
   {
@@ -859,8 +867,8 @@
   },
   {
    "id": "sudan-ethiopia",
-   "title": "Sudan calls cross-border attacks a \"declaration of war\" by Ethiopia",
-   "date": "2026-12-26",
+   "title": "Border fighting raises fears of war between Sudan and Ethiopia",
+   "date": "2026-12-30",
    "thread": "sudan-war",
    "category": "defense",
    "region": "Africa",
@@ -881,9 +889,9 @@
    "primers": [
     "alliances"
    ],
-   "summary": "Sudan says RSF fighters and drones attacked the border area near Gedaref from Ethiopian territory. Ethiopia \"categorically rejects\" responsibility and called for a ceasefire. Control of the Gallabat crossing was reported to have changed hands and then returned to the army.",
+   "summary": "Sudan says RSF fighters attacked its Gedaref region from Ethiopian territory. On Dec 27 it declared Ethiopia an \"aggressor state,\" recalled its ambassador and closed the Gallabat crossing. Ethiopia denies backing the fighters and says Sudan's army shelled the town of Metema, killing many civilians. The UN migration agency says more than 10,000 people have fled two Sudanese districts since Dec 5.",
    "whyItMatters": "Sudan's civil war is already one of the world's worst humanitarian crises. A clash between two of Africa's largest countries could draw in Eritrea and Egypt.",
-   "disputed": "The number and origin of the drones have not been independently confirmed. The army and the RSF give conflicting accounts of who holds the crossing.",
+   "disputed": "The two governments give opposite accounts of who attacked. Casualties in Metema have not been independently verified.",
    "terms": [
     "Proxy",
     "Humanitarian access",
@@ -891,16 +899,16 @@
    ],
    "sources": [
     {
-     "name": "Al Jazeera explainer",
-     "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+     "name": "AP via ABC News",
+     "url": "https://abcnews.com/Business/wireStory/fears-wider-war-grow-fighting-escalates-sudan-ethiopia-139265118"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
     },
     {
      "name": "Sudan Tribune",
      "url": "https://sudantribune.com/article/322751"
-    },
-    {
-     "name": "Al Arabiya",
-     "url": "https://english.alarabiya.net/News/world/2026/12/26/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia"
     }
    ],
    "roots": [
@@ -998,6 +1006,10 @@
     ],
     "answer": 0,
     "explain": "Sudan says the attackers came from Ethiopian territory. Neither account has been fully verified."
+   },
+   "update": {
+    "date": "2026-12-31",
+    "text": "Sudan named Ethiopia an aggressor state, recalled its ambassador and closed a border crossing. Ethiopia accuses Sudan's army of shelling a border town."
    }
   },
   {
@@ -1139,8 +1151,8 @@
   },
   {
    "id": "hormuz-traffic",
-   "title": "Hormuz traffic runs at about a quarter of normal",
-   "date": "2026-12-27",
+   "title": "Iran says mines hit tankers near Hormuz; the claims are unconfirmed",
+   "date": "2026-12-30",
    "thread": "iran-hormuz",
    "category": "trade",
    "region": "Middle East & South/Central Asia",
@@ -1163,9 +1175,9 @@
     "shipping",
     "oil-gas"
    ],
-   "summary": "The Joint Maritime Information Centre says US forces helped 105 ships through the strait on Dec 24–26, or about 35 a day, compared with roughly 138 a day in 2025. About 310 ships were waiting nearby on Dec 27. Iran says the strait stays shut while the US blockade of its ports continues.",
+   "summary": "Iran's navy said four tankers caught fire after hitting mines east of the strait overnight on Dec 29–30, and its Revolutionary Guards claimed two more. The US called similar claims false last week. A British maritime agency separately reported that an unknown projectile hit an inbound tanker. Traffic was already far below normal: about 35 ships a day with US help on Dec 24–26, against roughly 138 a day in 2025.",
    "whyItMatters": "About a fifth of the world's oil and gas normally passes through the strait. Delays there affect fuel, fertilizer and shipping costs worldwide.",
-   "disputed": "The count covers US-assisted transits, so total traffic may be higher. An Iranian claim that a tanker hit a mine is unverified.",
+   "disputed": "The US Treasury secretary said last week that Iran's Guards were lying about tankers hitting mines. The new claims have not been independently verified, and Iran did not name the ships. The traffic count covers US-assisted transits, so total traffic may be higher.",
    "terms": [
     "Chokepoint",
     "Petrodollar",
@@ -1173,16 +1185,16 @@
    ],
    "sources": [
     {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+    },
+    {
      "name": "Gulf News, citing JMIC",
      "url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725"
-    },
-    {
-     "name": "Gulf News daily summary",
-     "url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058"
-    },
-    {
-     "name": "Wikipedia background: 2026 Strait of Hormuz crisis",
-     "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
     }
    ],
    "roots": [
@@ -1287,12 +1299,16 @@
     ],
     "answer": 0,
     "explain": "That share is why a narrow strait can move prices everywhere."
+   },
+   "update": {
+    "date": "2026-12-31",
+    "text": "Iran says mines set more tankers on fire near the strait overnight on Dec 29–30. The claims are unconfirmed, and the US called similar ones false last week."
    }
   },
   {
    "id": "riyadh-houthi",
-   "title": "Debris from a Houthi missile kills two in Riyadh",
-   "date": "2026-12-26",
+   "title": "Houthis and Saudi Arabia trade strikes as Red Sea ports are told to evacuate",
+   "date": "2026-12-30",
    "thread": "yemen-red-sea",
    "category": "defense",
    "region": "Middle East & South/Central Asia",
@@ -1305,7 +1321,7 @@
     "iran"
    ],
    "catchUp": {
-    "what": "The Houthis are an armed group that controls much of Yemen, including its capital. They fired a missile at the Saudi capital, and falling pieces killed two people after it was shot down.",
+    "what": "The Houthis are an armed group that controls much of Yemen, including its capital. They have been firing missiles and drones at Saudi Arabia and now say ships and workers should leave its Red Sea ports.",
     "who": "The Houthis want Saudi strikes on Yemen to stop and want to be treated as its rulers. Saudi Arabia wants the attacks to end and backs Yemen's recognized government. Iran supports the Houthis.",
     "why": "Yemen's people have lived through more than ten years of war. The fighting is also next to the Red Sea, a main route for goods moving between Asia and Europe."
    },
@@ -1313,9 +1329,9 @@
     "alliances",
     "shipping"
    ],
-   "summary": "Saudi civil defense says debris from an intercepted missile killed two women and injured 24 people. The Houthis said they were retaliating for Saudi strikes on power plants in Yemen. Yemen's government separately accused the Houthis of a deadly drone strike on a school sheltering displaced people in Taiz.",
+   "summary": "Yemen's Houthi-run health ministry said a Saudi strike on the port city of Mocha killed 37 people. On Dec 29 the Houthis said they had attacked energy sites and an airport in Saudi Arabia, and they told Saudi Red Sea ports to evacuate. A tanker was hit by an unknown projectile at the Jazan refinery, with the crew safe. On Dec 26, debris from a Houthi missile killed two women in Riyadh, the Saudi capital.",
    "whyItMatters": "The 2022 truce has collapsed, and attacks are reaching both capitals. The fighting also threatens Red Sea ports and shipping.",
-   "disputed": "Each side blames the other for civilian deaths in Yemen, and several of those claims have not been verified.",
+   "disputed": "The Mocha death toll has not been independently verified. An official in Yemen's Saudi-backed government said the target was armed Houthis in a closed military zone and denied that civilians were targeted. Saudi authorities did not immediately confirm the four attacks the Houthis claimed.",
    "terms": [
     "Proxy",
     "Axis of Resistance",
@@ -1323,12 +1339,16 @@
    ],
    "sources": [
     {
-     "name": "AFP via France 24",
-     "url": "https://www.france24.com/en/live-news/20261226-houthi-missile-debris-kills-2-in-saudi-capital"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
     },
     {
-     "name": "The National",
-     "url": "https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh"
+     "name": "Reuters via bdnews24",
+     "url": "https://bdnews24.com/world/middle-east/3eyy5nqohk"
+    },
+    {
+     "name": "AFP via France 24",
+     "url": "https://www.france24.com/en/live-news/20261226-houthi-missile-debris-kills-2-in-saudi-capital"
     },
     {
      "name": "Arab News",
@@ -1428,142 +1448,290 @@
     ],
     "answer": 0,
     "explain": "Attacks on both sides of the border resumed after it collapsed."
+   },
+   "update": {
+    "date": "2026-12-31",
+    "text": "Houthi health officials said a Saudi strike on Mocha killed 37 people. The Houthis claimed four new attacks and told all Saudi Red Sea ports to evacuate."
    }
   },
   {
-   "id": "pakistan-afghanistan",
-   "title": "Pakistani strike in Afghanistan follows a deadly mine attack",
-   "date": "2026-12-23",
-   "thread": "pakistan-afghanistan",
+   "id": "russia-ukraine-new-year-truce",
+   "title": "Russia and Ukraine swap prisoners and begin a New Year truce",
+   "date": "2026-12-30",
+   "thread": "russia-ukraine",
    "category": "defense",
-   "region": "Middle East & South/Central Asia",
-   "lat": 32.6,
-   "lon": 69.2,
+   "region": "Europe",
+   "lat": 50.45,
+   "lon": 30.52,
    "lead": false,
    "countries": [
-    "pakistan",
-    "afghanistan",
-    "india"
+    "ukraine",
+    "russia",
+    "united-states"
    ],
    "catchUp": {
-    "what": "Pakistan bombed a target in neighboring Afghanistan. It says armed groups there help carry out attacks in Pakistan, including one this month at a huge copper and gold mine.",
-    "who": "Pakistan wants Afghanistan's Taliban government to stop those groups. The Taliban say they had no part in the mine attack and want the strikes to stop. Investors want the mine to be safe.",
-    "why": "Accounts of who was killed differ, and civilians are among the dead. Copper is needed for power lines and electric cars, so the safety of the mine matters outside the region too."
+    "what": "Russia launched a full invasion of Ukraine, its neighbor, in 2022. The two have now agreed to a short pause in fighting over New Year and are sending captured soldiers home.",
+    "who": "Ukraine wants its land and security back. Russia wants to keep territory it has taken and to limit Ukraine's ties to the West. The US is pushing both toward a peace deal.",
+    "why": "Families are getting relatives home. The war also affects energy and food prices and security across Europe, so any step toward or away from peace matters."
    },
    "primers": [
-    "minerals",
-    "alliances"
+    "alliances",
+    "power"
    ],
-   "summary": "Pakistan said it killed 19 militants in Paktika province. The Taliban government said 12 people died, most of them women and children, and the UN mission counted at least eight civilians killed. Pakistan links the target to an attack earlier in December on the Reko Diq mine.",
-   "whyItMatters": "Reko Diq is one of the world's largest undeveloped copper and gold deposits. The dispute mixes border security with a project that foreign investors are watching.",
-   "disputed": "Casualty figures conflict and could not be independently confirmed. Kabul and New Delhi deny any part in the mine attack.",
+   "summary": "Russia and Ukraine exchanged 350 prisoners each on Dec 30, part of a US-backed swap of 700 per side over two days, and began a 48-hour truce. Hours before, President Volodymyr Zelenskyy said Russia fired about 350 drones and 55 missiles, cutting power to more than 420,000 households. Russian officials said a Ukrainian attack on the town of Lgov killed at least 10 people, including two police officers.",
+   "whyItMatters": "News reports describe it as the largest prisoner exchange of the war. It shows the two sides can carry out limited deals while the main questions for peace stay unsettled.",
+   "disputed": "The Lgov death toll comes from Russian officials. Each side accused the other of breaking the earlier Christmas truce.",
    "terms": [
-    "Civil-military relations",
-    "Recognition",
-    "Sovereignty"
+    "Security guarantees",
+    "Sovereignty",
+    "Mediation",
+    "Frozen conflict"
    ],
    "sources": [
     {
-     "name": "Reuters via Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/pakistani-airstrike-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
     },
     {
-     "name": "Long War Journal",
-     "url": "https://www.longwarjournal.org/archives/2026/12/pakistan-and-the-taliban-exchange-airstrikes-for-second-time-this-month.php"
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
     }
    ],
    "roots": [
     {
-     "when": "1893",
-     "title": "The Durand Line",
-     "text": "A colonial border split Pashtun communities. No Afghan government has formally accepted it."
+     "when": "1991",
+     "title": "Ukraine becomes independent",
+     "text": "The Soviet Union broke up, and Ukraine and Russia became separate countries."
     },
     {
-     "when": "2021",
-     "title": "The Taliban return",
-     "text": "Pakistan expected a friendly neighbor, but attacks by the Pakistani Taliban (TTP) increased."
+     "when": "2014",
+     "title": "Crimea and the east",
+     "text": "Russia seized Crimea and backed armed separatists in eastern Ukraine."
     },
     {
-     "when": "Dec 2026",
-     "title": "The mine attack",
-     "text": "Gunmen killed eight people at Reko Diq. A Baloch separatist group claimed it, while Islamabad blamed networks in Afghanistan and India."
+     "when": "2022",
+     "title": "Full-scale invasion",
+     "text": "Russia attacked across several fronts on Feb 24, starting the largest war in Europe in decades."
     }
    ],
    "whatIf": [
     {
-     "id": "deescalate",
-     "label": "Mediators restart border talks",
-     "assumption": "Qatar or Turkey brings the two sides back to the table.",
+     "id": "talks",
+     "label": "Truces lead to new talks",
+     "assumption": "The truces mostly hold and both sides return to talks in Abu Dhabi.",
      "domestic": {
-      "who": "Pakistan",
-      "text": "Reopened crossings could revive trade and make mine investors less wary."
+      "who": "Ukraine",
+      "text": "Repairs to power and heating could speed up, while debate over possible concessions could grow."
      },
      "regional": {
-      "who": "Afghanistan",
-      "text": "Food and fuel prices could ease as border closures end."
+      "who": "Europe",
+      "text": "Governments could begin planning how to monitor a longer ceasefire and who would pay."
      },
      "global": {
       "who": "Global",
-      "text": "Copper supply plans would stay on track, a concern for makers of power grids and electric cars."
+      "text": "Energy and grain markets could grow calmer, though sanctions could stay in place."
      },
      "waves": [
       [
-       "pakistan",
-       "afghanistan"
+       "ukraine",
+       "russia"
       ],
       [
-       "qatar",
-       "turkey",
-       "iran"
+       "poland",
+       "germany",
+       "united-kingdom",
+       "france"
       ],
       [
-       "canada",
-       "china"
+       "united-states",
+       "turkey"
       ]
      ]
     },
     {
-     "id": "cycle",
-     "label": "Tit-for-tat strikes continue",
-     "assumption": "Each new attack brings another cross-border response.",
+     "id": "resume",
+     "label": "Fighting resumes at full force",
+     "assumption": "The truces expire and talks produce no agreement.",
      "domestic": {
-      "who": "Pakistan",
-      "text": "Security spending could rise, and work at Reko Diq could stay suspended."
+      "who": "Ukraine",
+      "text": "More strikes on power plants could leave households without heat in mid-winter."
      },
      "regional": {
-      "who": "Afghanistan",
-      "text": "More families near the border could be displaced during winter."
+      "who": "Europe",
+      "text": "Governments could face pressure to send more air defenses and money."
      },
      "global": {
       "who": "Global",
-      "text": "Tension with India could rise again, and China could press for protection of its projects."
+      "text": "Food and fuel shipments through the Black Sea could face higher risk and insurance costs."
      },
      "waves": [
       [
-       "pakistan",
-       "afghanistan"
+       "ukraine",
+       "russia"
       ],
       [
-       "india",
-       "iran"
+       "poland",
+       "romania",
+       "germany"
       ],
       [
-       "china",
-       "canada"
+       "united-states",
+       "china"
       ]
      ]
     }
    ],
    "quiz": {
-    "question": "What does Reko Diq hold that makes it strategically important?",
+    "question": "How many prisoners did each side return on Dec 30?",
     "choices": [
-     "Copper and gold",
-     "Oil",
-     "Uranium",
-     "Lithium"
+     "350",
+     "35",
+     "3,400",
+     "700"
     ],
     "answer": 0,
-    "explain": "It is one of the largest undeveloped copper-gold deposits in the world."
+    "explain": "The two-day exchange is for 700 per side, with 350 each on the first day."
+   }
+  },
+  {
+   "id": "unifil-mandate-ends",
+   "title": "UN peacekeeping mandate in Lebanon ends after 48 years",
+   "date": "2026-12-31",
+   "thread": "lebanon-israel",
+   "category": "defense",
+   "region": "Middle East & South/Central Asia",
+   "lat": 33.12,
+   "lon": 35.14,
+   "lead": false,
+   "countries": [
+    "lebanon",
+    "israel",
+    "france",
+    "united-states"
+   ],
+   "catchUp": {
+    "what": "Since 1978, United Nations soldiers have been stationed in southern Lebanon, next to Israel, to watch the peace. Their mission ends on Dec 31, and they are due to leave during 2027.",
+    "who": "The US and Israel pushed to end the mission, saying it did not restrain Hezbollah, an armed Lebanese group. Hezbollah says it will keep its weapons while Israel occupies parts of the south. Lebanese officials fear a gap in security.",
+    "why": "People in southern Lebanon have lived through repeated wars. Fewer outside observers could mean less help and less independent reporting if fighting grows."
+   },
+   "primers": [
+    "alliances",
+    "power"
+   ],
+   "summary": "The mandate of the United Nations Interim Force in Lebanon (UNIFIL) ends on Dec 31. Its withdrawal is due to start on Jan 1 and run through 2027, with limited tasks such as helping Lebanon's army clear mines. The UN Security Council has until Mar 31, 2027 to decide what international support comes next. Secretary-General António Guterres said the force had saved countless lives.",
+   "whyItMatters": "Israel occupies parts of southern Lebanon and no replacement force has been agreed, so it is unclear who could monitor the border area after the peacekeepers leave.",
+   "disputed": "Supporters say the force helped limit violence. The US and Israel say it failed to rein in Hezbollah.",
+   "terms": [
+    "Buffer zone",
+    "Occupation",
+    "Proxy",
+    "Sovereignty"
+   ],
+   "sources": [
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/un-peacekeepers-prepare-to-leave-south-lebanon-without-plan-for-what-comes-next/"
+    },
+    {
+     "name": "AFP via France 24",
+     "url": "https://www.france24.com/en/live-news/20261215-in-south-lebanon-un-peacekeepers-bear-last-witness-to-israeli-occupation"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends"
+    }
+   ],
+   "roots": [
+    {
+     "when": "1978",
+     "title": "The peacekeepers arrive",
+     "text": "After Israel invaded southern Lebanon, the UN Security Council created the force."
+    },
+    {
+     "when": "2006",
+     "title": "A bigger job",
+     "text": "After a war between Israel and Hezbollah, the mission was enlarged to watch over the end of fighting."
+    },
+    {
+     "when": "2025–26",
+     "title": "Winding down",
+     "text": "In August 2025 the Council set an end date. War between Israel and Hezbollah resumed in March 2026."
+    }
+   ],
+   "whatIf": [
+    {
+     "id": "successor",
+     "label": "A new mission takes shape",
+     "assumption": "The Security Council or a group of countries agrees on follow-on support by spring.",
+     "domestic": {
+      "who": "Lebanon",
+      "text": "The army could gain training and help as it takes on more of the south."
+     },
+     "regional": {
+      "who": "Israel and Lebanon",
+      "text": "A new monitor could give both sides a channel for handling incidents."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Countries that send troops could have a new, smaller commitment to plan and pay for."
+     },
+     "waves": [
+      [
+       "lebanon"
+      ],
+      [
+       "israel",
+       "syria"
+      ],
+      [
+       "france",
+       "united-states",
+       "italy"
+      ]
+     ]
+    },
+    {
+     "id": "gap",
+     "label": "The peacekeepers leave a gap",
+     "assumption": "No successor is agreed as troops withdraw.",
+     "domestic": {
+      "who": "Lebanon",
+      "text": "Villagers in the south could have less protection, and more families could move away."
+     },
+     "regional": {
+      "who": "Israel and Lebanon",
+      "text": "Incidents could be harder to check and could escalate faster."
+     },
+     "global": {
+      "who": "Global",
+      "text": "Other UN missions could face questions about how long their own mandates could last."
+     },
+     "waves": [
+      [
+       "lebanon",
+       "israel"
+      ],
+      [
+       "syria",
+       "iran"
+      ],
+      [
+       "france",
+       "united-states"
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "question": "What is due to start on Jan 1, 2027?",
+    "choices": [
+     "The peacekeepers' withdrawal",
+     "A national election in Lebanon",
+     "A new UN force",
+     "A peace treaty with Israel"
+    ],
+    "answer": 0,
+    "explain": "The mandate ends Dec 31, and the drawdown runs through 2027."
    }
   }
  ]
