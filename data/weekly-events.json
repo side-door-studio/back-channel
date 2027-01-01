@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "weekOf": "2026-12-24",
- "generated": "2026-12-31",
+ "weekOf": "2026-12-25",
+ "generated": "2027-01-01",
  "window": {
-  "from": "2026-12-24",
-  "to": "2026-12-31"
+  "from": "2026-12-25",
+  "to": "2027-01-01"
  },
  "events": [
   {
@@ -467,8 +467,8 @@
   },
   {
    "id": "canada-auto-tariff",
-   "title": "Canada waits on a Jan 1 threat of 50% US tariffs on cars",
-   "date": "2026-12-28",
+   "title": "US raises tariffs on Canadian cars to 35%, short of the 50% threat",
+   "date": "2026-12-31",
    "thread": "north-america-trade",
    "category": "trade",
    "region": "Americas",
@@ -481,16 +481,16 @@
     "mexico"
    ],
    "catchUp": {
-    "what": "A tariff is a tax on goods entering a country. The US plans to double its tax on Canadian cars and parts to 50% on Jan 1 unless the two sides make a deal.",
-    "who": "The Trump administration says tariffs will bring car production back to the US. Canada wants the tax lifted, but says it will not accept a bad deal to get there.",
+    "what": "A tariff is a tax on goods entering a country. The US has now raised its tax on Canadian cars and car parts from 25% to 35%. It had threatened to double it to 50%.",
+    "who": "The White House says the increase protects the American car industry and answers Canada's own tariffs. Canada says it is unjustified and breaks the North American trade agreement.",
     "why": "Cars built in North America use parts from both countries. A higher tax could raise prices for buyers and put factory jobs at risk on both sides of the border."
    },
    "primers": [
     "tariffs"
    ],
-   "summary": "US tariffs on Canadian cars, trucks and parts are set to double from 25% to 50% on Jan 1 unless there is a deal. The US ambassador said the date could slip if talks progress. Prime Minister Mark Carney said the sides were \"almost there\" but that Canada would not accept a bad deal.",
+   "summary": "On Dec 31 President Trump signed an order raising tariffs on Canadian passenger vehicles and car parts from 25% to 35%. For goods that qualify under the regional trade pact, it applies only to the non-US share. It starts within a week of official publication. Prime Minister Mark Carney called it \"entirely unjustified.\" Canada has not yet retaliated.",
    "whyItMatters": "Car parts cross the US–Canada border several times before a vehicle is finished, so a tariff at the border falls on factories in both countries.",
-   "disputed": "As of Dec 28, President Trump had not issued an order raising the tariff, and it was not clear whether he would go ahead or delay.",
+   "disputed": "The White House cites national security and Canada's tariffs on US cars. Canada says the move breaks the trade agreement. The exact start date is not yet known.",
    "terms": [
     "USMCA"
    ],
@@ -506,6 +506,14 @@
     {
      "name": "NetNewsLedger",
      "url": "https://www.netnewsledger.com/2026/12/21/u-s-ambassador-holds-out-possibility-of-delay-to-threatened-canadian-auto-tariffs/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
     }
    ],
    "roots": [
@@ -528,11 +536,11 @@
    "whatIf": [
     {
      "id": "takes-effect",
-     "label": "The 50% rate begins",
-     "assumption": "No deal or delay by Jan 1.",
+     "label": "Canada answers with its own tariffs",
+     "assumption": "The 35% rate starts and no deal follows.",
      "domestic": {
       "who": "Canada",
-      "text": "Ontario plants could cut shifts, and Ottawa could offer support to workers or respond with its own duties."
+      "text": "Ontario plants could cut shifts. Higher duties on US cars could protect some sales but raise prices for Canadian buyers."
      },
      "regional": {
       "who": "United States and Mexico",
@@ -559,11 +567,11 @@
     },
     {
      "id": "delay",
-     "label": "A delay or partial deal",
-     "assumption": "Washington postpones the increase or agrees quotas.",
+     "label": "A deal or a delay",
+     "assumption": "Talks lead to a pause or a partial agreement.",
      "domestic": {
       "who": "Canada",
-      "text": "Plants would keep running, but companies could keep holding back investment."
+      "text": "Plants could plan with more certainty, though companies could keep holding back investment."
      },
      "regional": {
       "who": "United States and Mexico",
@@ -589,19 +597,19 @@
     }
    ],
    "quiz": {
-    "question": "Why would a US tariff on Canadian cars also affect US factories?",
+    "question": "What rate did the US set for Canadian passenger cars on Dec 31?",
     "choices": [
-     "Parts cross the border several times during assembly",
-     "Canada owns most US car plants",
-     "US plants use Canadian dollars",
-     "Tariffs apply to both sides automatically"
+     "35%",
+     "50%",
+     "10%",
+     "100%"
     ],
     "answer": 0,
-    "explain": "Supply chains have been integrated since the 1965 Auto Pact."
+    "explain": "It rose from 25% to 35%, below the 50% that had been threatened."
    },
    "update": {
-    "date": "2026-12-31",
-    "text": "With days left, no order putting the higher tariff into effect had been reported as of Dec 28."
+    "date": "2027-01-01",
+    "text": "President Trump raised the tariff to 35%, not the 50% he had threatened. Prime Minister Mark Carney called it \"entirely unjustified\" and said Canada would respond if it takes effect."
    }
   },
   {
@@ -745,8 +753,8 @@
   },
   {
    "id": "fico-putin-gas",
-   "title": "Slovakia's Fico meets Putin days before an EU ban on Russian LNG",
-   "date": "2026-12-28",
+   "title": "EU ban on Russian LNG begins days after Slovakia's Fico met Putin",
+   "date": "2027-01-01",
    "thread": "europe-russia-energy",
    "category": "resource",
    "region": "Europe",
@@ -760,7 +768,7 @@
     "ukraine"
    ],
    "catchUp": {
-    "what": "Europe used to buy much of its gas from Russia. Since the 2022 invasion of Ukraine, the European Union has been cutting that off, and a ban on Russian gas shipped by sea starts on Jan 1.",
+    "what": "Europe used to buy much of its gas from Russia. Since the 2022 invasion of Ukraine, the European Union has been cutting that off, and a ban on Russian gas shipped by sea started on Jan 1.",
     "who": "Most of the European Union wants to stop paying Russia for fuel. Slovakia and Hungary want to keep their gas supply and are fighting the ban in court. Russia wants to keep its customers.",
     "why": "Gas heats homes and runs factories, so the switch can affect bills. The money at stake also helps pay for Russia's war, and the dispute shows how hard it is for 27 countries to act together."
    },
@@ -768,7 +776,7 @@
     "oil-gas",
     "sanctions"
    ],
-   "summary": "Prime Minister Robert Fico met Vladimir Putin in Moscow and restated his opposition to the EU's phase-out of Russian gas. A ban on Russian liquefied gas starts on Jan 1, with pipeline gas to follow later in 2027. Slovakia and Hungary are challenging the ban at the EU's top court.",
+   "summary": "An EU ban on imports of Russian liquefied natural gas (LNG) took effect on Jan 1. Days earlier, Slovakia's Prime Minister Robert Fico met Vladimir Putin in Moscow and restated his opposition to the EU's phase-out of Russian gas. Pipeline gas is due to follow later in 2027. Slovakia and Hungary are challenging the law at the EU's top court.",
    "whyItMatters": "Slovakia and Hungary are described as Russia's last two pipeline gas customers in the EU, so their position tests how united the bloc is on energy and Ukraine.",
    "disputed": "Fico's claim that the EU and Russia need each other was rejected by Poland's Donald Tusk. No agreement was announced.",
    "terms": [
@@ -784,6 +792,14 @@
     {
      "name": "IEU Monitoring",
      "url": "https://ieu-monitoring.com/editorial/fico-meets-putin-in-moscow-challenges-eu-phase-out-of-russian-energy-imports/1257186"
+    },
+    {
+     "name": "Kyiv Independent via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/russia-loses-largest-lng-market-084727642.html"
+    },
+    {
+     "name": "LB.ua",
+     "url": "https://en.lb.ua/news/2027/01/01/57112_eu_ban_russian_liquefied_natural.html"
     }
    ],
    "roots": [
@@ -879,6 +895,10 @@
     ],
     "answer": 0,
     "explain": "Pipeline gas follows later in 2027."
+   },
+   "update": {
+    "date": "2027-01-01",
+    "text": "The EU ban on Russian liquefied natural gas took effect on Jan 1."
    }
   },
   {
@@ -905,7 +925,7 @@
    "primers": [
     "alliances"
    ],
-   "summary": "A drone strike on a hotel in Gedaref on Dec 31 killed an Al Jazeera cameraman. The Sudan Doctors Network said three civilians died in all and 18 were hurt. Sudan says the Rapid Support Forces (RSF) have been attacking the region from Ethiopian territory, and on Dec 27 it declared Ethiopia an \"aggressor state.\" Ethiopia denies this and says Sudan's army shelled the town of Metema. The UN migration agency says more than 10,000 people have fled two Sudanese districts since Dec 5.",
+   "summary": "A drone strike on a hotel in Gedaref on Dec 31 killed an Al Jazeera cameraman; the Sudan Doctors Network said three civilians died in all. The same day, Sudan's army chief Abdel Fattah al-Burhan said he had evidence that attacks by the Rapid Support Forces (RSF) came from Ethiopia, but warned against war. Ethiopia denies this and says Sudan's army shelled the town of Metema. The UN migration agency says over 10,000 have fled two Sudanese districts since Dec 5.",
    "whyItMatters": "Sudan's civil war is already one of the world's worst humanitarian crises. A clash between two of Africa's largest countries could draw in Eritrea and Egypt.",
    "disputed": "The two governments give opposite accounts of who attacked. A Sudanese army source says the RSF drone came from Ethiopia, and the RSF had not commented. Casualties in Metema have not been independently verified.",
    "terms": [
@@ -929,6 +949,10 @@
     {
      "name": "BBC via Yahoo News",
      "url": "https://www.yahoo.com/news/world/articles/al-jazeera-cameraman-killed-drone-040350672.html"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/africa/sudan-s-burhan-says-attacks-on-eastern-border-launched-from-ethiopian-territory/4177682"
     }
    ],
    "roots": [
@@ -1028,150 +1052,13 @@
     "explain": "Sudan says the attackers came from Ethiopian territory. Neither account has been fully verified."
    },
    "update": {
-    "date": "2026-12-31",
-    "text": "A drone strike on a hotel in the Sudanese city of Gedaref killed an Al Jazeera cameraman on Dec 31. A Sudanese army source blamed the RSF and said the drone came from Ethiopia, which is not independently verified."
-   }
-  },
-  {
-   "id": "chad-boko-haram",
-   "title": "Boko Haram attack kills 56 soldiers in Chad",
-   "date": "2026-12-24",
-   "thread": "lake-chad-security",
-   "category": "defense",
-   "region": "Africa",
-   "lat": 13.4,
-   "lon": 14.2,
-   "lead": false,
-   "countries": [
-    "chad",
-    "niger",
-    "nigeria",
-    "cameroon"
-   ],
-   "catchUp": {
-    "what": "Boko Haram is an armed Islamist group that began in Nigeria. It killed 56 soldiers in Chad, near a lake that four countries share.",
-    "who": "Chad wants to secure the lake region and needs its neighbors' help. Boko Haram wants to overthrow local governments and impose its own strict version of Islamic law.",
-    "why": "People around the lake live by fishing and farming, and violence drives them from their homes. When neighboring armies stop working together, armed groups can escape across a border."
-   },
-   "primers": [
-    "alliances"
-   ],
-   "summary": "Chad's army says a patrol was ambushed in the Lake Chad region, leaving 56 soldiers dead and 145 wounded. It says more than 200 attackers were killed. France and the African Union condemned the attack.",
-   "whyItMatters": "Lake Chad is shared by four countries. The joint force built to police it has weakened since Niger left, and fighters move easily between borders.",
-   "disputed": "The figure for attackers killed comes only from the army and has not been verified.",
-   "terms": [
-    "African Union"
-   ],
-   "sources": [
-    {
-     "name": "AP via CBS News",
-     "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
-    },
-    {
-     "name": "allAfrica",
-     "url": "https://allafrica.com/stories/202612280072.html"
-    }
-   ],
-   "roots": [
-    {
-     "when": "2009",
-     "title": "An insurgency begins",
-     "text": "Boko Haram launched an uprising in northeast Nigeria that spread around Lake Chad."
-    },
-    {
-     "when": "2015",
-     "title": "Neighbors form a joint force",
-     "text": "Nigeria, Niger, Chad, Cameroon and Benin expanded a multinational force to fight it."
-    },
-    {
-     "when": "2024–25",
-     "title": "Cooperation frays",
-     "text": "An October 2024 attack killed at least 40 Chadian soldiers. Niger left the joint force in 2025, and Chad ended its defense pact with France."
-    }
-   ],
-   "whatIf": [
-    {
-     "id": "cooperate",
-     "label": "The joint force is rebuilt",
-     "assumption": "The four lake countries agree to share intelligence and patrols again.",
-     "domestic": {
-      "who": "Chad",
-      "text": "Fishing and farming around the lake could recover slowly, easing food prices."
-     },
-     "regional": {
-      "who": "Lake Chad basin",
-      "text": "Displaced families in Nigeria, Niger and Cameroon could begin returning."
-     },
-     "global": {
-      "who": "Global",
-      "text": "Donors could shift some money from emergency aid to rebuilding."
-     },
-     "waves": [
-      [
-       "chad"
-      ],
-      [
-       "niger",
-       "nigeria",
-       "cameroon"
-      ],
-      [
-       "france"
-      ]
-     ]
-    },
-    {
-     "id": "alone",
-     "label": "Chad acts alone",
-     "assumption": "N'Djamena launches its own offensive or withdraws troops from joint duties.",
-     "domestic": {
-      "who": "Chad",
-      "text": "Security costs could crowd out spending on schools and on refugees from Sudan."
-     },
-     "regional": {
-      "who": "Lake Chad basin",
-      "text": "Fighters could move into neighbors with thinner patrols."
-     },
-     "global": {
-      "who": "Global",
-      "text": "Outside powers, including Russia, Turkey and the Gulf states, could compete to supply training and arms."
-     },
-     "waves": [
-      [
-       "chad"
-      ],
-      [
-       "niger",
-       "nigeria",
-       "cameroon"
-      ],
-      [
-       "russia",
-       "turkey",
-       "united-arab-emirates"
-      ]
-     ]
-    }
-   ],
-   "quiz": {
-    "question": "Which country left the Lake Chad joint military force in 2025?",
-    "choices": [
-     "Niger",
-     "Nigeria",
-     "Cameroon",
-     "Benin"
-    ],
-    "answer": 0,
-    "explain": "Its exit left a gap along the northern shore of the lake."
+    "date": "2027-01-01",
+    "text": "Sudan's army chief said on Dec 31 that he had evidence attacks were launched from Ethiopia, but warned that a war would serve no one. Ethiopia denies the charge."
    }
   },
   {
    "id": "hormuz-traffic",
-   "title": "Trump reported to be weighing new Iran strikes as tanker attacks continue",
+   "title": "Trump says no Iran strike is imminent as tanker attacks continue",
    "date": "2026-12-31",
    "thread": "iran-hormuz",
    "category": "trade",
@@ -1195,7 +1082,7 @@
     "shipping",
     "oil-gas"
    ],
-   "summary": "Iran's army said on Dec 31 that 13 ships had hit mines east of the strait over two nights. Experts cited by the Agence France-Presse news agency believe Iran is instead attacking ships with drones and missiles. The New York Times and Axios reported that President Trump is seriously weighing new strikes on Iran, with no final decision made. Iran's foreign minister said on Dec 31 that the country was \"loaded and locked.\" Oil rose more than 4.5% to over $88 a barrel.",
+   "summary": "Iran's army said on Dec 31 that 13 ships had hit mines east of the strait over two nights. Experts cited by the Agence France-Presse news agency believe Iran is instead attacking ships with drones and missiles. US news reports say President Trump is weighing new strikes. He said nothing was \"imminent.\" Iran's foreign minister said its forces were \"locked and loaded.\" Qatar and Oman held talks to calm things down. Oil prices jumped about 6%.",
    "whyItMatters": "About a fifth of the world's oil and gas normally passes through the strait. Delays there affect fuel, fertilizer and shipping costs worldwide.",
    "disputed": "The mine claims have not been independently verified. The US Treasury secretary said last week that Iran's Revolutionary Guards were lying about similar claims. The report that new strikes are being considered rests on unnamed US and Israeli officials.",
    "terms": [
@@ -1227,6 +1114,14 @@
     {
      "name": "Gulf News",
      "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
     }
    ],
    "roots": [
@@ -1333,14 +1228,14 @@
     "explain": "That share is why a narrow strait can move prices everywhere."
    },
    "update": {
-    "date": "2026-12-31",
-    "text": "Iran's army now says mines hit 13 ships over two nights, a claim not independently verified. News reports say President Trump is weighing new strikes on Iran but has not decided. Iran's foreign minister said the country is ready, and oil prices rose."
+    "date": "2027-01-01",
+    "text": "President Trump said on Dec 31 that nothing was \"imminent\" but that Iran was \"misbehaving.\" Qatar and Oman held another round of talks to calm things down."
    }
   },
   {
    "id": "riyadh-houthi",
-   "title": "Houthis and Saudi Arabia trade strikes as Red Sea ports are told to evacuate",
-   "date": "2026-12-30",
+   "title": "Saudi-led coalition accuses the Houthis of mining the Red Sea",
+   "date": "2026-12-31",
    "thread": "yemen-red-sea",
    "category": "defense",
    "region": "Middle East & South/Central Asia",
@@ -1361,9 +1256,9 @@
     "alliances",
     "shipping"
    ],
-   "summary": "Yemen's Houthi-run health ministry said a Saudi strike on the port city of Mocha killed 37 people. On Dec 29 the Houthis said they had attacked energy sites and an airport in Saudi Arabia, and they told Saudi Red Sea ports to evacuate. A tanker was hit by an unknown projectile at the Jazan refinery, with the crew safe. On Dec 26, debris from a Houthi missile killed two women in Riyadh, the Saudi capital.",
+   "summary": "On Dec 31 the Saudi-led coalition said the Houthis had begun laying drifting sea mines in the southern Red Sea and that it had removed 26. It also said it shot down a missile aimed at the Riyadh region. The Houthis told Saudi Red Sea ports to evacuate on Dec 29. Their health ministry said a Saudi strike on the city of Mocha killed 37. On Dec 26, debris from a Houthi missile killed two women in Riyadh.",
    "whyItMatters": "The 2022 truce has collapsed, and attacks are reaching both capitals. The fighting also threatens Red Sea ports and shipping.",
-   "disputed": "The Mocha death toll has not been independently verified. An official in Yemen's Saudi-backed government said the target was armed Houthis in a closed military zone and denied that civilians were targeted. Saudi authorities did not immediately confirm the four attacks the Houthis claimed.",
+   "disputed": "The mine claim comes from the coalition and is not independently verified; some shipping analysts doubt the main lanes are mined. The Mocha death toll is also unverified. Yemen's Saudi-backed government says armed Houthis were the target there and denies targeting civilians.",
    "terms": [
     "Proxy",
     "Axis of Resistance",
@@ -1385,6 +1280,14 @@
     {
      "name": "Arab News",
      "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+    },
+    {
+     "name": "The National",
+     "url": "https://thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea"
     }
    ],
    "roots": [
@@ -1482,14 +1385,14 @@
     "explain": "Attacks on both sides of the border resumed after it collapsed."
    },
    "update": {
-    "date": "2026-12-31",
-    "text": "Houthi health officials said a Saudi strike on Mocha killed 37 people. The Houthis claimed four new attacks and told all Saudi Red Sea ports to evacuate."
+    "date": "2027-01-01",
+    "text": "The Saudi-led coalition said on Dec 31 that the Houthis had started laying drifting mines in the southern Red Sea, and that it had removed 26."
    }
   },
   {
    "id": "russia-ukraine-new-year-truce",
-   "title": "Russia and Ukraine swap prisoners and begin a New Year truce",
-   "date": "2026-12-31",
+   "title": "New Year truce largely holds as Russia and Ukraine trade accusations",
+   "date": "2027-01-01",
    "thread": "russia-ukraine",
    "category": "defense",
    "region": "Europe",
@@ -1510,9 +1413,9 @@
     "alliances",
     "power"
    ],
-   "summary": "Russia and Ukraine exchanged 350 prisoners each on Dec 30 and again on Dec 31, during a 48-hour truce. In the day before it, Ukrainian local authorities reported at least 8 people killed by Russian strikes, and a Russian regional governor said Ukrainian attacks on the Kursk region killed at least 15. After a Dec 30 call between President Trump and President Vladimir Putin, the Kremlin said talks could be held in Abu Dhabi as early as January.",
+   "summary": "A 48-hour truce appeared to be largely holding on Jan 1. Russia's Defense Ministry accused Ukraine of 4,007 violations. Ukraine's army said Russian violations killed six civilians and wounded 15. The two sides have exchanged prisoners, and Ukraine's negotiator says another swap of 500 each is due around Jan 7. Before the truce, Russia said an attack on the town of Lgov killed 23, and Ukrainian officials reported at least 8 killed by Russian strikes.",
    "whyItMatters": "News reports describe it as the largest prisoner exchange of the war. It shows the two sides can carry out limited deals while the main questions for peace stay unsettled.",
-   "disputed": "The death tolls come from each side's own officials and have not been independently verified. Russia's Defense Ministry says Ukraine broke this truce 420 times, while also noting less intense fire along the front. No date for talks has been confirmed.",
+   "disputed": "Each side's violation counts and death tolls come from its own officials and have not been independently verified. The reports checked gave no Russian casualty figure for the truce itself. No date for peace talks has been confirmed.",
    "terms": [
     "Security guarantees",
     "Sovereignty",
@@ -1539,6 +1442,14 @@
     {
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
+    },
+    {
+     "name": "AFP via RTÉ",
+     "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold"
     }
    ],
    "roots": [
@@ -1626,25 +1537,25 @@
     }
    ],
    "quiz": {
-    "question": "How many prisoners did each side return on Dec 30?",
+    "question": "When does Ukraine's negotiator expect the next prisoner swap?",
     "choices": [
-     "350",
-     "35",
-     "3,400",
-     "700"
+     "Around Jan 7",
+     "In March",
+     "In June",
+     "No further swap is planned"
     ],
     "answer": 0,
-    "explain": "The two-day exchange is for 700 per side, with 350 each on the first day."
+    "explain": "He said both sides agreed to exchange 500 fighters each around Jan 7."
    },
    "update": {
-    "date": "2026-12-31",
-    "text": "The second day of the prisoner swap went ahead. Russia accused Ukraine of breaking the truce 420 times, with no immediate Ukrainian response. The Kremlin says new peace talks could be held in Abu Dhabi in January."
+    "date": "2027-01-01",
+    "text": "On Jan 1 the truce appeared to be largely holding, though each side accused the other of breaking it. Ukraine's army said Russian violations killed six civilians."
    }
   },
   {
    "id": "unifil-mandate-ends",
-   "title": "UN peacekeeping mandate in Lebanon ends after 48 years",
-   "date": "2026-12-31",
+   "title": "UN peacekeepers begin a year-long exit from Lebanon",
+   "date": "2027-01-01",
    "thread": "lebanon-israel",
    "category": "defense",
    "region": "Middle East & South/Central Asia",
@@ -1658,7 +1569,7 @@
     "united-states"
    ],
    "catchUp": {
-    "what": "Since 1978, United Nations soldiers have been stationed in southern Lebanon, next to Israel, to watch the peace. Their mission ends on Dec 31, and they are due to leave during 2027.",
+    "what": "Since 1978, United Nations soldiers have been stationed in southern Lebanon, next to Israel, to watch the peace. Their mission has now ended, and they are due to leave during 2027.",
     "who": "The US and Israel pushed to end the mission, saying it did not restrain Hezbollah, an armed Lebanese group. Hezbollah says it will keep its weapons while Israel occupies parts of the south. Lebanese officials fear a gap in security.",
     "why": "People in southern Lebanon have lived through repeated wars. Fewer outside observers could mean less help and less independent reporting if fighting grows."
    },
@@ -1666,7 +1577,7 @@
     "alliances",
     "power"
    ],
-   "summary": "The mandate of the United Nations Interim Force in Lebanon (UNIFIL) ends on Dec 31. Its withdrawal is due to start on Jan 1 and run through 2027, with limited tasks such as helping Lebanon's army clear mines. The UN Security Council has until Mar 31, 2027 to decide what international support comes next. Secretary-General António Guterres said the force had saved countless lives.",
+   "summary": "The mandate of the United Nations Interim Force in Lebanon (UNIFIL) ended on Dec 31. Its withdrawal was due to begin on Jan 1 and run through 2027, with limited tasks such as helping Lebanon's army clear mines. The UN Security Council has until Mar 31, 2027 to decide what international support comes next. Secretary-General António Guterres said the force had saved countless lives.",
    "whyItMatters": "Israel occupies parts of southern Lebanon and no replacement force has been agreed, so it is unclear who could monitor the border area after the peacekeepers leave.",
    "disputed": "Supporters say the force helped limit violence. The US and Israel say it failed to rein in Hezbollah.",
    "terms": [
@@ -1687,6 +1598,14 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+    },
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/unifil-begin-lebanon-withdrawal-after-nearly-five-decades"
     }
    ],
    "roots": [
@@ -1779,7 +1698,11 @@
      "A peace treaty with Israel"
     ],
     "answer": 0,
-    "explain": "The mandate ends Dec 31, and the drawdown runs through 2027."
+    "explain": "The mandate ended Dec 31, and the drawdown runs through 2027."
+   },
+   "update": {
+    "date": "2027-01-01",
+    "text": "The mandate has ended, and the year-long withdrawal was due to begin on Jan 1."
    }
   }
  ]

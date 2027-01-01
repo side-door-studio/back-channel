@@ -1,5 +1,55 @@
 [
  {
+  "id": "unifil-mandate-ends",
+  "title": "UN peacekeepers begin a year-long exit from Lebanon",
+  "date": "2027-01-01",
+  "thread": "lebanon-israel",
+  "category": "defense",
+  "region": "Middle East & South/Central Asia",
+  "countries": [
+   "lebanon",
+   "israel",
+   "france",
+   "united-states"
+  ],
+  "file": "2026/unifil-mandate-ends.json",
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2027-01-01"
+ },
+ {
+  "id": "russia-ukraine-new-year-truce",
+  "title": "New Year truce largely holds as Russia and Ukraine trade accusations",
+  "date": "2027-01-01",
+  "thread": "russia-ukraine",
+  "category": "defense",
+  "region": "Europe",
+  "countries": [
+   "ukraine",
+   "russia",
+   "united-states"
+  ],
+  "file": "2026/russia-ukraine-new-year-truce.json",
+  "firstSeen": "2026-12-31",
+  "lastSeen": "2027-01-01"
+ },
+ {
+  "id": "fico-putin-gas",
+  "title": "EU ban on Russian LNG begins days after Slovakia's Fico met Putin",
+  "date": "2027-01-01",
+  "thread": "europe-russia-energy",
+  "category": "resource",
+  "region": "Europe",
+  "countries": [
+   "slovakia",
+   "russia",
+   "hungary",
+   "ukraine"
+  ],
+  "file": "2026/fico-putin-gas.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2027-01-01"
+ },
+ {
   "id": "us-china-truce",
   "title": "US and China extend their trade truce, then clash over a car ban",
   "date": "2026-12-31",
@@ -13,24 +63,7 @@
   ],
   "file": "2026/us-china-truce.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
- },
- {
-  "id": "unifil-mandate-ends",
-  "title": "UN peacekeeping mandate in Lebanon ends after 48 years",
-  "date": "2026-12-31",
-  "thread": "lebanon-israel",
-  "category": "defense",
-  "region": "Middle East & South/Central Asia",
-  "countries": [
-   "lebanon",
-   "israel",
-   "france",
-   "united-states"
-  ],
-  "file": "2026/unifil-mandate-ends.json",
-  "firstSeen": "2026-12-31",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "sudan-ethiopia",
@@ -47,27 +80,27 @@
   ],
   "file": "2026/sudan-ethiopia.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
-  "id": "russia-ukraine-new-year-truce",
-  "title": "Russia and Ukraine swap prisoners and begin a New Year truce",
+  "id": "riyadh-houthi",
+  "title": "Saudi-led coalition accuses the Houthis of mining the Red Sea",
   "date": "2026-12-31",
-  "thread": "russia-ukraine",
+  "thread": "yemen-red-sea",
   "category": "defense",
-  "region": "Europe",
+  "region": "Middle East & South/Central Asia",
   "countries": [
-   "ukraine",
-   "russia",
-   "united-states"
+   "saudi-arabia",
+   "yemen",
+   "iran"
   ],
-  "file": "2026/russia-ukraine-new-year-truce.json",
-  "firstSeen": "2026-12-31",
-  "lastSeen": "2026-12-31"
+  "file": "2026/riyadh-houthi.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "hormuz-traffic",
-  "title": "Trump reported to be weighing new Iran strikes as tanker attacks continue",
+  "title": "Trump says no Iran strike is imminent as tanker attacks continue",
   "date": "2026-12-31",
   "thread": "iran-hormuz",
   "category": "trade",
@@ -81,7 +114,23 @@
   ],
   "file": "2026/hormuz-traffic.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
+ },
+ {
+  "id": "canada-auto-tariff",
+  "title": "US raises tariffs on Canadian cars to 35%, short of the 50% threat",
+  "date": "2026-12-31",
+  "thread": "north-america-trade",
+  "category": "trade",
+  "region": "Americas",
+  "countries": [
+   "canada",
+   "united-states",
+   "mexico"
+  ],
+  "file": "2026/canada-auto-tariff.json",
+  "firstSeen": "2026-12-28",
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "us-strikes-cuba",
@@ -99,56 +148,7 @@
   ],
   "file": "2026/us-strikes-cuba.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
- },
- {
-  "id": "riyadh-houthi",
-  "title": "Houthis and Saudi Arabia trade strikes as Red Sea ports are told to evacuate",
-  "date": "2026-12-30",
-  "thread": "yemen-red-sea",
-  "category": "defense",
-  "region": "Middle East & South/Central Asia",
-  "countries": [
-   "saudi-arabia",
-   "yemen",
-   "iran"
-  ],
-  "file": "2026/riyadh-houthi.json",
-  "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
- },
- {
-  "id": "fico-putin-gas",
-  "title": "Slovakia's Fico meets Putin days before an EU ban on Russian LNG",
-  "date": "2026-12-28",
-  "thread": "europe-russia-energy",
-  "category": "resource",
-  "region": "Europe",
-  "countries": [
-   "slovakia",
-   "russia",
-   "hungary",
-   "ukraine"
-  ],
-  "file": "2026/fico-putin-gas.json",
-  "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
- },
- {
-  "id": "canada-auto-tariff",
-  "title": "Canada waits on a Jan 1 threat of 50% US tariffs on cars",
-  "date": "2026-12-28",
-  "thread": "north-america-trade",
-  "category": "trade",
-  "region": "Americas",
-  "countries": [
-   "canada",
-   "united-states",
-   "mexico"
-  ],
-  "file": "2026/canada-auto-tariff.json",
-  "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "serbia-election",
@@ -164,7 +164,7 @@
   ],
   "file": "2026/serbia-election.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "chip-law-taiwan",
@@ -182,7 +182,7 @@
   ],
   "file": "2026/chip-law-taiwan.json",
   "firstSeen": "2026-12-28",
-  "lastSeen": "2026-12-31"
+  "lastSeen": "2027-01-01"
  },
  {
   "id": "chad-boko-haram",

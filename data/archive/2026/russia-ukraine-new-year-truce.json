@@ -1,7 +1,7 @@
 {
  "id": "russia-ukraine-new-year-truce",
- "title": "Russia and Ukraine swap prisoners and begin a New Year truce",
- "date": "2026-12-31",
+ "title": "New Year truce largely holds as Russia and Ukraine trade accusations",
+ "date": "2027-01-01",
  "thread": "russia-ukraine",
  "category": "defense",
  "region": "Europe",
@@ -22,9 +22,9 @@
   "alliances",
   "power"
  ],
- "summary": "Russia and Ukraine exchanged 350 prisoners each on Dec 30 and again on Dec 31, during a 48-hour truce. In the day before it, Ukrainian local authorities reported at least 8 people killed by Russian strikes, and a Russian regional governor said Ukrainian attacks on the Kursk region killed at least 15. After a Dec 30 call between President Trump and President Vladimir Putin, the Kremlin said talks could be held in Abu Dhabi as early as January.",
+ "summary": "A 48-hour truce appeared to be largely holding on Jan 1. Russia's Defense Ministry accused Ukraine of 4,007 violations. Ukraine's army said Russian violations killed six civilians and wounded 15. The two sides have exchanged prisoners, and Ukraine's negotiator says another swap of 500 each is due around Jan 7. Before the truce, Russia said an attack on the town of Lgov killed 23, and Ukrainian officials reported at least 8 killed by Russian strikes.",
  "whyItMatters": "News reports describe it as the largest prisoner exchange of the war. It shows the two sides can carry out limited deals while the main questions for peace stay unsettled.",
- "disputed": "The death tolls come from each side's own officials and have not been independently verified. Russia's Defense Ministry says Ukraine broke this truce 420 times, while also noting less intense fire along the front. No date for talks has been confirmed.",
+ "disputed": "Each side's violation counts and death tolls come from its own officials and have not been independently verified. The reports checked gave no Russian casualty figure for the truce itself. No date for peace talks has been confirmed.",
  "terms": [
   "Security guarantees",
   "Sovereignty",
@@ -51,6 +51,14 @@
   {
    "name": "Kyiv Independent",
    "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
+  },
+  {
+   "name": "AFP via RTÉ",
+   "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/"
+  },
+  {
+   "name": "France 24",
+   "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold"
   }
  ],
  "roots": [
@@ -138,18 +146,18 @@
   }
  ],
  "quiz": {
-  "question": "How many prisoners did each side return on Dec 30?",
+  "question": "When does Ukraine's negotiator expect the next prisoner swap?",
   "choices": [
-   "350",
-   "35",
-   "3,400",
-   "700"
+   "Around Jan 7",
+   "In March",
+   "In June",
+   "No further swap is planned"
   ],
   "answer": 0,
-  "explain": "The two-day exchange is for 700 per side, with 350 each on the first day."
+  "explain": "He said both sides agreed to exchange 500 fighters each around Jan 7."
  },
  "update": {
-  "date": "2026-12-31",
-  "text": "The second day of the prisoner swap went ahead. Russia accused Ukraine of breaking the truce 420 times, with no immediate Ukrainian response. The Kremlin says new peace talks could be held in Abu Dhabi in January."
+  "date": "2027-01-01",
+  "text": "On Jan 1 the truce appeared to be largely holding, though each side accused the other of breaking it. Ukraine's army said Russian violations killed six civilians."
  }
 }

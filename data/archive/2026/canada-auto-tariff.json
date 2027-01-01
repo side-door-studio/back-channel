@@ -1,7 +1,7 @@
 {
  "id": "canada-auto-tariff",
- "title": "Canada waits on a Jan 1 threat of 50% US tariffs on cars",
- "date": "2026-12-28",
+ "title": "US raises tariffs on Canadian cars to 35%, short of the 50% threat",
+ "date": "2026-12-31",
  "thread": "north-america-trade",
  "category": "trade",
  "region": "Americas",
@@ -14,16 +14,16 @@
   "mexico"
  ],
  "catchUp": {
-  "what": "A tariff is a tax on goods entering a country. The US plans to double its tax on Canadian cars and parts to 50% on Jan 1 unless the two sides make a deal.",
-  "who": "The Trump administration says tariffs will bring car production back to the US. Canada wants the tax lifted, but says it will not accept a bad deal to get there.",
+  "what": "A tariff is a tax on goods entering a country. The US has now raised its tax on Canadian cars and car parts from 25% to 35%. It had threatened to double it to 50%.",
+  "who": "The White House says the increase protects the American car industry and answers Canada's own tariffs. Canada says it is unjustified and breaks the North American trade agreement.",
   "why": "Cars built in North America use parts from both countries. A higher tax could raise prices for buyers and put factory jobs at risk on both sides of the border."
  },
  "primers": [
   "tariffs"
  ],
- "summary": "US tariffs on Canadian cars, trucks and parts are set to double from 25% to 50% on Jan 1 unless there is a deal. The US ambassador said the date could slip if talks progress. Prime Minister Mark Carney said the sides were \"almost there\" but that Canada would not accept a bad deal.",
+ "summary": "On Dec 31 President Trump signed an order raising tariffs on Canadian passenger vehicles and car parts from 25% to 35%. For goods that qualify under the regional trade pact, it applies only to the non-US share. It starts within a week of official publication. Prime Minister Mark Carney called it \"entirely unjustified.\" Canada has not yet retaliated.",
  "whyItMatters": "Car parts cross the US–Canada border several times before a vehicle is finished, so a tariff at the border falls on factories in both countries.",
- "disputed": "As of Dec 28, President Trump had not issued an order raising the tariff, and it was not clear whether he would go ahead or delay.",
+ "disputed": "The White House cites national security and Canada's tariffs on US cars. Canada says the move breaks the trade agreement. The exact start date is not yet known.",
  "terms": [
   "USMCA"
  ],
@@ -39,6 +39,14 @@
   {
    "name": "NetNewsLedger",
    "url": "https://www.netnewsledger.com/2026/12/21/u-s-ambassador-holds-out-possibility-of-delay-to-threatened-canadian-auto-tariffs/"
+  },
+  {
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
   }
  ],
  "roots": [
@@ -61,11 +69,11 @@
  "whatIf": [
   {
    "id": "takes-effect",
-   "label": "The 50% rate begins",
-   "assumption": "No deal or delay by Jan 1.",
+   "label": "Canada answers with its own tariffs",
+   "assumption": "The 35% rate starts and no deal follows.",
    "domestic": {
     "who": "Canada",
-    "text": "Ontario plants could cut shifts, and Ottawa could offer support to workers or respond with its own duties."
+    "text": "Ontario plants could cut shifts. Higher duties on US cars could protect some sales but raise prices for Canadian buyers."
    },
    "regional": {
     "who": "United States and Mexico",
@@ -92,11 +100,11 @@
   },
   {
    "id": "delay",
-   "label": "A delay or partial deal",
-   "assumption": "Washington postpones the increase or agrees quotas.",
+   "label": "A deal or a delay",
+   "assumption": "Talks lead to a pause or a partial agreement.",
    "domestic": {
     "who": "Canada",
-    "text": "Plants would keep running, but companies could keep holding back investment."
+    "text": "Plants could plan with more certainty, though companies could keep holding back investment."
    },
    "regional": {
     "who": "United States and Mexico",
@@ -122,18 +130,18 @@
   }
  ],
  "quiz": {
-  "question": "Why would a US tariff on Canadian cars also affect US factories?",
+  "question": "What rate did the US set for Canadian passenger cars on Dec 31?",
   "choices": [
-   "Parts cross the border several times during assembly",
-   "Canada owns most US car plants",
-   "US plants use Canadian dollars",
-   "Tariffs apply to both sides automatically"
+   "35%",
+   "50%",
+   "10%",
+   "100%"
   ],
   "answer": 0,
-  "explain": "Supply chains have been integrated since the 1965 Auto Pact."
+  "explain": "It rose from 25% to 35%, below the 50% that had been threatened."
  },
  "update": {
-  "date": "2026-12-31",
-  "text": "With days left, no order putting the higher tariff into effect had been reported as of Dec 28."
+  "date": "2027-01-01",
+  "text": "President Trump raised the tariff to 35%, not the 50% he had threatened. Prime Minister Mark Carney called it \"entirely unjustified\" and said Canada would respond if it takes effect."
  }
 }

@@ -1,7 +1,7 @@
 {
  "id": "riyadh-houthi",
- "title": "Houthis and Saudi Arabia trade strikes as Red Sea ports are told to evacuate",
- "date": "2026-12-30",
+ "title": "Saudi-led coalition accuses the Houthis of mining the Red Sea",
+ "date": "2026-12-31",
  "thread": "yemen-red-sea",
  "category": "defense",
  "region": "Middle East & South/Central Asia",
@@ -22,9 +22,9 @@
   "alliances",
   "shipping"
  ],
- "summary": "Yemen's Houthi-run health ministry said a Saudi strike on the port city of Mocha killed 37 people. On Dec 29 the Houthis said they had attacked energy sites and an airport in Saudi Arabia, and they told Saudi Red Sea ports to evacuate. A tanker was hit by an unknown projectile at the Jazan refinery, with the crew safe. On Dec 26, debris from a Houthi missile killed two women in Riyadh, the Saudi capital.",
+ "summary": "On Dec 31 the Saudi-led coalition said the Houthis had begun laying drifting sea mines in the southern Red Sea and that it had removed 26. It also said it shot down a missile aimed at the Riyadh region. The Houthis told Saudi Red Sea ports to evacuate on Dec 29. Their health ministry said a Saudi strike on the city of Mocha killed 37. On Dec 26, debris from a Houthi missile killed two women in Riyadh.",
  "whyItMatters": "The 2022 truce has collapsed, and attacks are reaching both capitals. The fighting also threatens Red Sea ports and shipping.",
- "disputed": "The Mocha death toll has not been independently verified. An official in Yemen's Saudi-backed government said the target was armed Houthis in a closed military zone and denied that civilians were targeted. Saudi authorities did not immediately confirm the four attacks the Houthis claimed.",
+ "disputed": "The mine claim comes from the coalition and is not independently verified; some shipping analysts doubt the main lanes are mined. The Mocha death toll is also unverified. Yemen's Saudi-backed government says armed Houthis were the target there and denies targeting civilians.",
  "terms": [
   "Proxy",
   "Axis of Resistance",
@@ -46,6 +46,14 @@
   {
    "name": "Arab News",
    "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-debris-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856"
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+  },
+  {
+   "name": "The National",
+   "url": "https://thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea"
   }
  ],
  "roots": [
@@ -143,7 +151,7 @@
   "explain": "Attacks on both sides of the border resumed after it collapsed."
  },
  "update": {
-  "date": "2026-12-31",
-  "text": "Houthi health officials said a Saudi strike on Mocha killed 37 people. The Houthis claimed four new attacks and told all Saudi Red Sea ports to evacuate."
+  "date": "2027-01-01",
+  "text": "The Saudi-led coalition said on Dec 31 that the Houthis had started laying drifting mines in the southern Red Sea, and that it had removed 26."
  }
 }

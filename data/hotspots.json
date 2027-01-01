@@ -5,8 +5,8 @@
   "name": "Eastern Congo",
   "lat": -1.7,
   "lon": 29.2,
-  "note": "The Rwanda-backed FRN (formerly M23) is again trying to take Uvira, the last large South Kivu city under government control; local sources told AFP it took Sange on the RN5, about 40 km away, on Dec 20, and the Congolese army reports intense fighting. Kinshasa accuses the group of using mercenaries. The Security Council unanimously renewed MONUSCO Dec 18 until Dec 20, 2027. Congo, the US and UN experts accuse Rwanda of backing the group; Rwanda denies it.",
-  "asOf": "2026-12-24",
+  "note": "Congo's government and a rebel alliance that includes the Rwanda-backed M23 agreed on Dec 31 to a one-month humanitarian pause, during a large Ebola outbreak. Ituri province is not covered. It is too early to know whether fighting has stopped. Rwanda denies backing M23.",
+  "asOf": "2027-01-01",
   "countries": [
    "congo-democratic-republic",
    "rwanda"
@@ -32,8 +32,8 @@
   "name": "Strait of Hormuz",
   "lat": 26.57,
   "lon": 56.25,
-  "note": "Iran says mines hit 13 ships east of the strait over two nights. This is unverified, and experts cited by the Agence France-Presse news agency believe drones and missiles are being used. Trump is reported to be weighing new strikes. About 35 ships a day passed with US help on Dec 24–26, compared with roughly 138 a day in 2025.",
-  "asOf": "2026-12-31",
+  "note": "Iran says mines hit 13 ships east of the strait over two nights. This is unverified, and experts cited by the Agence France-Presse news agency believe drones and missiles are being used. Trump said on Dec 31 that no new strike was imminent. Qatar and Oman are mediating.",
+  "asOf": "2027-01-01",
   "countries": [
    "iran",
    "oman",
@@ -48,8 +48,8 @@
   "name": "US–Iran war",
   "lat": 32,
   "lon": 53.5,
-  "note": "At war since Feb 28, 2026; the US naval blockade continues. Trump calls Iran a \"failed nation\" and wants Congress to fund the military to \"finish the job\"; Democrats blocked the defence bill over limits on Iran operations. Iran says it will break the blockade \"soon\" and blames the US for a Dec 21 drone strike in Iraq that killed three Iranians. Qatar and Pakistan keep mediating; no talks are under way.",
-  "asOf": "2026-12-24",
+  "note": "At war since Feb 28, 2026; the US naval blockade continues. Trump is reported to be weighing new strikes but said on Dec 31 that nothing was imminent. Iran says its forces are ready. Qatar and Oman held another round of talks.",
+  "asOf": "2027-01-01",
   "countries": [
    "iran",
    "united-states",
@@ -64,8 +64,8 @@
   "name": "Southern Lebanon",
   "lat": 33.2,
   "lon": 35.4,
-  "note": "UNIFIL's mandate ends Dec 31, and its withdrawal is due to run through 2027. No replacement has been agreed; the Security Council has until Mar 31 to decide on future support. Israel occupies parts of the south, and Hezbollah says it will keep its weapons while that lasts.",
-  "asOf": "2026-12-31",
+  "note": "UNIFIL's mandate ended Dec 31, and its withdrawal is due to run through 2027. No replacement has been agreed; the Security Council has until Mar 31 to decide on future support. Israel occupies parts of the south, and Hezbollah says it will keep its weapons while that lasts.",
+  "asOf": "2027-01-01",
   "countries": [
    "lebanon",
    "israel"
@@ -77,8 +77,8 @@
   "name": "Bab al-Mandab",
   "lat": 12.6,
   "lon": 43.3,
-  "note": "The Houthis control the coast around the strait. Lloyd's List counted 1,380 transits in November, the most since December 2023. On Dec 29 the Houthis told Saudi Red Sea ports to evacuate and warned shipping firms. Links the Red Sea to the Indian Ocean.",
-  "asOf": "2026-12-31",
+  "note": "The Houthis control the coast around the strait. The Saudi-led coalition said on Dec 31 that they had begun laying drifting mines in the southern Red Sea and that it removed 26; this is not independently verified. Links the Red Sea to the Indian Ocean.",
+  "asOf": "2027-01-01",
   "countries": [
    "yemen",
    "saudi-arabia",
@@ -108,8 +108,8 @@
   "name": "Sudan civil war",
   "lat": 13.6,
   "lon": 25.35,
-  "note": "Army vs. the Rapid Support Forces since April 2023. Fighting has spread along the Ethiopian border, and a Dec 31 drone strike in Gedaref killed civilians including a journalist. Sudan blames forces based in Ethiopia, which Ethiopia denies. More than 10,000 people have fled two districts since Dec 5.",
-  "asOf": "2026-12-31",
+  "note": "Army vs. the Rapid Support Forces since April 2023. Fighting has spread along the Ethiopian border. Sudan's army chief says attacks came from Ethiopia but warns against war; Ethiopia denies involvement.",
+  "asOf": "2027-01-01",
   "countries": [
    "sudan",
    "united-arab-emirates",
@@ -148,8 +148,8 @@
   "name": "Ukraine front line",
   "lat": 48.3,
   "lon": 37.8,
-  "note": "Russia–Ukraine war. A second 48-hour New Year truce and a large prisoner exchange followed heavy strikes by both sides. A third truce is set for Jan 6–8.",
-  "asOf": "2026-12-31",
+  "note": "Russia–Ukraine war. The New Year truce appeared largely to hold, with each side alleging violations. A third truce is set for Jan 6–8.",
+  "asOf": "2027-01-01",
   "countries": [
    "ukraine",
    "russia"
@@ -161,8 +161,8 @@
   "name": "Yemen",
   "lat": 15.4,
   "lon": 45.5,
-  "note": "Saudi-backed government vs. Iran-backed Houthis; the 2022 truce collapsed in July 2026. Houthi officials say a Saudi strike on Mocha killed 37 people, which is not independently verified. The Houthis claimed new attacks on Saudi sites on Dec 29, and the coalition says it struck Houthi weapons workshops.",
-  "asOf": "2026-12-31",
+  "note": "Saudi-backed government vs. Iran-backed Houthis; the 2022 truce collapsed in July 2026. The Saudi-led coalition accuses the Houthis of laying sea mines. Houthi officials say a Saudi strike on Mocha killed 37 people, which is not independently verified.",
+  "asOf": "2027-01-01",
   "countries": [
    "yemen",
    "saudi-arabia"

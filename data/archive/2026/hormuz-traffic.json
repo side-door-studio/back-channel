@@ -1,6 +1,6 @@
 {
  "id": "hormuz-traffic",
- "title": "Trump reported to be weighing new Iran strikes as tanker attacks continue",
+ "title": "Trump says no Iran strike is imminent as tanker attacks continue",
  "date": "2026-12-31",
  "thread": "iran-hormuz",
  "category": "trade",
@@ -24,7 +24,7 @@
   "shipping",
   "oil-gas"
  ],
- "summary": "Iran's army said on Dec 31 that 13 ships had hit mines east of the strait over two nights. Experts cited by the Agence France-Presse news agency believe Iran is instead attacking ships with drones and missiles. The New York Times and Axios reported that President Trump is seriously weighing new strikes on Iran, with no final decision made. Iran's foreign minister said on Dec 31 that the country was \"loaded and locked.\" Oil rose more than 4.5% to over $88 a barrel.",
+ "summary": "Iran's army said on Dec 31 that 13 ships had hit mines east of the strait over two nights. Experts cited by the Agence France-Presse news agency believe Iran is instead attacking ships with drones and missiles. US news reports say President Trump is weighing new strikes. He said nothing was \"imminent.\" Iran's foreign minister said its forces were \"locked and loaded.\" Qatar and Oman held talks to calm things down. Oil prices jumped about 6%.",
  "whyItMatters": "About a fifth of the world's oil and gas normally passes through the strait. Delays there affect fuel, fertilizer and shipping costs worldwide.",
  "disputed": "The mine claims have not been independently verified. The US Treasury secretary said last week that Iran's Revolutionary Guards were lying about similar claims. The report that new strikes are being considered rests on unnamed US and Israeli officials.",
  "terms": [
@@ -56,6 +56,14 @@
   {
    "name": "Gulf News",
    "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180"
+  },
+  {
+   "name": "The National",
+   "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
   }
  ],
  "roots": [
@@ -162,7 +170,7 @@
   "explain": "That share is why a narrow strait can move prices everywhere."
  },
  "update": {
-  "date": "2026-12-31",
-  "text": "Iran's army now says mines hit 13 ships over two nights, a claim not independently verified. News reports say President Trump is weighing new strikes on Iran but has not decided. Iran's foreign minister said the country is ready, and oil prices rose."
+  "date": "2027-01-01",
+  "text": "President Trump said on Dec 31 that nothing was \"imminent\" but that Iran was \"misbehaving.\" Qatar and Oman held another round of talks to calm things down."
  }
 }
