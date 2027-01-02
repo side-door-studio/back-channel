@@ -1,7 +1,7 @@
 {
  "id": "russia-ukraine-new-year-truce",
- "title": "Russia and Ukraine swap prisoners and begin a New Year truce",
- "date": "2026-12-31",
+ "title": "New Year truce ends and strikes resume in Russia and Ukraine",
+ "date": "2027-01-02",
  "thread": "russia-ukraine",
  "category": "defense",
  "region": "Europe",
@@ -22,9 +22,9 @@
   "alliances",
   "power"
  ],
- "summary": "Russia and Ukraine exchanged 350 prisoners each on Dec 30 and again on Dec 31, during a 48-hour truce. In the day before it, Ukrainian local authorities reported at least 8 people killed by Russian strikes, and a Russian regional governor said Ukrainian attacks on the Kursk region killed at least 15. After a Dec 30 call between President Trump and President Vladimir Putin, the Kremlin said talks could be held in Abu Dhabi as early as January.",
+ "summary": "A 48-hour truce ended late on Jan 1 after largely holding back major attacks, though each side accused the other of thousands of violations. Ukraine's army said Russian violations killed 16 civilians and wounded 44. Overnight into Jan 2, Ukraine's air force reported 107 Russian attack and decoy drones, plus missiles. Ukraine also struck a chemical plant in Russia's Tula region. Before the truce, Russia said an attack on Lgov killed 23. A third truce is planned for Jan 6–8.",
  "whyItMatters": "News reports describe it as the largest prisoner exchange of the war. It shows the two sides can carry out limited deals while the main questions for peace stay unsettled.",
- "disputed": "The death tolls come from each side's own officials and have not been independently verified. Russia's Defense Ministry says Ukraine broke this truce 420 times, while also noting less intense fire along the front. No date for talks has been confirmed.",
+ "disputed": "Each side's violation counts and death tolls come from its own officials and have not been independently verified. The reports checked gave no Russian casualty figure for the truce itself. No date for peace talks has been confirmed. No casualty figures had been reported for the Jan 2 overnight strikes.",
  "terms": [
   "Security guarantees",
   "Sovereignty",
@@ -51,6 +51,30 @@
   {
    "name": "Kyiv Independent",
    "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
+  },
+  {
+   "name": "AFP via RTÉ",
+   "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/"
+  },
+  {
+   "name": "France 24",
+   "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold"
+  },
+  {
+   "name": "RTÉ",
+   "url": "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/"
+  },
+  {
+   "name": "The Journal",
+   "url": "https://www.thejournal.ie/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/"
+  },
+  {
+   "name": "LB.ua",
+   "url": "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html"
+  },
+  {
+   "name": "UkrMedia",
+   "url": "https://ukrmedia.news/en/viyna/drones-attack-azot-chemical-plant-novomoskovsk-tula/"
   }
  ],
  "roots": [
@@ -138,18 +162,18 @@
   }
  ],
  "quiz": {
-  "question": "How many prisoners did each side return on Dec 30?",
+  "question": "When does Ukraine's negotiator expect the next prisoner swap?",
   "choices": [
-   "350",
-   "35",
-   "3,400",
-   "700"
+   "Around Jan 7",
+   "In March",
+   "In June",
+   "No further swap is planned"
   ],
   "answer": 0,
-  "explain": "The two-day exchange is for 700 per side, with 350 each on the first day."
+  "explain": "He said both sides agreed to exchange 500 fighters each around Jan 7."
  },
  "update": {
-  "date": "2026-12-31",
-  "text": "The second day of the prisoner swap went ahead. Russia accused Ukraine of breaking the truce 420 times, with no immediate Ukrainian response. The Kremlin says new peace talks could be held in Abu Dhabi in January."
+  "date": "2027-01-02",
+  "text": "The truce ran out late on Jan 1. Russia then launched drones and missiles at Ukraine, and Ukraine hit a chemical plant inside Russia."
  }
 }

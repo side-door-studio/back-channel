@@ -1,13 +1,13 @@
 {
  "id": "us-strikes-cuba",
- "title": "US and Cuba disagree on whether talks are under way after Havana strikes",
- "date": "2026-12-30",
+ "title": "Cuba says talks with the US are possible after Havana strikes",
+ "date": "2026-12-31",
  "thread": "us-cuba",
  "category": "defense",
  "region": "Americas",
  "lat": 23.14,
  "lon": -82.34,
- "lead": true,
+ "lead": false,
  "countries": [
   "cuba",
   "united-states",
@@ -24,7 +24,7 @@
   "sanctions",
   "power"
  ],
- "summary": "US jets struck a military facility and naval shipyard in Havana on Dec 28, which President Trump says was building and testing attack drones. Cuba reported one person injured and cut diplomatic ties. The UN Security Council met on Dec 29 and took no action. Trump says talks are \"extremely good\"; Cuba says the sides are in contact but not negotiating. The White House has formally notified Congress, where Democrats plan a vote on halting military action.",
+ "summary": "US jets struck a military facility and naval shipyard in Havana on Dec 28, which President Trump says was building and testing attack drones. Cuba reported one person injured and cut diplomatic ties. The UN Security Council met on Dec 29 and took no action. On Dec 31 Cuba's deputy foreign minister said a serious dialogue was possible if the US respects Cuba and international law, as soldiers and military vehicles appeared around Havana.",
  "whyItMatters": "It is an open US attack on a neighbor 90 miles from Florida, launched while Congress was debating whether the president could act without its approval.",
  "disputed": "The drone claims come from US officials, and Cuba denies posing a threat. Two US officials told reporters that American intelligence judged Cuban-made drones could not reach the US mainland. The two governments describe their contacts differently.",
  "terms": [
@@ -53,6 +53,14 @@
   {
    "name": "NBC News",
    "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+  },
+  {
+   "name": "AP via PBS News",
+   "url": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence"
+  },
+  {
+   "name": "Irish Times",
+   "url": "https://www.irishtimes.com/world/americas/2027/01/01/cuba-signals-potential-for-dialogue-with-us-after-brutal-act-of-aggression/"
   }
  ],
  "roots": [
@@ -155,7 +163,7 @@
   "explain": "The Constitution splits war powers: Congress declares war, and the president commands the military. Where the line falls is a long-running dispute."
  },
  "update": {
-  "date": "2026-12-31",
-  "text": "The White House has sent Congress formal written notice of the strikes. House Democrats say they will push next week for a resolution to halt military action against Cuba."
+  "date": "2027-01-02",
+  "text": "On Dec 31 Cuba said a structured dialogue with the US is possible, on condition of respect. Cuba also put more soldiers on the streets of Havana."
  }
 }

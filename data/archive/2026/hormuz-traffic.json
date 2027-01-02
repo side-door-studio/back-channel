@@ -1,108 +1,121 @@
 {
  "id": "hormuz-traffic",
- "title": "Trump reported to be weighing new Iran strikes as tanker attacks continue",
- "date": "2026-12-31",
+ "title": "US and Israel strike Iran again, and Iran fires back across the region",
+ "date": "2027-01-02",
  "thread": "iran-hormuz",
- "category": "trade",
+ "category": "defense",
  "region": "Middle East & South/Central Asia",
- "lat": 26.57,
- "lon": 56.25,
- "lead": false,
+ "lat": 33.0,
+ "lon": 53.0,
+ "lead": true,
  "countries": [
   "iran",
   "united-states",
-  "oman",
-  "united-arab-emirates",
-  "qatar"
+  "israel",
+  "saudi-arabia",
+  "iraq",
+  "united-arab-emirates"
  ],
  "catchUp": {
-  "what": "The Strait of Hormuz is the only sea route out of the oil-rich Persian Gulf. Because of the war involving Iran, only about a quarter of the usual ships are getting through.",
-  "who": "Iran says it will keep the strait shut until the US stops blocking its ports. The US wants ships to pass freely while it keeps up that pressure. Gulf countries want to sell their oil and gas.",
-  "why": "About a fifth of the world's oil and gas normally goes this way. When it slows, fuel, food and shipping can cost more, even in countries far from the Gulf."
+  "what": "The US and Israel have been at war with Iran since February 2026. After months without large attacks on Iran, they began heavy air strikes on it again on Jan 1. Iran answered with missiles and drones aimed at Israel and several Arab countries.",
+  "who": "The US says it acted against Iranian assassination plots, chemical weapons work and attacks on ships. Israel says it wants to weaken Iran's nuclear and missile programs and its government. Iran calls the strikes aggression and vows to respond.",
+  "why": "About a fifth of the world's oil and gas normally leaves the Persian Gulf through the narrow Strait of Hormuz, next to Iran. Fighting there could raise fuel and food prices and disrupt flights."
  },
  "primers": [
-  "shipping",
-  "oil-gas"
+  "power",
+  "shipping"
  ],
- "summary": "Iran's army said on Dec 31 that 13 ships had hit mines east of the strait over two nights. Experts cited by the Agence France-Presse news agency believe Iran is instead attacking ships with drones and missiles. The New York Times and Axios reported that President Trump is seriously weighing new strikes on Iran, with no final decision made. Iran's foreign minister said on Dec 31 that the country was \"loaded and locked.\" Oil rose more than 4.5% to over $88 a barrel.",
- "whyItMatters": "About a fifth of the world's oil and gas normally passes through the strait. Delays there affect fuel, fertilizer and shipping costs worldwide.",
- "disputed": "The mine claims have not been independently verified. The US Treasury secretary said last week that Iran's Revolutionary Guards were lying about similar claims. The report that new strikes are being considered rests on unnamed US and Israeli officials.",
+ "summary": "On Jan 1 the US and Israel launched large strikes on Iran. Israel said it targeted Supreme Leader Mojtaba Khamenei; his fate is unknown. State-linked media in Iran report dozens killed, including children. Iran fired missiles and drones at Israel and Gulf states, and debris from an interception killed an Indian citizen in Dubai. In Iraq, the Popular Mobilization Forces, which include Iran-backed groups, said strikes killed at least 10 people, without naming who carried them out. China condemned the strikes.",
+ "whyItMatters": "This is a major return to open war. Several countries that host US forces have come under fire, flights have been canceled, and Iran has warned oil tankers away from Gulf export terminals.",
+ "disputed": "Iran's casualty figures are not independently verified. Iran says its forces hit US sites in Gulf states, which is not confirmed. President Trump says the strikes answer threats shown in intelligence he declassified. A senior House Democrat, Jim Himes, said the classified information he had seen did not show an imminent threat. Democrats say Congress never authorized the war.",
  "terms": [
+  "Supreme Leader",
   "Chokepoint",
-  "Petrodollar",
-  "OPEC+"
+  "Nuclear threshold"
  ],
  "sources": [
   {
-   "name": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
   },
   {
-   "name": "The Defense Post",
-   "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+   "name": "NBC News",
+   "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
   },
   {
-   "name": "Gulf News, citing JMIC",
-   "url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725"
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
   },
   {
-   "name": "AFP via Arab News",
-   "url": "https://www.arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371"
+   "name": "RTÉ",
+   "url": "https://rte.ie/news/2027/0102/1604489-iran-middle-east"
   },
   {
-   "name": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+   "name": "Iran International",
+   "url": "https://www.iranintl.com/en/202701029854"
   },
   {
-   "name": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180"
+   "name": "The New Arab",
+   "url": "https://www.newarab.com/news/us-and-israel-attack-iran-again-everything-we-know"
+  },
+  {
+   "name": "Times of Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear/"
+  },
+  {
+   "name": "The Standard",
+   "url": "https://www.thestandard.com.hk/world/article/352901/China-condemns-US-Israeli-strikes-on-Iran-calls-for-immediate-halt"
+  },
+  {
+   "name": "Reuters via WTAQ",
+   "url": "https://wtaq.com/2027/01/01/people-have-been-killed-in-attacks-on-iraq-popular-mobilisation-forces-it-says/"
   }
  ],
  "roots": [
   {
-   "when": "1984–88",
-   "title": "The Tanker War",
-   "text": "Iran and Iraq attacked shipping during their war, and the US Navy began escorting tankers."
+   "when": "Feb 2026",
+   "title": "War begins",
+   "text": "The US and Israel went to war with Iran on Feb 28. Supreme Leader Ali Khamenei was killed, and his son Mojtaba succeeded him."
   },
   {
-   "when": "Feb 2026",
-   "title": "War with Iran",
-   "text": "The US and Israel went to war with Iran on Feb 28. Iran restricted the strait and Washington blockaded Iranian ports."
+   "when": "Apr–Jul 2026",
+   "title": "A ceasefire fails",
+   "text": "A ceasefire agreed on Apr 8 collapsed on Jul 8, and the US blockade of Iranian ports went on."
   },
   {
    "when": "Dec 2026",
-   "title": "A stalemate at sea",
-   "text": "Qatar and Pakistan are mediating, but no direct talks are under way."
+   "title": "Attacks on ships rise",
+   "text": "Attacks on tankers near the Strait of Hormuz increased while mediators failed to get a deal."
   }
  ],
  "whatIf": [
   {
-   "id": "reopens",
-   "label": "A deal reopens the strait",
-   "assumption": "Mediators trade an easing of the blockade for free passage.",
+   "id": "short",
+   "label": "A short campaign, then mediation",
+   "assumption": "Strikes stop within days and Qatar and Oman get both sides to hold back.",
    "domestic": {
     "who": "Iran",
-    "text": "Oil income and imports could recover, though sanctions would still limit trade."
+    "text": "Damage could be limited and internet access could return, though the leadership could still be unsettled."
    },
    "regional": {
-    "who": "Gulf states",
-    "text": "Qatar, Kuwait and the UAE could clear their export backlogs within weeks or months."
+    "who": "Gulf states and Israel",
+    "text": "Airports could reopen and tankers could start moving again, with high security costs."
    },
    "global": {
     "who": "Global",
-    "text": "Fuel and insurance costs could fall, with the largest relief in Asia's importing countries."
+    "text": "Any jump in fuel and insurance costs could fade within weeks."
    },
    "waves": [
     [
-     "iran",
-     "united-states"
+     "iran"
     ],
     [
-     "qatar",
+     "israel",
+     "saudi-arabia",
      "united-arab-emirates",
+     "iraq",
      "kuwait",
-     "oman",
-     "saudi-arabia"
+     "qatar"
     ],
     [
      "india",
@@ -113,56 +126,86 @@
    ]
   },
   {
-   "id": "confrontation",
-   "label": "Iran tries to break the blockade",
-   "assumption": "Iranian forces challenge US ships directly.",
+   "id": "long",
+   "label": "A long war that spreads",
+   "assumption": "Iran keeps hitting Gulf states and energy sites, and the US and Israel keep striking.",
    "domestic": {
     "who": "Iran",
-    "text": "Remaining trade could shrink further and shortages could deepen."
+    "text": "Civilian deaths, shortages and damage to power and transport could mount."
    },
    "regional": {
-    "who": "Gulf states",
-    "text": "Ports and desalination plants could be at risk. Exporters would lean on pipelines that bypass the strait."
+    "who": "Gulf states and Israel",
+    "text": "Oil facilities, ports and cities could be hit, and armed groups in Iraq and Yemen could be drawn in further."
    },
    "global": {
     "who": "Global",
-    "text": "Oil and gas prices could jump, and importers could release emergency stocks."
+    "text": "Oil and gas prices could stay high, pushing up transport and food costs, especially for importers in Asia."
    },
    "waves": [
     [
-     "iran",
-     "united-states"
+     "iran"
     ],
     [
-     "united-arab-emirates",
-     "qatar",
-     "kuwait",
+     "israel",
      "saudi-arabia",
-     "oman"
+     "united-arab-emirates",
+     "iraq",
+     "kuwait",
+     "qatar"
     ],
     [
      "india",
-     "japan",
-     "south-korea",
      "china",
-     "pakistan"
+     "japan",
+     "south-korea"
+    ]
+   ]
+  },
+  {
+   "id": "congress",
+   "label": "Congress moves to stop US action",
+   "assumption": "The new Congress votes on a measure to end the war.",
+   "domestic": {
+    "who": "United States",
+    "text": "A fight between Congress and the president could follow, including over a veto or in the courts."
+   },
+   "regional": {
+    "who": "Israel and Gulf states",
+    "text": "Governments could plan for less certain US backing while the dispute runs."
+   },
+   "global": {
+    "who": "Global",
+    "text": "Markets could stay nervous until it is clear whether US operations continue."
+   },
+   "waves": [
+    [
+     "united-states"
+    ],
+    [
+     "israel",
+     "iran",
+     "saudi-arabia"
+    ],
+    [
+     "china",
+     "japan"
     ]
    ]
   }
  ],
  "quiz": {
-  "question": "Roughly how much of the world's oil and gas normally passes through Hormuz?",
+  "question": "What did Israel say about Iran's Supreme Leader after the strikes of Jan 1?",
   "choices": [
-   "About one-fifth",
-   "About one-half",
-   "About 2%",
-   "Nearly all of it"
+   "It targeted him and was still checking the result",
+   "It had confirmed his death",
+   "It had captured him",
+   "It had agreed talks with him"
   ],
   "answer": 0,
-  "explain": "That share is why a narrow strait can move prices everywhere."
+  "explain": "Israel's military said it struck him in Mashhad. His fate was not known."
  },
  "update": {
-  "date": "2026-12-31",
-  "text": "Iran's army now says mines hit 13 ships over two nights, a claim not independently verified. News reports say President Trump is weighing new strikes on Iran but has not decided. Iran's foreign minister said the country is ready, and oil prices rose."
+  "date": "2027-01-02",
+  "text": "The US and Israel launched large new strikes on Iran on Jan 1, and Iran fired back at Israel and Gulf states. Israel says it targeted Iran's Supreme Leader; his fate is unknown."
  }
 }

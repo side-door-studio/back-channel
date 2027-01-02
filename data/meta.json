@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "dataAsOf": "2026-12-31",
- "lastBriefing": "2026-12-31",
+ "dataAsOf": "2027-01-02",
+ "lastBriefing": "2027-01-02",
  "sources": [
   "CIA World Factbook, final edition (Feb 2026)",
   "SIPRI (Apr 2026)",
@@ -11,5 +11,5 @@
   "Taiwan Ministry of Foreign Affairs",
   "Natural Earth"
  ],
- "lastChecked": "2026-12-31T14:07Z"
+ "lastChecked": "2027-01-02T11:11Z"
 }
